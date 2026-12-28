@@ -1,0 +1,26 @@
+{
+ "no": 7,
+ "book": "zengguangxianwen",
+ "chapterId": "rensheng",
+ "chapterTitle": "人情世故",
+ "text": "画虎画皮难画骨　知人知面不知心",
+ "plain": "画虎能画皮，难画骨；认识一个人容易，看透他的心难。",
+ "talk": "看一个人，你最先看什么？",
+ "notes": "",
+ "py": [
+  "huà",
+  "hǔ",
+  "huà",
+  "pí",
+  "nán",
+  "huà",
+  "gǔ",
+  "zhī",
+  "rén",
+  "zhī",
+  "miàn",
+  "bù",
+  "zhī",
+  "xīn"
+ ]
+}

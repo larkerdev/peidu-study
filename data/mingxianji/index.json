@@ -1,0 +1,26 @@
+{
+ "id": "mingxianji",
+ "title": "名贤集",
+ "total": 18,
+ "chars": 182,
+ "chapters": [
+  {
+   "id": "haoshi",
+   "title": "但行好事",
+   "subtitle": "六组：莫问前程、与人方便、久而敬之、远虑、思己过、不作皱眉事",
+   "count": 6
+  },
+  {
+   "id": "zhongyan",
+   "title": "良药忠言",
+   "subtitle": "六组：苦口良药、家和、寸金寸阴、见易学难、人而无信、坦荡荡",
+   "count": 6
+  },
+  {
+   "id": "shanyu",
+   "title": "积善与自省",
+   "subtitle": "六组：积善余庆、三人有师、莫笑白头、得宠思辱、不笑人短",
+   "count": 6
+  }
+ ]
+}

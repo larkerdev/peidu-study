@@ -1,13 +1,16 @@
 {
  "id": "xiaoeryu",
  "title": "小儿语",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 13 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "明 · 吕得胜",
  "ageHint": "5–8 岁",
  "intro": "专门写给小孩的白话韵语，「一切言动，都要安详」，最容易上手。",
- "promise": "写给小孩的白话",
+ "promise": "精选 13 组，一晚一组",
  "track": "诵",
- "level": 1
+ "level": 1,
+ "total": 13,
+ "chapters": 3,
+ "chars": 104
 }

@@ -1,0 +1,20 @@
+{
+ "no": 4,
+ "book": "mingxianji",
+ "chapterId": "haoshi",
+ "chapterTitle": "但行好事",
+ "text": "人无远虑　必有近忧",
+ "plain": "不为长远打算，眼前就会出麻烦。这句出自《论语》。",
+ "talk": "下学期的书，什么时候准备？",
+ "notes": "",
+ "py": [
+  "rén",
+  "wú",
+  "yuǎn",
+  "lǜ",
+  "bì",
+  "yǒu",
+  "jìn",
+  "yōu"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "tongmengxuzhi",
+ "title": "童蒙须知",
+ "total": 12,
+ "chars": 179,
+ "chapters": [
+  {
+   "id": "sasao",
+   "title": "洒扫涓洁",
+   "subtitle": "四组：扫居处、器物有序、用完归位、书案清净",
+   "count": 4
+  },
+  {
+   "id": "dushu",
+   "title": "读书写字",
+   "subtitle": "四组：书册整齐、正身对书、字字响亮、一笔一画",
+   "count": 4
+  },
+  {
+   "id": "yanyu",
+   "title": "言语步趋",
+   "subtitle": "四组：低声详缓、不喧闹、行步端正、听长辈教",
+   "count": 4
+  }
+ ]
+}

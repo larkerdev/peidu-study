@@ -1,0 +1,26 @@
+{
+ "no": 5,
+ "book": "shenglvqimeng",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 云对雨",
+ "text": "两岸晓烟杨柳绿　一园春雨杏花红",
+ "plain": "两岸晨雾里杨柳发绿，一园春雨中杏花开红。绿对红，烟对雨，全是颜色和天气。",
+ "talk": "这句里藏了几种颜色？",
+ "notes": "",
+ "py": [
+  "liǎng",
+  "àn",
+  "xiǎo",
+  "yān",
+  "yáng",
+  "liǔ",
+  "lǜ",
+  "yī",
+  "yuán",
+  "chūn",
+  "yǔ",
+  "xìng",
+  "huā",
+  "hóng"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "no": 7,
+ "book": "mingxianji",
+ "chapterId": "zhongyan",
+ "chapterTitle": "良药忠言",
+ "text": "良药苦口利于病　忠言逆耳利于行",
+ "plain": "好药苦，但治病；真话难听，但管用。逆耳是不顺耳。",
+ "talk": "你听过最难听但最有用的一句话？",
+ "notes": "",
+ "py": [
+  "liáng",
+  "yào",
+  "kǔ",
+  "kǒu",
+  "lì",
+  "yú",
+  "bìng",
+  "zhōng",
+  "yán",
+  "nì",
+  "ěr",
+  "lì",
+  "yú",
+  "xíng"
+ ]
+}

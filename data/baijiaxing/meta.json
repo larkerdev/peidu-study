@@ -1,16 +1,19 @@
 {
  "id": "baijiaxing",
  "title": "百家姓",
- "subtitle": "第二期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 20 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 佚名",
  "ageHint": "5–9 岁",
  "intro": "五百多个姓氏四字一句排下来。适合边读边找自己的姓、同学的姓、名人的姓，识字和认祖同步。",
- "promise": "边读边找自己的姓",
+ "promise": "精选 20 组，一晚一组",
  "track": "诵",
  "level": 1,
  "src": [
   "zhonghua"
- ]
+ ],
+ "total": 20,
+ "chapters": 4,
+ "chars": 160
 }

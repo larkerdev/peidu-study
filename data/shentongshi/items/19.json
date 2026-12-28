@@ -1,0 +1,22 @@
+{
+ "no": 19,
+ "book": "shentongshi",
+ "chapterId": "siji",
+ "chapterTitle": "及第还乡 · 四季",
+ "text": "秋饮黄花酒　冬吟白雪诗",
+ "plain": "秋天喝菊花酒，冬天对着雪写诗。古人把四季过成了四首诗。",
+ "talk": "下雪那天，你想做什么？",
+ "notes": "",
+ "py": [
+  "qiū",
+  "yǐn",
+  "huáng",
+  "huā",
+  "jiǔ",
+  "dōng",
+  "yín",
+  "bái",
+  "xuě",
+  "shī"
+ ]
+}

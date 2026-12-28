@@ -1,0 +1,23 @@
+{
+ "no": 1,
+ "book": "shenglvqimeng",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 云对雨",
+ "text": "云对雨　雪对风　晚照对晴空",
+ "plain": "云对雨，雪对风，傍晚的霞光对晴朗的天空。这是对韵的第一课：名词对名词，景象对景象。",
+ "talk": "你还能给「云」对什么？",
+ "notes": "",
+ "py": [
+  "yún",
+  "duì",
+  "yǔ",
+  "xuě",
+  "duì",
+  "fēng",
+  "wǎn",
+  "zhào",
+  "duì",
+  "qíng",
+  "kōng"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "no": 7,
+ "book": "shentongshi",
+ "chapterId": "quanxue",
+ "chapterTitle": "劝学 · 读书自立",
+ "text": "圣贤俱间出　以此发蒙童",
+ "plain": "圣贤是隔很久才出一个的，这本书就是给孩子开蒙用的。开蒙，就是把蒙昧打开。",
+ "talk": "「开蒙」的蒙，是什么意思？",
+ "notes": "",
+ "py": [
+  "shèng",
+  "xián",
+  "jù",
+  "jiān",
+  "chū",
+  "yǐ",
+  "cǐ",
+  "fā",
+  "mēng",
+  "tóng"
+ ]
+}

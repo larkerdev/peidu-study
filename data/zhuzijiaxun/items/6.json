@@ -1,0 +1,24 @@
+{
+ "no": 6,
+ "book": "zhuzijiaxun",
+ "chapterId": "qiju",
+ "chapterTitle": "黎明即起",
+ "text": "自奉必须俭约　宴客切勿留连",
+ "plain": "自己过日子要俭省，请客吃饭别拖到没完没了。留连是贪恋。",
+ "talk": "「俭约」和「小气」一样吗？",
+ "notes": "",
+ "py": [
+  "zì",
+  "fèng",
+  "bì",
+  "xū",
+  "jiǎn",
+  "yuē",
+  "yàn",
+  "kè",
+  "qiè",
+  "wù",
+  "liú",
+  "lián"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "no": 2,
+ "book": "shenglvqimeng",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 云对雨",
+ "text": "来鸿对去燕　宿鸟对鸣虫",
+ "plain": "飞来的大雁对飞走的燕子，归巢的鸟对鸣叫的虫。一来一去、一静一动，都是对。",
+ "talk": "「来」对「去」，还能怎么对？",
+ "notes": "",
+ "py": [
+  "lái",
+  "hóng",
+  "duì",
+  "qù",
+  "yàn",
+  "sù",
+  "niǎo",
+  "duì",
+  "míng",
+  "chóng"
+ ]
+}

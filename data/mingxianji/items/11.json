@@ -1,0 +1,21 @@
+{
+ "no": 11,
+ "book": "mingxianji",
+ "chapterId": "zhongyan",
+ "chapterTitle": "良药忠言",
+ "text": "人而无信　不知其可也",
+ "plain": "人要是没有信用，就不知道他还能做什么。出自《论语》。",
+ "talk": "答应过的事没做到，怎么办？",
+ "notes": "",
+ "py": [
+  "rén",
+  "ér",
+  "wú",
+  "xìn",
+  "bù",
+  "zhī",
+  "qí",
+  "kě",
+  "yě"
+ ]
+}

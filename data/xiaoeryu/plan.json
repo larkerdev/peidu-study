@@ -1,0 +1,115 @@
+{
+ "book": "xiaoeryu",
+ "title": "小儿语",
+ "total": 13,
+ "weeks": 3,
+ "blocks": 13,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yanxing",
+   "chapterTitle": "一切言动",
+   "chapterSubtitle": "五组：安详、不慌张、沉静从容、不轻薄",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "guoshi",
+   "chapterTitle": "自家过失",
+   "chapterSubtitle": "四组：不遮掩、说开罢手、一差半错谁都有",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "rencuo",
+   "chapterTitle": "认错与交友",
+   "chapterSubtitle": "五组：认错、不说谎、寻好友、引酵",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

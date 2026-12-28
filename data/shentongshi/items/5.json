@@ -1,0 +1,22 @@
+{
+ "no": 5,
+ "book": "shentongshi",
+ "chapterId": "quanxue",
+ "chapterTitle": "劝学 · 读书自立",
+ "text": "遗子黄金宝　何如教一经",
+ "plain": "留给孩子一箱黄金，不如教他读通一部经。钱会用完，本事不会。",
+ "talk": "如果只能留一样给孩子，你留什么？",
+ "notes": "",
+ "py": [
+  "yí",
+  "zi",
+  "huáng",
+  "jīn",
+  "bǎo",
+  "hé",
+  "rú",
+  "jiào",
+  "yī",
+  "jīng"
+ ]
+}

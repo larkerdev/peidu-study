@@ -1,0 +1,20 @@
+{
+ "no": 14,
+ "book": "mingxianji",
+ "chapterId": "shanyu",
+ "chapterTitle": "积善与自省",
+ "text": "三人行　必有我师焉",
+ "plain": "三个人一起走，其中一定有可以当我老师的人。出自《论语》。",
+ "talk": "你身边谁的哪一点值得学？",
+ "notes": "",
+ "py": [
+  "sān",
+  "rén",
+  "xíng",
+  "bì",
+  "yǒu",
+  "wǒ",
+  "shī",
+  "yān"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "no": 6,
+ "book": "tongmengxuzhi",
+ "chapterId": "dushu",
+ "chapterTitle": "读书写字",
+ "text": "详缓看字　子细分明读之",
+ "plain": "慢慢地看清每个字，仔仔细细读明白。详缓是放慢，子细即仔细。",
+ "talk": "读快了容易错在哪？",
+ "notes": "",
+ "py": [
+  "xiáng",
+  "huǎn",
+  "kàn",
+  "zì",
+  "zi",
+  "xì",
+  "fēn",
+  "míng",
+  "dú",
+  "zhī"
+ ]
+}

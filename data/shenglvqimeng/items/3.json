@@ -1,0 +1,23 @@
+{
+ "no": 3,
+ "book": "shenglvqimeng",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 云对雨",
+ "text": "三尺剑　六钧弓　岭北对江东",
+ "plain": "三尺长的剑，六钧重的弓，岭北对江东。钧是古代重量单位，一钧三十斤。",
+ "talk": "数字也能相对，你试试「一」对什么？",
+ "notes": "",
+ "py": [
+  "sān",
+  "chǐ",
+  "jiàn",
+  "liù",
+  "jūn",
+  "gōng",
+  "lǐng",
+  "běi",
+  "duì",
+  "jiāng",
+  "dōng"
+ ]
+}

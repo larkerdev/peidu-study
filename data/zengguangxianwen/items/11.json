@@ -1,0 +1,26 @@
+{
+ "no": 11,
+ "book": "zengguangxianwen",
+ "chapterId": "rensheng",
+ "chapterTitle": "人情世故",
+ "text": "莺花犹怕春光老　岂可教人枉度春",
+ "plain": "黄莺和花都怕春天过去，人怎么能白白浪费好时光。",
+ "talk": "春天里最该做的事是什么？",
+ "notes": "",
+ "py": [
+  "yīng",
+  "huā",
+  "yóu",
+  "pà",
+  "chūn",
+  "guāng",
+  "lǎo",
+  "qǐ",
+  "kě",
+  "jiào",
+  "rén",
+  "wǎng",
+  "dù",
+  "chūn"
+ ]
+}

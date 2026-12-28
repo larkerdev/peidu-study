@@ -1,0 +1,166 @@
+{
+ "book": "zengguangxianwen",
+ "title": "增广贤文",
+ "total": 26,
+ "weeks": 4,
+ "blocks": 20,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "kaijuan",
+   "chapterTitle": "开卷有益",
+   "chapterSubtitle": "六组：贤文诲人、酒逢知己、知心几人、近水知鱼性、山溪易反、读书用意",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "rensheng",
+   "chapterTitle": "人情世故",
+   "chapterSubtitle": "七组：画虎画皮、钱财如粪土、路遥知马力、两人一条心、莺花怕春老、长江后浪、近水楼台",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 8,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 10,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "qinjian",
+   "chapterTitle": "勤与俭",
+   "chapterSubtitle": "六组：一年之计、责人责己、守口如瓶、宁可人负我、是非人、远亲不如近邻",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 14,
+     "to": 15,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "chapterId": "qubu",
+   "chapterTitle": "取舍与分寸",
+   "chapterSubtitle": "七组：养子不教、仓廪虚、一席话、救人一命、城门失火、欲求生富贵、水至清则无鱼",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 20,
+     "to": 21,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 22,
+     "to": 23,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 24,
+     "to": 24,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 25,
+     "to": 25,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 26,
+     "to": 26,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

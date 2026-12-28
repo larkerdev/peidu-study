@@ -1,0 +1,20 @@
+{
+ "no": 7,
+ "book": "qianziwen",
+ "chapterId": "tiandi",
+ "chapterTitle": "天地开辟",
+ "text": "剑号巨阙　珠称夜光",
+ "plain": "最有名的剑叫巨阙，最珍贵的珠子叫夜光珠。古书里的宝物都带着名字。",
+ "talk": "如果让你给一把剑起名字，叫什么？",
+ "notes": "",
+ "py": [
+  "jiàn",
+  "hào",
+  "jù",
+  "quē",
+  "zhū",
+  "chēng",
+  "yè",
+  "guāng"
+ ]
+}

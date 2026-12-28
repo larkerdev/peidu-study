@@ -1,0 +1,26 @@
+{
+ "no": 5,
+ "book": "zengguangxianwen",
+ "chapterId": "kaijuan",
+ "chapterTitle": "开卷有益",
+ "text": "易涨易退山溪水　易反易覆小人心",
+ "plain": "山溪水涨得快退得也快，反复无常的人心也这样。这句要用来说事，不是用来骂人。",
+ "talk": "说变就变的人，你会怎么应对？",
+ "notes": "",
+ "py": [
+  "yì",
+  "zhǎng",
+  "yì",
+  "tuì",
+  "shān",
+  "xī",
+  "shuǐ",
+  "yì",
+  "fǎn",
+  "yì",
+  "fù",
+  "xiǎo",
+  "rén",
+  "xīn"
+ ]
+}

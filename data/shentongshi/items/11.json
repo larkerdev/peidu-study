@@ -1,0 +1,22 @@
+{
+ "no": 11,
+ "book": "shentongshi",
+ "chapterId": "shentong",
+ "chapterTitle": "神童自述 · 科举之路",
+ "text": "大比因时举　乡书以类升",
+ "plain": "大比是三年一次的科举考试，乡书是地方荐举的名册。这一段是古代考试的流程。",
+ "talk": "古人考试要考几天？",
+ "notes": "",
+ "py": [
+  "dà",
+  "bǐ",
+  "yīn",
+  "shí",
+  "jǔ",
+  "xiāng",
+  "shū",
+  "yǐ",
+  "lèi",
+  "shēng"
+ ]
+}

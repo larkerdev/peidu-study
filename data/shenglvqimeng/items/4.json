@@ -1,0 +1,22 @@
+{
+ "no": 4,
+ "book": "shenglvqimeng",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 云对雨",
+ "text": "人间清暑殿　天上广寒宫",
+ "plain": "人间有清暑殿，天上有广寒宫。一在地上，一在月里，句子就立起来了。",
+ "talk": "广寒宫是谁住的地方？",
+ "notes": "",
+ "py": [
+  "rén",
+  "jiān",
+  "qīng",
+  "shǔ",
+  "diàn",
+  "tiān",
+  "shàng",
+  "guǎng",
+  "hán",
+  "gōng"
+ ]
+}

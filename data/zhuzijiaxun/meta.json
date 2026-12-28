@@ -1,13 +1,16 @@
 {
  "id": "zhuzijiaxun",
  "title": "朱子家训",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 26 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "清 · 朱柏庐",
  "ageHint": "7–12 岁",
  "intro": "五百余字讲居家过日子：「黎明即起，洒扫庭除」「一粥一饭，当思来处不易」，比《弟子规》更像家书。",
- "promise": "过日子的规矩",
+ "promise": "精选 26 组，一晚一组",
  "track": "讲",
- "level": 1
+ "level": 1,
+ "total": 26,
+ "chapters": 4,
+ "chars": 263
 }

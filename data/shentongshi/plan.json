@@ -1,0 +1,127 @@
+{
+ "book": "shentongshi",
+ "title": "神童诗",
+ "total": 20,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "quanxue",
+   "chapterTitle": "劝学 · 读书自立",
+   "chapterSubtitle": "七组：读书高、勤学立身、学乃身之宝、儒冠不误人、遗子一经、蒙童发端",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "shentong",
+   "chapterTitle": "神童自述 · 科举之路",
+   "chapterSubtitle": "七组：衫短袖大、谒相公、文章渐多、十五登科、乡书升、桂籍、青钱选",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 9,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 11,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 14,
+     "to": 14,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "siji",
+   "chapterTitle": "及第还乡 · 四季",
+   "chapterSubtitle": "六组：禹门三级浪、双亲未老、锦衣归里、春夏秋冬",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 15,
+     "to": 16,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 20,
+     "to": 20,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

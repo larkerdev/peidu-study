@@ -1,0 +1,22 @@
+{
+ "no": 18,
+ "book": "zengguangxianwen",
+ "chapterId": "qinjian",
+ "chapterTitle": "勤与俭",
+ "text": "来说是非者　便是是非人",
+ "plain": "跑来跟你说别人是非的人，自己就是是非之人。听的时候要留一分心。",
+ "talk": "有人跟你讲别人的坏话，你怎么接？",
+ "notes": "",
+ "py": [
+  "lái",
+  "shuō",
+  "shì",
+  "fēi",
+  "zhě",
+  "biàn",
+  "shì",
+  "shì",
+  "fēi",
+  "rén"
+ ]
+}

@@ -1,13 +1,16 @@
 {
  "id": "xuxiaoeryu",
  "title": "续小儿语",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "明 · 吕坤",
  "ageHint": "6–9 岁",
  "intro": "《小儿语》的续篇，更偏做人做事，白话、短句、好念。",
- "promise": "白话短句，好念",
+ "promise": "精选 12 组，一晚一组",
  "track": "诵",
- "level": 1
+ "level": 1,
+ "total": 12,
+ "chapters": 3,
+ "chars": 96
 }

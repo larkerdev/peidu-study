@@ -1,0 +1,22 @@
+{
+ "no": 14,
+ "book": "shentongshi",
+ "chapterId": "shentong",
+ "chapterTitle": "神童自述 · 科举之路",
+ "text": "年少初登第　皇都得意回",
+ "plain": "年纪轻轻考中，从京城春风得意地回来。这几句写的是古代读书人最高兴的一天。",
+ "talk": "最高兴的一天，你会想告诉谁？",
+ "notes": "",
+ "py": [
+  "nián",
+  "shào",
+  "chū",
+  "dēng",
+  "dì",
+  "huáng",
+  "dōu",
+  "dé",
+  "yì",
+  "huí"
+ ]
+}

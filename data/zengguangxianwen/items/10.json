@@ -1,0 +1,32 @@
+{
+ "no": 10,
+ "book": "zengguangxianwen",
+ "chapterId": "rensheng",
+ "chapterTitle": "人情世故",
+ "text": "两人一条心　有钱堪买金　一人一条心　无钱堪买针",
+ "plain": "两个人齐心，能买金；各怀心思，连根针都买不起。齐心比钱重要。",
+ "talk": "两个人一起做事，最怕什么？",
+ "notes": "",
+ "py": [
+  "liǎng",
+  "rén",
+  "yī",
+  "tiáo",
+  "xīn",
+  "yǒu",
+  "qián",
+  "kān",
+  "mǎi",
+  "jīn",
+  "yī",
+  "rén",
+  "yī",
+  "tiáo",
+  "xīn",
+  "wú",
+  "qián",
+  "kān",
+  "mǎi",
+  "zhēn"
+ ]
+}

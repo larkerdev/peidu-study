@@ -1,0 +1,22 @@
+{
+ "no": 8,
+ "book": "zengguangxianwen",
+ "chapterId": "rensheng",
+ "chapterTitle": "人情世故",
+ "text": "钱财如粪土　仁义值千金",
+ "plain": "钱财像粪土一样可舍，仁义才值千金。这话说得狠，意思是轻重有别。",
+ "talk": "什么东西你不会拿来换钱？",
+ "notes": "",
+ "py": [
+  "qián",
+  "cái",
+  "rú",
+  "fèn",
+  "tǔ",
+  "rén",
+  "yì",
+  "zhí",
+  "qiān",
+  "jīn"
+ ]
+}

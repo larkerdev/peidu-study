@@ -1,16 +1,19 @@
 {
  "id": "qianziwen",
  "title": "千字文",
- "subtitle": "第三期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 28 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "南朝 · 周兴嗣",
  "ageHint": "7–12 岁",
  "intro": "一千个不重复的字写成一篇，从天地讲到人事。字不重复，正是识字的好材料。",
- "promise": "一千个字，一个不重",
+ "promise": "精选 28 组，一晚一组",
  "track": "诵",
  "level": 1,
  "src": [
   "zhonghua"
- ]
+ ],
+ "total": 28,
+ "chapters": 4,
+ "chars": 224
 }

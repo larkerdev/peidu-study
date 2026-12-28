@@ -1,0 +1,22 @@
+{
+ "no": 4,
+ "book": "zengguangxianwen",
+ "chapterId": "kaijuan",
+ "chapterTitle": "开卷有益",
+ "text": "近水知鱼性　近山识鸟音",
+ "plain": "靠水住久了懂鱼的习性，靠山住久了听得出鸟叫。经验是住出来的。",
+ "talk": "你熟悉哪样东西，是因为常接触？",
+ "notes": "",
+ "py": [
+  "jìn",
+  "shuǐ",
+  "zhī",
+  "yú",
+  "xìng",
+  "jìn",
+  "shān",
+  "shí",
+  "niǎo",
+  "yīn"
+ ]
+}

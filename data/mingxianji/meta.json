@@ -1,13 +1,16 @@
 {
  "id": "mingxianji",
  "title": "名贤集",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 18 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 佚名",
  "ageHint": "8–12 岁",
  "intro": "四言、五言的格言集，「但行好事，莫问前程」这类句子都在里面。",
- "promise": "一句一句抄在本子上",
+ "promise": "精选 18 组，一晚一组",
  "track": "讲",
- "level": 2
+ "level": 2,
+ "total": 18,
+ "chapters": 3,
+ "chars": 182
 }

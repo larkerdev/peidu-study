@@ -1,0 +1,24 @@
+{
+ "no": 15,
+ "book": "zengguangxianwen",
+ "chapterId": "qinjian",
+ "chapterTitle": "勤与俭",
+ "text": "责人之心责己　恕己之心恕人",
+ "plain": "用要求别人的心要求自己，用原谅自己的心原谅别人。这句换个位置就通了。",
+ "talk": "你对别人和对自己的标准一样吗？",
+ "notes": "",
+ "py": [
+  "zé",
+  "rén",
+  "zhī",
+  "xīn",
+  "zé",
+  "jǐ",
+  "shù",
+  "jǐ",
+  "zhī",
+  "xīn",
+  "shù",
+  "rén"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "no": 12,
+ "book": "zengguangxianwen",
+ "chapterId": "rensheng",
+ "chapterTitle": "人情世故",
+ "text": "长江后浪推前浪　世上新人赶旧人",
+ "plain": "江水一浪推一浪，世上新人接着旧人。这是规律，不必伤感。",
+ "talk": "你觉得哪件事是一代接一代的？",
+ "notes": "",
+ "py": [
+  "cháng",
+  "jiāng",
+  "hòu",
+  "làng",
+  "tuī",
+  "qián",
+  "làng",
+  "shì",
+  "shàng",
+  "xīn",
+  "rén",
+  "gǎn",
+  "jiù",
+  "rén"
+ ]
+}

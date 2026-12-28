@@ -1,0 +1,23 @@
+{
+ "no": 7,
+ "book": "shenglvqimeng",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 晨对午",
+ "text": "晨对午　夏对冬　下饷对高舂",
+ "plain": "早晨对正午，夏天对冬天。下饷、高舂都是古人说时辰、劳作的说法。",
+ "talk": "一天里你最喜欢哪个时辰？",
+ "notes": "",
+ "py": [
+  "chén",
+  "duì",
+  "wǔ",
+  "xià",
+  "duì",
+  "dōng",
+  "xià",
+  "xiǎng",
+  "duì",
+  "gāo",
+  "chōng"
+ ]
+}

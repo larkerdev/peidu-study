@@ -226,6 +226,7 @@ def main():
     items_total = 0
     chap_total = 0
     built = []
+    built_map = {}
     for b in books_meta:
         src_dir = os.path.join(SRC, b["id"])
         has_root_src = b["id"] == "dizigui"
@@ -234,6 +235,7 @@ def main():
         spec = DIZIGUI if b["id"] == "dizigui" else {"id": b["id"], "title": b["title"]}
         _meta, n_items, n_chaps = build_book(spec, books_meta)
         built.append((b["title"], b["id"], n_items, n_chaps))
+        built_map[b["id"]] = (n_items, n_chaps)
         if b["id"] == "dizigui":
             items, chapters = n_items, n_chaps
         else:
@@ -243,9 +245,9 @@ def main():
     groups = site_meta.get("groups", [])
     shelf = []
     for b in books_meta:
-        if b["id"] == "dizigui":
+        if b["id"] in built_map:
             b = dict(b)
-            b.update({"total": items, "chapters": chapters})
+            b.update({"total": built_map[b["id"]][0], "chapters": built_map[b["id"]][1]})
         # 筹备中的书也各自有 meta.json（只缺 chapter / items）
         if b["id"] not in ("dizigui",) and b["status"] != "online":
             dump(os.path.join(OUT, b["id"], "meta.json"), b)

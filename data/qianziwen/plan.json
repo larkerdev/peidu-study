@@ -1,0 +1,166 @@
+{
+ "book": "qianziwen",
+ "title": "千字文",
+ "total": 28,
+ "weeks": 4,
+ "blocks": 20,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "tiandi",
+   "chapterTitle": "天地开辟",
+   "chapterSubtitle": "七组：天地的颜色、日月星辰、四季寒暑、云雨霜露、金玉与宝剑",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "wenzi",
+   "chapterTitle": "文字与帝王",
+   "chapterSubtitle": "七组：蔬果海河、上古官名、造字制衣、禅让与征伐、垂拱而治",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 9,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 11,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 14,
+     "to": 14,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "xiushen",
+   "chapterTitle": "修身之本",
+   "chapterSubtitle": "七组：爱民归附、太平之象、身体发肤、五常、改过与记能",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 15,
+     "to": 16,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 17,
+     "to": 18,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 20,
+     "to": 20,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 21,
+     "to": 21,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "chapterId": "deye",
+   "chapterTitle": "德行与惜时",
+   "chapterSubtitle": "七组：不论人短、信与器量、丝染羔羊、效贤作圣、德名形影、祸福、寸阴",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 22,
+     "to": 23,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 24,
+     "to": 25,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 26,
+     "to": 26,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 27,
+     "to": 27,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 28,
+     "to": 28,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

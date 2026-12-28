@@ -1,0 +1,25 @@
+{
+ "no": 5,
+ "book": "tongmengxuzhi",
+ "chapterId": "dushu",
+ "chapterTitle": "读书写字",
+ "text": "将书册齐整顿放　正身体　对书册",
+ "plain": "把书摆齐放正，身子坐正，正对着书。古人体会到：姿势正，注意力才稳。",
+ "talk": "你现在坐着，背是直的吗？",
+ "notes": "",
+ "py": [
+  "jiāng",
+  "shū",
+  "cè",
+  "qí",
+  "zhěng",
+  "dùn",
+  "fàng",
+  "zhèng",
+  "shēn",
+  "tǐ",
+  "duì",
+  "shū",
+  "cè"
+ ]
+}

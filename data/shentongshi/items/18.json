@@ -1,0 +1,22 @@
+{
+ "no": 18,
+ "book": "shentongshi",
+ "chapterId": "siji",
+ "chapterTitle": "及第还乡 · 四季",
+ "text": "春游芳草地　夏赏绿荷池",
+ "plain": "春天在草地上走，夏天看荷池的绿。这四句是《神童诗》里最轻松的一段。",
+ "talk": "春天你最喜欢去哪儿？",
+ "notes": "",
+ "py": [
+  "chūn",
+  "yóu",
+  "fāng",
+  "cǎo",
+  "dì",
+  "xià",
+  "shǎng",
+  "lǜ",
+  "hé",
+  "chí"
+ ]
+}

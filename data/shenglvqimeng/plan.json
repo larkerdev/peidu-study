@@ -1,0 +1,127 @@
+{
+ "book": "shenglvqimeng",
+ "title": "声律启蒙",
+ "total": 18,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yidong",
+   "chapterTitle": "一东 · 云对雨",
+   "chapterSubtitle": "六组：云雨风雪、来鸿去燕、三尺剑六钧弓、清暑殿广寒宫、两岸晓烟、沿对革",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "erdong",
+   "chapterTitle": "二冬 · 晨对午",
+   "chapterSubtitle": "六组：晨午夏冬、高舂、垂钓荷锄、宫花禁柳、唐库汉宫、池中濯足",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 8,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "sanjiang",
+   "chapterTitle": "三江 · 奇对偶",
+   "chapterSubtitle": "六组：奇偶只双、海树江花、四收列国、跨凤乘龙、酒量茶铛、百尺楼头",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 13,
+     "to": 14,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 15,
+     "to": 15,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

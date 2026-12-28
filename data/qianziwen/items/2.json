@@ -1,0 +1,20 @@
+{
+ "no": 2,
+ "book": "qianziwen",
+ "chapterId": "tiandi",
+ "chapterTitle": "天地开辟",
+ "text": "日月盈昃　辰宿列张",
+ "plain": "太阳升到正中会偏西，月亮圆了会缺；星星按各自的位次排满夜空。盈是满，昃是太阳偏西。",
+ "talk": "月亮从弯到圆，要多少天？",
+ "notes": "",
+ "py": [
+  "rì",
+  "yuè",
+  "yíng",
+  "zè",
+  "chén",
+  "sù",
+  "liè",
+  "zhāng"
+ ]
+}

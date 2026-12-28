@@ -1,0 +1,32 @@
+{
+ "no": 8,
+ "book": "shentongshi",
+ "chapterId": "shentong",
+ "chapterTitle": "神童自述 · 科举之路",
+ "text": "神童衫子短　袖大惹春风　未去朝天子　先来谒相公",
+ "plain": "写这首诗的孩子说自己衣裳还短，袖子倒大，先来拜见宰相。汪洙九岁能诗，人称神童。",
+ "talk": "九岁的孩子能写诗，你觉得最难的是哪一步？",
+ "notes": "",
+ "py": [
+  "shén",
+  "tóng",
+  "shān",
+  "zi",
+  "duǎn",
+  "xiù",
+  "dà",
+  "rě",
+  "chūn",
+  "fēng",
+  "wèi",
+  "qù",
+  "cháo",
+  "tiān",
+  "zi",
+  "xiān",
+  "lái",
+  "yè",
+  "xiàng",
+  "gōng"
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "book": "mingxianji",
+ "title": "名贤集",
+ "total": 18,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "haoshi",
+   "chapterTitle": "但行好事",
+   "chapterSubtitle": "六组：莫问前程、与人方便、久而敬之、远虑、思己过、不作皱眉事",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "zhongyan",
+   "chapterTitle": "良药忠言",
+   "chapterSubtitle": "六组：苦口良药、家和、寸金寸阴、见易学难、人而无信、坦荡荡",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 8,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "shanyu",
+   "chapterTitle": "积善与自省",
+   "chapterSubtitle": "六组：积善余庆、三人有师、莫笑白头、得宠思辱、不笑人短",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 13,
+     "to": 14,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 15,
+     "to": 15,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

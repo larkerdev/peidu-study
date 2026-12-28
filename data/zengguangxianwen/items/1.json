@@ -1,0 +1,20 @@
+{
+ "no": 1,
+ "book": "zengguangxianwen",
+ "chapterId": "kaijuan",
+ "chapterTitle": "开卷有益",
+ "text": "昔时贤文　诲汝谆谆",
+ "plain": "从前的贤人写过这些话，恳切地教你。谆谆是不厌其烦的样子。",
+ "talk": "有谁对你说过很多遍同一句话？",
+ "notes": "",
+ "py": [
+  "xī",
+  "shí",
+  "xián",
+  "wén",
+  "huì",
+  "rǔ",
+  "zhūn",
+  "zhūn"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "no": 1,
+ "book": "zhuzijiaxun",
+ "chapterId": "qiju",
+ "chapterTitle": "黎明即起",
+ "text": "黎明即起　洒扫庭除　要内外整洁",
+ "plain": "天亮就起来，把院子扫干净，里里外外收拾整齐。治家从扫地开始。",
+ "talk": "你早上起来第一件事做什么？",
+ "notes": "",
+ "py": [
+  "lí",
+  "míng",
+  "jí",
+  "qǐ",
+  "sǎ",
+  "sǎo",
+  "tíng",
+  "chú",
+  "yào",
+  "nèi",
+  "wài",
+  "zhěng",
+  "jié"
+ ]
+}

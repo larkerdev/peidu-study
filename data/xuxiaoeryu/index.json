@@ -1,0 +1,26 @@
+{
+ "id": "xuxiaoeryu",
+ "title": "续小儿语",
+ "total": 12,
+ "chars": 96,
+ "chapters": [
+  {
+   "id": "cixin",
+   "title": "心要慈悲",
+   "subtitle": "四组：慈悲方便、不刻薄、不积财不结怨、睡得安然",
+   "count": 4
+  },
+  {
+   "id": "xianku",
+   "title": "要甜先苦",
+   "subtitle": "四组：先苦后甜、屈得下才跳得高、听人劝、当局者迷",
+   "count": 4
+  },
+  {
+   "id": "shengji",
+   "title": "白日所为",
+   "subtitle": "四组：夜来省己、是恶当惊、人誉我谦、自夸自败",
+   "count": 4
+  }
+ ]
+}

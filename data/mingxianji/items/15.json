@@ -1,0 +1,26 @@
+{
+ "no": 15,
+ "book": "mingxianji",
+ "chapterId": "shanyu",
+ "chapterTitle": "积善与自省",
+ "text": "少年休笑白头翁　花开能有几时红",
+ "plain": "年轻人别笑老人，花开得再红也有谢的时候。这句讲的是时间。",
+ "talk": "人会老，这句话你听着什么感觉？",
+ "notes": "",
+ "py": [
+  "shào",
+  "nián",
+  "xiū",
+  "xiào",
+  "bái",
+  "tóu",
+  "wēng",
+  "huā",
+  "kāi",
+  "néng",
+  "yǒu",
+  "jǐ",
+  "shí",
+  "hóng"
+ ]
+}

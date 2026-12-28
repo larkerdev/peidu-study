@@ -1,0 +1,22 @@
+{
+ "no": 8,
+ "book": "mingxianji",
+ "chapterId": "zhongyan",
+ "chapterTitle": "良药忠言",
+ "text": "家和贫也好　不义富如何",
+ "plain": "家里和睦，穷一点也好；来路不正的富，又算什么呢。",
+ "talk": "「和」值多少钱？",
+ "notes": "",
+ "py": [
+  "jiā",
+  "hé",
+  "pín",
+  "yě",
+  "hǎo",
+  "bú",
+  "yì",
+  "fù",
+  "rú",
+  "hé"
+ ]
+}

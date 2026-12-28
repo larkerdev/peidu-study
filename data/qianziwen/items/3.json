@@ -1,0 +1,20 @@
+{
+ "no": 3,
+ "book": "qianziwen",
+ "chapterId": "tiandi",
+ "chapterTitle": "天地开辟",
+ "text": "寒来暑往　秋收冬藏",
+ "plain": "冷天过去热天来，秋天收粮食，冬天收进仓。一年四季各有各该做的事。",
+ "talk": "我们家冬天囤的是什么？",
+ "notes": "",
+ "py": [
+  "hán",
+  "lái",
+  "shǔ",
+  "wǎng",
+  "qiū",
+  "shōu",
+  "dōng",
+  "cáng"
+ ]
+}

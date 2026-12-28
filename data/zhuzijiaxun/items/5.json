@@ -1,0 +1,24 @@
+{
+ "no": 5,
+ "book": "zhuzijiaxun",
+ "chapterId": "qiju",
+ "chapterTitle": "黎明即起",
+ "text": "宜未雨而绸缪　毋临渴而掘井",
+ "plain": "下雨前就把门窗修好，别等渴了才挖井。绸缪是捆扎修补。",
+ "talk": "有什么事该提前准备？",
+ "notes": "",
+ "py": [
+  "yí",
+  "wèi",
+  "yǔ",
+  "ér",
+  "chóu",
+  "móu",
+  "wú",
+  "lín",
+  "kě",
+  "ér",
+  "jué",
+  "jǐng"
+ ]
+}

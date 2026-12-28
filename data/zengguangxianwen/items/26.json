@@ -1,0 +1,24 @@
+{
+ "no": 26,
+ "book": "zengguangxianwen",
+ "chapterId": "qubu",
+ "chapterTitle": "取舍与分寸",
+ "text": "水至清则无鱼　人太察则无谋",
+ "plain": "水太清鱼就没了，人太挑剔就没人愿意给你出主意。察是苛察。",
+ "talk": "太较真的人，身边人多吗？",
+ "notes": "",
+ "py": [
+  "shuǐ",
+  "zhì",
+  "qīng",
+  "zé",
+  "wú",
+  "yú",
+  "rén",
+  "tài",
+  "chá",
+  "zé",
+  "wú",
+  "móu"
+ ]
+}

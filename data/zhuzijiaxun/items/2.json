@@ -1,0 +1,25 @@
+{
+ "no": 2,
+ "book": "zhuzijiaxun",
+ "chapterId": "qiju",
+ "chapterTitle": "黎明即起",
+ "text": "既昏便息　关锁门户　必亲自检点",
+ "plain": "天黑了就歇息，门窗要亲自检查一遍。安全的事不能托给别人。",
+ "talk": "睡前我们家会检查什么？",
+ "notes": "",
+ "py": [
+  "jì",
+  "hūn",
+  "biàn",
+  "xī",
+  "guān",
+  "suǒ",
+  "mén",
+  "hù",
+  "bì",
+  "qīn",
+  "zì",
+  "jiǎn",
+  "diǎn"
+ ]
+}

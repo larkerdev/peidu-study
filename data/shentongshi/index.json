@@ -1,0 +1,26 @@
+{
+ "id": "shentongshi",
+ "title": "神童诗",
+ "total": 20,
+ "chars": 250,
+ "chapters": [
+  {
+   "id": "quanxue",
+   "title": "劝学 · 读书自立",
+   "subtitle": "七组：读书高、勤学立身、学乃身之宝、儒冠不误人、遗子一经、蒙童发端",
+   "count": 7
+  },
+  {
+   "id": "shentong",
+   "title": "神童自述 · 科举之路",
+   "subtitle": "七组：衫短袖大、谒相公、文章渐多、十五登科、乡书升、桂籍、青钱选",
+   "count": 7
+  },
+  {
+   "id": "siji",
+   "title": "及第还乡 · 四季",
+   "subtitle": "六组：禹门三级浪、双亲未老、锦衣归里、春夏秋冬",
+   "count": 6
+  }
+ ]
+}

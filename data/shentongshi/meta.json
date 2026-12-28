@@ -1,13 +1,16 @@
 {
  "id": "shentongshi",
  "title": "神童诗",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 20 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 汪洙（传）",
  "ageHint": "6–10 岁",
  "intro": "旧时童子读的诗，「天子重英豪，文章教尔曹」，读来朗朗上口。",
- "promise": "旧时童子的第一本诗",
+ "promise": "精选 20 组，一晚一组",
  "track": "诵",
- "level": 1
+ "level": 1,
+ "total": 20,
+ "chapters": 3,
+ "chars": 250
 }

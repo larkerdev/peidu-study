@@ -1,0 +1,20 @@
+{
+ "no": 17,
+ "book": "qianziwen",
+ "chapterId": "xiushen",
+ "chapterTitle": "修身之本",
+ "text": "鸣凤在竹　白驹食场",
+ "plain": "凤凰在竹林里鸣叫，白马在场上吃草。古人用这样的画面形容天下太平。",
+ "talk": "太平的日子，你觉得是什么样子？",
+ "notes": "",
+ "py": [
+  "míng",
+  "fèng",
+  "zài",
+  "zhú",
+  "bái",
+  "jū",
+  "shí",
+  "chǎng"
+ ]
+}

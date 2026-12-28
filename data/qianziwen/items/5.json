@@ -1,0 +1,20 @@
+{
+ "no": 5,
+ "book": "qianziwen",
+ "chapterId": "tiandi",
+ "chapterTitle": "天地开辟",
+ "text": "云腾致雨　露结为霜",
+ "plain": "水汽升到天上成了云，云落下来就是雨；夜里草叶上的露水，遇冷结成白霜。",
+ "talk": "早上草上有霜的时候，是几月？",
+ "notes": "",
+ "py": [
+  "yún",
+  "téng",
+  "zhì",
+  "yǔ",
+  "lù",
+  "jié",
+  "wèi",
+  "shuāng"
+ ]
+}

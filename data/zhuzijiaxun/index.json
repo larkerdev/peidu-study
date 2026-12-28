@@ -1,0 +1,32 @@
+{
+ "id": "zhuzijiaxun",
+ "title": "朱子家训",
+ "total": 26,
+ "chars": 263,
+ "chapters": [
+  {
+   "id": "qiju",
+   "title": "黎明即起",
+   "subtitle": "六组：洒扫、关锁、一粥一饭、未雨绸缪、俭约",
+   "count": 6
+  },
+  {
+   "id": "qiju2",
+   "title": "器具与子孙",
+   "subtitle": "六组：器物求洁、饮食求精、不营华屋、祭祀、读书、教子",
+   "count": 6
+  },
+  {
+   "id": "daili",
+   "title": "待人接物",
+   "subtitle": "六组：不贪财、不占便宜、恤贫、刻薄、分多润寡、法肃辞严",
+   "count": 6
+  },
+  {
+   "id": "chushi",
+   "title": "处世之心",
+   "subtitle": "八组：不争讼、不多言、施惠受恩、留余地、妒忌、真善恶恶、家和、读书",
+   "count": 8
+  }
+ ]
+}
