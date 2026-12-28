@@ -20,20 +20,20 @@
  {
   "id": "sanzijing",
   "title": "三字经",
-  "subtitle": "第二期 · 上篇已上线",
+  "subtitle": "第二期 · 上中篇已上线",
   "status": "online",
   "group": "mengxue",
   "era": "宋 · 王应麟（传）",
   "ageHint": "6–10 岁",
-  "intro": "三字一句，读起来有节奏。上篇十八组：从「人之初」讲到「此五常」，教养、孝弟、数字方位与五行五常都在里面；中篇经史、下篇历史随后补。",
-  "promise": "上篇十八组，一晚一组",
+  "intro": "三字一句，读起来有节奏。已上线五章三十一组：教养、孝弟、数字方位五行五常、六谷六畜七情八音九族十义、读书次第；下篇历史与勤学故事随后补。",
+  "promise": "上中篇三十一组，一晚一组",
   "track": "诵",
   "level": 1,
   "src": [
    "zhonghua"
   ],
-  "total": 18,
-  "chapters": 3
+  "total": 31,
+  "chapters": 5
  },
  {
   "id": "baijiaxing",

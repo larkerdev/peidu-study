@@ -1,9 +1,9 @@
 {
  "book": "sanzijing",
  "title": "三字经",
- "total": 18,
- "weeks": 3,
- "blocks": 13,
+ "total": 31,
+ "weeks": 5,
+ "blocks": 22,
  "perDay": "2–4 条，十来分钟",
  "list": [
   {
@@ -107,6 +107,78 @@
      "day": 5,
      "from": 18,
      "to": 18,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "chapterId": "mingwu",
+   "chapterTitle": "六谷六畜 · 七情八音九族十义",
+   "chapterSubtitle": "接着上篇的名物：吃喝、性情、亲族、伦理",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 20,
+     "to": 20,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 21,
+     "to": 21,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 22,
+     "to": 22,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "chapterId": "dushu",
+   "chapterTitle": "凡训蒙 · 读书次第",
+   "chapterSubtitle": "从识字到四书、六经、诸子：古人给的读书顺序",
+   "count": 9,
+   "days": [
+    {
+     "day": 1,
+     "from": 23,
+     "to": 24,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 25,
+     "to": 26,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 27,
+     "to": 28,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 29,
+     "to": 30,
+     "n": 2
+    },
+    {
+     "day": 5,
+     "from": 31,
+     "to": 31,
      "n": 1
     }
    ]

@@ -1,8 +1,8 @@
 {
  "id": "sanzijing",
  "title": "三字经",
- "total": 18,
- "chars": 216,
+ "total": 31,
+ "chars": 522,
  "chapters": [
   {
    "id": "jiaoyu",
@@ -21,6 +21,18 @@
    "title": "首孝弟 · 数、时、方、行、常",
    "subtitle": "八组名物常识：数字、三才三光、四时四方、五行五常",
    "count": 8
+  },
+  {
+   "id": "mingwu",
+   "title": "六谷六畜 · 七情八音九族十义",
+   "subtitle": "接着上篇的名物：吃喝、性情、亲族、伦理",
+   "count": 4
+  },
+  {
+   "id": "dushu",
+   "title": "凡训蒙 · 读书次第",
+   "subtitle": "从识字到四书、六经、诸子：古人给的读书顺序",
+   "count": 9
   }
  ]
 }
