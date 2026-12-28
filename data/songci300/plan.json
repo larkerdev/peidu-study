@@ -1,0 +1,73 @@
+{
+ "book": "songci300",
+ "title": "宋词三百首",
+ "total": 6,
+ "weeks": 3,
+ "blocks": 6,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "songbie",
+   "chapterTitle": "送别羁旅",
+   "chapterSubtitle": "三首：雨霖铃、苏幕遮、卜算子·我住长江头",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "xiangsi",
+   "chapterTitle": "相思闲愁",
+   "chapterSubtitle": "两首：一剪梅、蝶恋花·槛菊愁烟兰泣露",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "xianqing",
+   "chapterTitle": "闲情一喻",
+   "chapterSubtitle": "一首：青玉案·凌波不过横塘路",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

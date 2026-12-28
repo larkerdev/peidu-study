@@ -517,67 +517,67 @@
    "seq": 47,
    "id": "songci",
    "title": "宋词 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:05",
+   "planAt": ""
   },
   {
    "seq": 48,
    "id": "songci300",
    "title": "宋词三百首",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 6,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:28",
+   "planAt": ""
   },
   {
    "seq": 49,
    "id": "dufu",
    "title": "杜甫诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:08",
+   "planAt": ""
   },
   {
    "seq": 50,
    "id": "yuefu",
    "title": "汉乐府 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 6,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:20",
+   "planAt": ""
   },
   {
    "seq": 51,
    "id": "sushi",
    "title": "苏轼诗词选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:12",
+   "planAt": ""
   },
   {
    "seq": 52,
    "id": "taoshi",
    "title": "陶渊明诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 8,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:16",
+   "planAt": ""
   },
   {
    "seq": 53,
@@ -588,18 +588,18 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 54,
    "id": "gushi19",
    "title": "古诗十九首",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 6,
+   "chapters": 3,
+   "processedAt": "2026-12-29 01:24",
+   "planAt": ""
   },
   {
    "seq": 55,
@@ -610,7 +610,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 56,
@@ -621,7 +621,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 57,
@@ -632,7 +632,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 58,
@@ -643,7 +643,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 59,
@@ -654,7 +654,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 60,
@@ -665,7 +665,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 61,
@@ -676,7 +676,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 62,
@@ -687,7 +687,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 63,
@@ -698,7 +698,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 64,
@@ -709,7 +709,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 65,
@@ -720,7 +720,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 66,
@@ -731,7 +731,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 67,
@@ -742,7 +742,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 68,
@@ -753,7 +753,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 69,
@@ -764,7 +764,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 70,
@@ -775,7 +775,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 71,
@@ -786,7 +786,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 72,
@@ -797,7 +797,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 73,
@@ -808,7 +808,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 74,
@@ -819,7 +819,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 75,
@@ -830,7 +830,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 76,
@@ -841,7 +841,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 77,
@@ -852,7 +852,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 78,
@@ -863,7 +863,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 79,
@@ -874,7 +874,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 80,
@@ -885,7 +885,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 81,
@@ -896,7 +896,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 82,
@@ -907,7 +907,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 83,
@@ -918,7 +918,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 84,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "planAt": "2027-01-05 21:40"
   },
   {
    "seq": 85,
@@ -940,7 +940,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "planAt": "2027-01-05 21:40"
   },
   {
    "seq": 86,
@@ -951,7 +951,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "planAt": "2027-01-05 21:40"
   },
   {
    "seq": 87,
@@ -962,7 +962,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-07 21:40"
+   "planAt": "2027-01-05 21:40"
   },
   {
    "seq": 88,
@@ -973,7 +973,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-07 21:40"
+   "planAt": "2027-01-05 21:40"
   },
   {
    "seq": 89,
@@ -984,7 +984,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-07 21:40"
+   "planAt": "2027-01-06 21:40"
   },
   {
    "seq": 90,
@@ -995,7 +995,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-07 21:40"
+   "planAt": "2027-01-06 21:40"
   },
   {
    "seq": 91,
@@ -1006,7 +1006,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-07 21:40"
+   "planAt": "2027-01-06 21:40"
   },
   {
    "seq": 92,
@@ -1017,7 +1017,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-08 21:40"
+   "planAt": "2027-01-06 21:40"
   },
   {
    "seq": 93,
@@ -1028,7 +1028,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-08 21:40"
+   "planAt": "2027-01-06 21:40"
   }
  ]
 }

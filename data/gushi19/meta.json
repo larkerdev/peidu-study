@@ -1,14 +1,18 @@
 {
  "id": "gushi19",
  "title": "古诗十九首",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 6 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "汉 · 佚名",
  "ageHint": "10–12 岁",
- "intro": "汉末的无名之作，「行行重行行」，句子浅、情意深，最适合大孩子。",
- "promise": "句子浅，情意深",
+ "intro": "选古诗十九首离别、望月、知音六首，体会古典抒情诗的含蓄与分寸。",
+ "promise": "精选 6 首，一晚一首",
  "track": "诵",
  "level": 3,
- "seq": 54
+ "seq": 54,
+ "processedAt": "2026-12-29 01:24",
+ "total": 6,
+ "chapters": 3,
+ "chars": 340
 }

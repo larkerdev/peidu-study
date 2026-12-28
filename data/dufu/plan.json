@@ -1,0 +1,97 @@
+{
+ "book": "dufu",
+ "title": "杜甫诗选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jingwu",
+   "chapterTitle": "写景状物",
+   "chapterSubtitle": "四首：春夜喜雨、绝句两首、江畔独步寻花",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "youhuai",
+   "chapterTitle": "忧怀家国",
+   "chapterSubtitle": "四首：春望、闻官军收河南河北、月夜忆舍弟、登高",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "denggao",
+   "chapterTitle": "登高抒怀",
+   "chapterSubtitle": "两首：望岳、旅夜书怀",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

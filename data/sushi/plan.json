@@ -1,0 +1,97 @@
+{
+ "book": "sushi",
+ "title": "苏轼诗词选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "liqu",
+   "chapterTitle": "写景理趣",
+   "chapterSubtitle": "五首：题西林壁、饮湖上初晴后雨、惠崇春江晚景、赠刘景文、望湖楼醉书",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "kuangda",
+   "chapterTitle": "旷达襟怀",
+   "chapterSubtitle": "三首：定风波、卜算子·黄州定慧院寓居作、浣溪沙·游蕲水清泉寺",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "yonghuai",
+   "chapterTitle": "怀古言志",
+   "chapterSubtitle": "两首：江城子·密州出猎、念奴娇·赤壁怀古",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

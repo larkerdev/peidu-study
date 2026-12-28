@@ -1,0 +1,26 @@
+{
+ "id": "dufu",
+ "title": "杜甫诗选",
+ "total": 10,
+ "chars": 388,
+ "chapters": [
+  {
+   "id": "jingwu",
+   "title": "写景状物",
+   "subtitle": "四首：春夜喜雨、绝句两首、江畔独步寻花",
+   "count": 4
+  },
+  {
+   "id": "youhuai",
+   "title": "忧怀家国",
+   "subtitle": "四首：春望、闻官军收河南河北、月夜忆舍弟、登高",
+   "count": 4
+  },
+  {
+   "id": "denggao",
+   "title": "登高抒怀",
+   "subtitle": "两首：望岳、旅夜书怀",
+   "count": 2
+  }
+ ]
+}

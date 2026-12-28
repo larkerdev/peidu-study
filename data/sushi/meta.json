@@ -1,14 +1,18 @@
 {
  "id": "sushi",
  "title": "苏轼诗词选",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "宋 · 苏轼",
  "ageHint": "9–12 岁",
- "intro": "诗、词、文都有好懂的，「但愿人长久」「竹杖芒鞋轻胜马」。",
- "promise": "一个人，三种体裁",
+ "intro": "选苏轼写景、旷达、怀古十首名篇，读开阔胸襟与乐观态度。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 2,
- "seq": 51
+ "seq": 51,
+ "processedAt": "2026-12-29 01:12",
+ "total": 10,
+ "chapters": 3,
+ "chars": 458
 }

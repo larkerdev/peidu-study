@@ -1,0 +1,26 @@
+{
+ "id": "taoshi",
+ "title": "陶渊明诗选",
+ "total": 8,
+ "chars": 493,
+ "chapters": [
+  {
+   "id": "tianyuan",
+   "title": "田园村居",
+   "subtitle": "四首：饮酒·其五、归园田居其一、其三、杂诗·其一",
+   "count": 4
+  },
+  {
+   "id": "yonghuai",
+   "title": "夜中咏怀",
+   "subtitle": "一首：杂诗·其二",
+   "count": 1
+  },
+  {
+   "id": "wenci",
+   "title": "文辞名篇",
+   "subtitle": "三段：桃花源记两段、归去来兮辞一段",
+   "count": 3
+  }
+ ]
+}

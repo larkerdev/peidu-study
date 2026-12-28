@@ -1,0 +1,26 @@
+{
+ "id": "sushi",
+ "title": "苏轼诗词选",
+ "total": 10,
+ "chars": 458,
+ "chapters": [
+  {
+   "id": "liqu",
+   "title": "写景理趣",
+   "subtitle": "五首：题西林壁、饮湖上初晴后雨、惠崇春江晚景、赠刘景文、望湖楼醉书",
+   "count": 5
+  },
+  {
+   "id": "kuangda",
+   "title": "旷达襟怀",
+   "subtitle": "三首：定风波、卜算子·黄州定慧院寓居作、浣溪沙·游蕲水清泉寺",
+   "count": 3
+  },
+  {
+   "id": "yonghuai",
+   "title": "怀古言志",
+   "subtitle": "两首：江城子·密州出猎、念奴娇·赤壁怀古",
+   "count": 2
+  }
+ ]
+}

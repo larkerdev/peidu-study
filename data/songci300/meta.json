@@ -1,14 +1,18 @@
 {
  "id": "songci300",
  "title": "宋词三百首",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 6 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "清 · 朱祖谋 编",
  "ageHint": "9–12 岁",
- "intro": "词的正选本，先读小令，长调留到以后。",
- "promise": "先读小令",
+ "intro": "与宋词选读错开，再选送别、相思、闲情六首名篇，补读宋词抒情传统。",
+ "promise": "精选 6 首，一晚一首",
  "track": "诵",
  "level": 2,
- "seq": 48
+ "seq": 48,
+ "processedAt": "2026-12-29 01:28",
+ "total": 6,
+ "chapters": 3,
+ "chars": 396
 }

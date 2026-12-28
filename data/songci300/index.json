@@ -1,0 +1,26 @@
+{
+ "id": "songci300",
+ "title": "宋词三百首",
+ "total": 6,
+ "chars": 396,
+ "chapters": [
+  {
+   "id": "songbie",
+   "title": "送别羁旅",
+   "subtitle": "三首：雨霖铃、苏幕遮、卜算子·我住长江头",
+   "count": 3
+  },
+  {
+   "id": "xiangsi",
+   "title": "相思闲愁",
+   "subtitle": "两首：一剪梅、蝶恋花·槛菊愁烟兰泣露",
+   "count": 2
+  },
+  {
+   "id": "xianqing",
+   "title": "闲情一喻",
+   "subtitle": "一首：青玉案·凌波不过横塘路",
+   "count": 1
+  }
+ ]
+}

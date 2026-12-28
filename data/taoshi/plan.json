@@ -1,0 +1,85 @@
+{
+ "book": "taoshi",
+ "title": "陶渊明诗选",
+ "total": 8,
+ "weeks": 3,
+ "blocks": 8,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "tianyuan",
+   "chapterTitle": "田园村居",
+   "chapterSubtitle": "四首：饮酒·其五、归园田居其一、其三、杂诗·其一",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "yonghuai",
+   "chapterTitle": "夜中咏怀",
+   "chapterSubtitle": "一首：杂诗·其二",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "wenci",
+   "chapterTitle": "文辞名篇",
+   "chapterSubtitle": "三段：桃花源记两段、归去来兮辞一段",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "book": "songci",
+ "title": "宋词 · 选读",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shanshui",
+   "chapterTitle": "山水田园",
+   "chapterSubtitle": "三首：渔歌子、清平乐·村居、西江月·夜行黄沙道中",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "xieqing",
+   "chapterTitle": "写景抒怀",
+   "chapterSubtitle": "三首：李清照两首如梦令、王观卜算子·送鲍浩然之浙东",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "yongzhi",
+   "chapterTitle": "咏志怀远",
+   "chapterSubtitle": "四首：水调歌头、青玉案·元夕、相见欢、丑奴儿·书博山道中壁",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

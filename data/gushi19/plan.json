@@ -1,0 +1,73 @@
+{
+ "book": "gushi19",
+ "title": "古诗十九首",
+ "total": 6,
+ "weeks": 3,
+ "blocks": 6,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "libie",
+   "chapterTitle": "离别相思",
+   "chapterSubtitle": "三首：行行重行行、涉江采芙蓉、庭中有奇树",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "wangyue",
+   "chapterTitle": "望月怀人",
+   "chapterSubtitle": "两首：明月何皎皎、迢迢牵牛星",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "zhiyin",
+   "chapterTitle": "知音感慨",
+   "chapterSubtitle": "一首：西北有高楼",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

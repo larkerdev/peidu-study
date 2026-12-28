@@ -1,0 +1,26 @@
+{
+ "id": "yuefu",
+ "title": "汉乐府 · 选读",
+ "total": 6,
+ "chars": 325,
+ "chapters": [
+  {
+   "id": "shengqing",
+   "title": "民生抒情",
+   "subtitle": "三首：江南、长歌行、十五从军征",
+   "count": 3
+  },
+  {
+   "id": "renwu",
+   "title": "人物剪影",
+   "subtitle": "两段：陌上桑节选、饮马长城窟行节选",
+   "count": 2
+  },
+  {
+   "id": "juejue",
+   "title": "决绝自守",
+   "subtitle": "一首：白头吟",
+   "count": 1
+  }
+ ]
+}

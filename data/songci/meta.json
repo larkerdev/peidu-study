@@ -1,14 +1,18 @@
 {
  "id": "songci",
  "title": "宋词 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "宋 · 各家",
  "ageHint": "8–12 岁",
- "intro": "选苏轼、李清照、辛弃疾几首好懂的，先读景与情，不抠典故。",
- "promise": "先读景与情",
+ "intro": "选张志和、辛弃疾、李清照、苏轼、王观等十首小令，山水田园、送别怀远，先读景与情。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 2,
- "seq": 47
+ "seq": 47,
+ "processedAt": "2026-12-29 01:05",
+ "total": 10,
+ "chapters": 3,
+ "chars": 475
 }

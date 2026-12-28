@@ -1,0 +1,73 @@
+{
+ "book": "yuefu",
+ "title": "汉乐府 · 选读",
+ "total": 6,
+ "weeks": 3,
+ "blocks": 6,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shengqing",
+   "chapterTitle": "民生抒情",
+   "chapterSubtitle": "三首：江南、长歌行、十五从军征",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "renwu",
+   "chapterTitle": "人物剪影",
+   "chapterSubtitle": "两段：陌上桑节选、饮马长城窟行节选",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "juejue",
+   "chapterTitle": "决绝自守",
+   "chapterSubtitle": "一首：白头吟",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

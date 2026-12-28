@@ -1,0 +1,26 @@
+{
+ "id": "gushi19",
+ "title": "古诗十九首",
+ "total": 6,
+ "chars": 340,
+ "chapters": [
+  {
+   "id": "libie",
+   "title": "离别相思",
+   "subtitle": "三首：行行重行行、涉江采芙蓉、庭中有奇树",
+   "count": 3
+  },
+  {
+   "id": "wangyue",
+   "title": "望月怀人",
+   "subtitle": "两首：明月何皎皎、迢迢牵牛星",
+   "count": 2
+  },
+  {
+   "id": "zhiyin",
+   "title": "知音感慨",
+   "subtitle": "一首：西北有高楼",
+   "count": 1
+  }
+ ]
+}
