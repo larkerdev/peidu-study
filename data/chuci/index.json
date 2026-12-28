@@ -1,0 +1,14 @@
+{
+ "id": "chuci",
+ "title": "楚辞 · 选读",
+ "total": 6,
+ "chars": 81,
+ "chapters": [
+  {
+   "id": "lixiao",
+   "title": "离骚九歌",
+   "subtitle": "六条：求索、忧民、不悔、餐英、秋风、代序",
+   "count": 6
+  }
+ ]
+}

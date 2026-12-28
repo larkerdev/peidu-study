@@ -426,8 +426,8 @@
  {
   "id": "guwenguanzhi",
   "title": "古文观止 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 8 条 · 已上线",
+  "status": "online",
   "group": "shiwen",
   "era": "清 · 吴楚材 编",
   "ageHint": "10–12 岁",
@@ -436,16 +436,16 @@
   "track": "讲",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 8,
+  "chapters": 1,
   "seq": 53,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:40"
  },
  {
   "id": "chuci",
   "title": "楚辞 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 6 条 · 已上线",
+  "status": "online",
   "group": "shiwen",
   "era": "战国 · 屈原",
   "ageHint": "10–12 岁",
@@ -454,10 +454,10 @@
   "track": "诵",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 6,
+  "chapters": 1,
   "seq": 56,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:40"
  },
  {
   "id": "yuefu",
@@ -974,8 +974,8 @@
  {
   "id": "mingqingxiaopin",
   "title": "明清小品文选",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "shiwen",
   "era": "明 · 张岱 等",
   "ageHint": "11–12 岁",
@@ -984,10 +984,10 @@
   "track": "诵",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 55,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:40"
  },
  {
   "id": "sanguozhi",

@@ -583,12 +583,12 @@
    "seq": 53,
    "id": "guwenguanzhi",
    "title": "古文观止 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 8,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:40",
+   "planAt": ""
   },
   {
    "seq": 54,
@@ -605,23 +605,23 @@
    "seq": 55,
    "id": "mingqingxiaopin",
    "title": "明清小品文选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:40",
+   "planAt": ""
   },
   {
    "seq": 56,
    "id": "chuci",
    "title": "楚辞 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 6,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:40",
+   "planAt": ""
   },
   {
    "seq": 57,
@@ -654,7 +654,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 60,
@@ -665,7 +665,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 61,
@@ -676,7 +676,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 62,
@@ -709,7 +709,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 65,
@@ -720,7 +720,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 66,
@@ -731,7 +731,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 67,
@@ -764,7 +764,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 70,
@@ -775,7 +775,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 71,
@@ -786,7 +786,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 72,
@@ -819,7 +819,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 75,
@@ -830,7 +830,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 76,
@@ -841,7 +841,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 77,
@@ -874,7 +874,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 80,
@@ -885,7 +885,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 81,
@@ -896,7 +896,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 82,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 85,
@@ -940,7 +940,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 86,
@@ -951,7 +951,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "planAt": "2027-01-04 21:40"
   },
   {
    "seq": 87,

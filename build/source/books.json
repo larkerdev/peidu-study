@@ -379,8 +379,8 @@
   {
    "id": "guwenguanzhi",
    "title": "古文观止 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 8 条 · 已上线",
+   "status": "online",
    "group": "shiwen",
    "era": "清 · 吴楚材 编",
    "ageHint": "10–12 岁",
@@ -388,13 +388,14 @@
    "promise": "只选短文",
    "track": "讲",
    "level": 3,
-   "seq": 53
+   "seq": 53,
+   "processedAt": "2026-12-29 01:40"
   },
   {
    "id": "chuci",
    "title": "楚辞 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 6 条 · 已上线",
+   "status": "online",
    "group": "shiwen",
    "era": "战国 · 屈原",
    "ageHint": "10–12 岁",
@@ -402,7 +403,8 @@
    "promise": "读的是气韵",
    "track": "诵",
    "level": 3,
-   "seq": 56
+   "seq": 56,
+   "processedAt": "2026-12-29 01:40"
   },
   {
    "id": "yuefu",
@@ -825,8 +827,8 @@
   {
    "id": "mingqingxiaopin",
    "title": "明清小品文选",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "shiwen",
    "era": "明 · 张岱 等",
    "ageHint": "11–12 岁",
@@ -834,7 +836,8 @@
    "promise": "几十字一幅画",
    "track": "诵",
    "level": 3,
-   "seq": 55
+   "seq": 55,
+   "processedAt": "2026-12-29 01:40"
   },
   {
    "id": "sanguozhi",

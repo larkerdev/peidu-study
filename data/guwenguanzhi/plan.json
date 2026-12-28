@@ -1,0 +1,49 @@
+{
+ "book": "guwenguanzhi",
+ "title": "古文观止 · 选读",
+ "total": 8,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "mingpian",
+   "chapterTitle": "名篇名句",
+   "chapterSubtitle": "八条：陋室、爱莲、岳楼、醉翁、师说、邹忌",
+   "count": 8,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 6,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

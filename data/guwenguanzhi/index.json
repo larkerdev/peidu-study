@@ -1,0 +1,14 @@
+{
+ "id": "guwenguanzhi",
+ "title": "古文观止 · 选读",
+ "total": 8,
+ "chars": 111,
+ "chapters": [
+  {
+   "id": "mingpian",
+   "title": "名篇名句",
+   "subtitle": "八条：陋室、爱莲、岳楼、醉翁、师说、邹忌",
+   "count": 8
+  }
+ ]
+}

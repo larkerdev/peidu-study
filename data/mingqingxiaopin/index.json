@@ -1,0 +1,14 @@
+{
+ "id": "mingqingxiaopin",
+ "title": "明清小品文选",
+ "total": 5,
+ "chars": 81,
+ "chapters": [
+  {
+   "id": "xiaopin",
+   "title": "山水闲记",
+   "subtitle": "五条：湖心亭雪夜、项脊轩月景",
+   "count": 5
+  }
+ ]
+}
