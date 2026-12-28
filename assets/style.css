@@ -971,10 +971,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   align-items: center;
   justify-content: center;
   padding: 12px 0 10px;
+  position: relative;
   transition: transform .16s ease, box-shadow .16s ease;
 }
 .spine:active { transform: translateY(-4px); }
 .spine .sp-txt {
+  white-space: nowrap;
   writing-mode: vertical-rl;
   text-orientation: upright;
   font-family: var(--font-kai);
@@ -985,7 +987,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
   max-height: 100%;
   overflow: hidden;
 }
-.spine.long .sp-txt { font-size: 12px; letter-spacing: .06em; }
+.spine.long .sp-txt { font-size: 11.5px; letter-spacing: .02em; }
+.sp-sel {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  color: var(--red);
+  letter-spacing: 0;
+}
 
 /* 每类换个旧书封面色（都压得很低） */
 .shelf.g-mengxue .spine { background-color: #e9dcc0; }
@@ -1090,4 +1101,61 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .spine { width: 38px; }
   .spine .sp-txt { font-size: 14.5px; }
   .shelf { padding: 6px 12px 0; }
+}
+
+/* ================= 首页推荐位 + 书架入口 ================= */
+.rec {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 13px 14px;
+  margin-bottom: 8px;
+  background: rgba(255, 251, 240, .62);
+  border: 1px solid var(--line-2);
+  border-left: 3px solid rgba(143, 58, 43, .55);
+  border-radius: 2px;
+  font: inherit;
+  color: inherit;
+}
+.rec:active { background: rgba(255, 251, 240, .95); }
+.rec-main { display: flex; flex-direction: column; gap: 5px; min-width: 0; flex: 1 1 auto; }
+.rec-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.rec-name {
+  font-family: var(--font-song);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.rec-meta { font-size: 10.5px; color: var(--ink-3); letter-spacing: .04em; }
+.rec-why { font-size: 12.5px; line-height: 1.7; color: var(--ink-2); }
+.rec-arrow { flex: 0 0 auto; color: var(--red); font-size: 13px; }
+
+.shelf-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 6px;
+  padding: 16px 16px;
+  border: 3px double var(--line);
+  background:
+    linear-gradient(180deg, rgba(255, 251, 240, .5), rgba(233, 220, 196, .5));
+  border-radius: 2px;
+}
+.shelf-entry .se { display: flex; flex-direction: column; gap: 5px; flex: 1 1 auto; }
+.shelf-entry .se-t {
+  font-family: var(--font-kai);
+  font-size: 17px;
+  letter-spacing: .14em;
+  color: var(--ink);
+}
+.shelf-entry .se-s { font-size: 11.5px; color: var(--ink-3); letter-spacing: .06em; }
+.shelf-entry .se-arrow { color: var(--red); font-size: 15px; }
+
+/* 书架页：已上线的书脊加一道朱线 */
+.spine.live { background-image: linear-gradient(180deg, rgba(143, 58, 43, .85) 0 12px, transparent 12px); }
+
+@media (max-width: 380px) {
+  .mainnav a { font-size: 12px; }
 }

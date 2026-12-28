@@ -46,106 +46,42 @@
         </a>`;
       }).join("");
 
-      // 书目以「书架」呈现：一类一层，一本一根书脊（竖排书名），点开看详情
-      const groups = (meta.groups || []).slice();
-      const byGroup = new Map(groups.map((g) => [g.id, []]));
-      planned.forEach((b) => {
-        const key = byGroup.has(b.group) ? b.group : (groups[0] && groups[0].id);
-        if (key && byGroup.has(key)) byGroup.get(key).push(b);
-      });
-
-      const SHELF_H = { 1: 124, 2: 148, 3: 170 };
-
-      $("shelf-list").innerHTML = groups.map((g) => {
-        const list = byGroup.get(g.id) || [];
-        if (!list.length) return "";
-        return `
-          <section class="shelf-block">
-            <div class="shelf-head">
-              <span class="s-name">${PD.esc(g.title)}</span>
-              <span class="s-note">${PD.esc(g.note || "")}</span>
-              <span class="s-count">${list.length}</span>
-            </div>
-            <div class="shelf g-${g.id}">
-              ${list.map((b) => {
-                const h = SHELF_H[b.level] || SHELF_H[2];
-                const long = b.title.length > 7;
-                return `<button class="spine${long ? " long" : ""}" data-book="${PD.esc(b.id)}" style="height:${h}px">
-                  <span class="sp-txt">${PD.esc(b.title)}</span>
-                </button>`;
-              }).join("")}
-            </div>
-          </section>`;
-      }).join("");
-
-      // 书脊详情
+      // 推荐位：读完弟子规往哪走（先易后难、先诵后讲）
+      const REC = [
+        { id: "sanzijing", why: "同为蒙学，三字一句，识字与历史脉络接着弟子规" },
+        { id: "qianziwen", why: "一千个不重复的字，念顺了字就认得差不多了" },
+        { id: "shenglvqimeng", why: "对韵与声调，先当儿歌听，为以后读诗打底" },
+        { id: "lunyu", why: "再往上走一本正经的，选读即可，家长讲一句读一句" },
+      ];
       const byId = new Map(books.map((b) => [b.id, b]));
-      $("shelf-list").addEventListener("click", (e) => {
-        const sp = e.target.closest("[data-book]");
-        if (!sp) return;
-        const b = byId.get(sp.dataset.book);
-        if (b) openBookCard(b);
+      const LN = { 1: "易", 2: "中", 3: "难" };
+      const recs = REC.map((r) => ({ ...r, b: byId.get(r.id) })).filter((r) => r.b);
+
+      $("rec-list").innerHTML = recs.map(({ b, why }) => `
+        <button class="rec" data-book="${PD.esc(b.id)}">
+          <span class="rec-main">
+            <span class="rec-top">
+              <span class="rec-name">${PD.esc(b.title)}</span>
+              <span class="rec-meta">${PD.esc(b.era)} · ${PD.esc(b.ageHint)} · 难度${LN[b.level] || "中"}</span>
+            </span>
+            <span class="rec-why">${PD.esc(why)}</span>
+          </span>
+          <span class="rec-arrow">→</span>
+        </button>`).join("");
+
+      $("rec-list").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-book]");
+        if (!btn) return;
+        const b = byId.get(btn.dataset.book);
+        if (b) PD.openBookCard(b);
       });
 
+      $("shelf-entry-sub").textContent = `全部 ${books.length} 本，分 ${(meta.groups || []).length} 类`;
       $("stat-line").textContent =
-        `已上线 ${meta.stats.online} 本 / ${meta.stats.items} 条，${totalChapters} 节；排队 ${meta.stats.planned} 本。`;
+        `已上线 ${meta.stats.online} 本 / ${meta.stats.items} 条，${totalChapters} 节；书架共 ${books.length} 本排队。`;
     } catch (e) {
       $("live-list").innerHTML = `<div class="empty">内容加载失败。<div class="err-note">${PD.esc(e.message)}<br>如果是双击打开的本地文件，浏览器会拦截读取 JSON，请用本地静态服务（python3 -m http.server）预览，或直接访问线上地址。</div></div>`;
     }
-  }
-
-  /* 书脊点开：一页小卡，说明它讲什么、怎么读 */
-  function openBookCard(b) {
-    let box = document.getElementById("bk-sheet");
-    if (!box) {
-      box = document.createElement("div");
-      box.innerHTML = `<div class="bk-scrim" id="bk-scrim"></div>
-        <div class="bk-sheet" id="bk-sheet" role="dialog" aria-modal="true">
-          <div class="bk-grab"></div>
-          <button class="bk-x" id="bk-x">关闭</button>
-          <div class="bk-body" id="bk-body"></div>
-        </div>`;
-      document.body.appendChild(box);
-      box = document.getElementById("bk-sheet");
-      const close = () => {
-        document.getElementById("bk-scrim").classList.remove("in");
-        box.classList.remove("in");
-        setTimeout(() => {
-          document.getElementById("bk-scrim").hidden = true;
-          box.hidden = true;
-        }, 200);
-        document.body.style.overflow = "";
-      };
-      document.getElementById("bk-scrim").addEventListener("click", close);
-      document.getElementById("bk-x").addEventListener("click", close);
-      box.addEventListener("click", (ev) => { if (ev.target.closest("[data-close]")) close(); });
-    }
-    const LN = { 1: "易", 2: "中", 3: "难" };
-    const TR = { "诵": "出声诵读", "讲": "家长讲", "听": "当故事听" };
-    const online = b.status === "online";
-    document.getElementById("bk-body").innerHTML = `
-      <div class="bk-kicker">${PD.esc(b.subtitle || "")}</div>
-      <h2 class="bk-title">${PD.esc(b.title)}</h2>
-      <div class="bk-meta">${PD.esc(b.era)} · ${PD.esc(b.ageHint)}</div>
-      <p class="bk-intro">${PD.esc(b.intro || "")}</p>
-      <div class="bk-chips">
-        ${b.track ? `<span class="c">${TR[b.track] || b.track}</span>` : ""}
-        ${b.level ? `<span class="c lv">难度 ${LN[b.level] || ""}</span>` : ""}
-        <span class="c">${online ? "已上线" : "待排期"}</span>
-      </div>
-      <div class="bk-foot">
-        ${online
-          ? `<a class="bk-go" href="./book.html?book=${encodeURIComponent(b.id)}">开始读 →</a>`
-          : `<span class="bk-wait">这本还在排队，先读《弟子规》</span>`}
-        <button class="bk-close" data-close>收起</button>
-      </div>`;
-    document.getElementById("bk-scrim").hidden = false;
-    box.hidden = false;
-    document.body.style.overflow = "hidden";
-    requestAnimationFrame(() => {
-      document.getElementById("bk-scrim").classList.add("in");
-      box.classList.add("in");
-    });
   }
 
   init();
