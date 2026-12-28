@@ -9,16 +9,17 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="back" id="back-link" href="./book.html">← 清单</a>
-    <div class="title" id="chapter-title">陪读</div>
-    <div class="aside" id="pos"></div>
-  </div>
-</div>
+<div class="read-progress"><i id="rp-bar"></i></div>
+<div id="hdr"></div>
 
 <div class="wrap read-body">
-  <div class="read-kicker" id="kicker"></div>
+  <div class="read-kicker">
+    <span id="kicker-book">弟子规</span>
+    <span class="dot"></span>
+    <span id="kicker-chapter"></span>
+    <span class="dot"></span>
+    <span id="kicker-no"></span>
+  </div>
 
   <p class="read-original" id="original"></p>
   <div class="read-notes" id="notes"></div>
@@ -40,8 +41,8 @@
 
   <button class="done-btn" id="done-btn">这一则读完了</button>
 
-  <div class="footer">
-    读完自动往下走；右下角圆按钮可以从头听一遍。
+  <div class="read-foot">
+    读完自动往下走；右下角圆按钮可以从头听一遍，上面那个小圆按钮换语速。
   </div>
 </div>
 

@@ -1,4 +1,4 @@
-/* 陪读小书房 · 公共层：数据访问 + 小工具（页面只读 JSON，不内联内容） */
+/* 陪读小书房 · 公共层：头部组件 + 数据访问 + 小工具 */
 (function () {
   const cache = new Map();
 
@@ -42,10 +42,55 @@
     try {
       localStorage.setItem(readKey(book), JSON.stringify([...set].sort((a, b) => a - b)));
     } catch (e) {}
+    refreshHeaderStat();
     return set;
   }
 
   function isRead(book, no) { return getRead(book).includes(no); }
 
-  window.PD = { fetchJSON, query, esc, getRead, setRead, isRead, readKey };
+  /* ---------- 全站共用头部（吸顶，左印章+站名，中站内导航，右进度） ---------- */
+  const NAV = [
+    { key: "home", text: "书房", href: "./index.html" },
+    { key: "book", text: "弟子规", href: "./book.html?book=dizigui" },
+    { key: "guide", text: "怎么用", href: "./about.html" },
+  ];
+
+  function mountHeader(active) {
+    const host = document.getElementById("hdr");
+    if (!host) return;
+    host.innerHTML = `
+      <header class="top" id="site-top">
+        <div class="wrap">
+          <a class="brand" href="./index.html">
+            <span class="seal">读</span>
+            <span class="brand-txt">
+              <span class="brand-name">陪读小书房</span>
+              <span class="brand-sub">国学陪读 · 每晚十分钟</span>
+            </span>
+          </a>
+          <nav class="mainnav">
+            ${NAV.map((n) => `<a href="${n.href}" data-nav="${n.key}"${n.key === active ? ' class="on"' : ""}>${n.text}</a>`).join("")}
+          </nav>
+          <div class="top-side" id="hdr-side"></div>
+        </div>
+      </header>`;
+
+    refreshHeaderStat();
+
+    const top = document.getElementById("site-top");
+    const onScroll = () => {
+      if (window.scrollY > 6) top.classList.add("is-scrolled");
+      else top.classList.remove("is-scrolled");
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  function refreshHeaderStat() {
+    const el = document.getElementById("hdr-side");
+    if (!el) return;
+    el.innerHTML = `已读 <span class="num">${getRead("dizigui").length}</span> / 90`;
+  }
+
+  window.PD = { fetchJSON, query, esc, getRead, setRead, isRead, readKey, mountHeader, refreshHeaderStat };
 })();

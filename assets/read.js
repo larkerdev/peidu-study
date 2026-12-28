@@ -2,7 +2,8 @@
 (function () {
   const $ = (id) => document.getElementById(id);
   const { book, no, play } = PD.query();
-  let item = null;
+  PD.mountHeader("book");
+
   let total = 0;
 
   const RATES = [0.8, 1.0, 1.2, 1.4];
@@ -21,6 +22,7 @@
     ttsTip.classList.add("show");
     clearTimeout(tip._t);
     if (ms) tip._t = setTimeout(() => ttsTip.classList.remove("show"), ms);
+    else tip._t = setTimeout(() => ttsTip.classList.remove("show"), 1800);
   }
 
   function pickVoice() {
@@ -82,7 +84,7 @@
     playing = true;
     $("tts-play").classList.add("on");
     $("tts-play").textContent = "❚❚";
-    tip("", 0);
+    ttsTip.classList.remove("show");
     window.speechSynthesis.cancel();
     if (segIdx >= segs.length) segIdx = 0;
     speakCurrent();
@@ -115,28 +117,52 @@
 
   async function init() {
     try {
-      const data = await PD.fetchJSON(`data/items/${book}/${no}.json`);
-      item = data;
-      const index = await PD.fetchJSON(`data/books/${book}/index.json`);
+      const [data, index, books] = await Promise.all([
+        PD.fetchJSON(`data/items/${book}/${no}.json`),
+        PD.fetchJSON(`data/books/${book}/index.json`),
+        PD.fetchJSON("data/books.json"),
+      ]);
       total = index.total;
+      const bookMeta = books.find((b) => b.id === book) || {};
 
       document.title = `${data.text.replace(/[　 ]+/g, " ")} · 陪读小书房`;
-      $("back-link").href = `./book.html?book=${encodeURIComponent(book)}`;
-      $("chapter-title").textContent = data.chapterTitle;
-      $("pos").textContent = `${no}/${total}`;
-      $("kicker").textContent = `${index.title} · ${data.chapterTitle} · 第 ${no} 条`;
-      $("original").textContent = data.text;
+      $("kicker-book").textContent = index.title;
+      $("kicker-chapter").textContent = data.chapterTitle;
+      $("kicker-no").textContent = `第 ${no} 条 / 共 ${total}`;
+      $("original").innerHTML = data.text
+        .split(/[\u3000 ]+/)
+        .filter(Boolean)
+        .reduce((acc, cur, i) => {
+          if (i % 2 === 0) acc.push([cur]);
+          else acc[acc.length - 1].push(cur);
+          return acc;
+        }, [])
+        .map((pair) => pair.join("\u3000"))
+        .join("<br>");
       $("notes").textContent = data.notes || "";
       $("notes").style.display = data.notes ? "" : "none";
       $("plain").textContent = data.plain;
       $("talk").textContent = data.talk || "（这一则没写话题，就把原文读两遍吧）";
 
+      const bar = $("rp-bar");
+      if (bar) bar.style.width = Math.round((no / total) * 100) + "%";
+
       const prev = $("prev");
       const next = $("next");
-      if (no > 1) prev.href = `./read.html?book=${encodeURIComponent(book)}&no=${no - 1}`;
-      else { prev.removeAttribute("href"); prev.style.opacity = ".45"; prev.textContent = "已是第一则"; }
-      if (no < total) next.href = `./read.html?book=${encodeURIComponent(book)}&no=${no + 1}&play=1`;
-      else { next.removeAttribute("href"); next.style.opacity = ".45"; next.textContent = "这一本读完了"; }
+      if (no > 1) {
+        prev.href = `./read.html?book=${encodeURIComponent(book)}&no=${no - 1}`;
+      } else {
+        prev.removeAttribute("href");
+        prev.classList.add("disabled");
+        prev.textContent = "已是第一则";
+      }
+      if (no < total) {
+        next.href = `./read.html?book=${encodeURIComponent(book)}&no=${no + 1}&play=1`;
+      } else {
+        next.removeAttribute("href");
+        next.classList.add("disabled");
+        next.textContent = "这一本读完了";
+      }
 
       renderDone();
 
