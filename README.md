@@ -1,2 +1,56 @@
-# peidu-study
-static site (deployed by site-launcher)
+# 陪读小书房
+
+每晚十分钟的国学陪读站。纯前端静态站，页面与数据分离：清单式阅读，每条可看、可听。
+
+线上地址：https://larkerdev.github.io/peidu-study/
+
+- 第一期《弟子规》：8 节 90 条，原文 + 疑难字注音 + 白话 + 「今晚可以聊」
+- 后面排队：三字经、百家姓、千字文、声律启蒙、论语选读、诗经选读、唐诗选读
+
+## 目录
+
+项目根目录就是站点根目录（GitHub Pages 直接对外），不套 `dist/` 子层。
+
+```
+陪读网站/
+├── index.html / book.html / read.html / about.html    站点页面
+├── assets/          style.css + app.js（数据层）+ home/book/read.js
+├── data/            站点唯一内容源（构建产物，不手改）
+│   ├── meta.json                     站名、简介、统计
+│   ├── books.json                    书目与上线状态
+│   ├── books/<book>/index.json       章节目录 + 轻量条目
+│   └── items/<book>/<no>.json        单条完整内容
+├── build/
+│   ├── source/      内容原稿（人写的地方）：books.json + 每节一个 JSON
+│   └── make_data.py 原稿 → data/
+└── docs/            使用说明 / 需求文档 / 架构设计 / 创作记录
+```
+
+## 加内容
+
+1. 改 `build/source/`（新书另起节文件，格式照抄弟子规）；
+2. `python3 build/make_data.py`；
+3. 推送 `main`，Pages 自动重建。
+
+页面代码不用改：首页多一张卡片，清单与详情按 `?book=` 参数自动工作。
+
+## 本地预览
+
+数据走 `fetch`，直接双击 HTML 会被浏览器拦，需要起静态服务：
+
+```bash
+python3 -m http.server 8099   # 在本目录执行
+# 打开 http://127.0.0.1:8099
+```
+
+## 三条硬规则
+
+- 纯前端：无后端、无数据库、无账号、无统计。
+- 页面与数据分离：HTML 不内联任何内容，全部从 `data/*.json` 读取。
+- 全部相对路径、不写死域名：可挂在子路径，也可整块搬到自有域名。
+
+## 交互要点
+
+- 朗读：详情页右下角圆按钮，浏览器 `speechSynthesis`，按「原文 → 白话 → 今晚可以聊」连读，读完自动下一则；小圆按钮切语速 0.8×–1.4×。
+- 已读：`localStorage`，键 `peidu.read.<book>`；不上传，清缓存即清零。
+- 详细设计与扩展方式见 `docs/架构设计.md`。
