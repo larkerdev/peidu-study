@@ -1,0 +1,32 @@
+{
+ "no": 9,
+ "book": "wuzijian",
+ "chapterId": "wudi",
+ "chapterTitle": "五帝纪",
+ "text": "共工不胜怒　头触周山崩　上惊天柱折　下震地维穿",
+ "plain": "共工打输了发怒，头撞不周山，把天柱撞折、地维撞穿。这是神话，不是史实。",
+ "talk": "神话和历史，怎么分？",
+ "notes": "",
+ "py": [
+  "gòng",
+  "gōng",
+  "bù",
+  "shèng",
+  "nù",
+  "tóu",
+  "chù",
+  "zhōu",
+  "shān",
+  "bēng",
+  "shàng",
+  "jīng",
+  "tiān",
+  "zhù",
+  "zhé",
+  "xià",
+  "zhèn",
+  "dì",
+  "wéi",
+  "chuān"
+ ]
+}

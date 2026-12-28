@@ -1,0 +1,160 @@
+{
+ "book": "wuzijian",
+ "title": "五字鉴",
+ "total": 21,
+ "weeks": 4,
+ "blocks": 19,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "sanhuang",
+   "chapterTitle": "三皇纪",
+   "chapterSubtitle": "六组：天地开辟、三皇、有巢、燧人、结绳记事",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "wudi",
+   "chapterTitle": "五帝纪",
+   "chapterSubtitle": "六组：伏羲、嫁娶、共工触山、女娲补天、神农耕、黄帝战蚩尤",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 8,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "yaoshun",
+   "chapterTitle": "尧舜纪",
+   "chapterSubtitle": "四组：尧的俭朴、治水十三年、舜的孝、舜崩二妃",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 14,
+     "to": 14,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 15,
+     "to": 15,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "chapterId": "xiashang",
+   "chapterTitle": "夏商纪",
+   "chapterSubtitle": "五组：禹王勤政、见罪人而泣、铸九鼎、夏桀、成汤解网",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 20,
+     "to": 20,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 21,
+     "to": 21,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

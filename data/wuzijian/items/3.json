@@ -1,0 +1,22 @@
+{
+ "no": 3,
+ "book": "wuzijian",
+ "chapterId": "sanhuang",
+ "chapterTitle": "三皇纪",
+ "text": "五行生万物　六合运三光",
+ "plain": "金木水火土五行化生万物，天地之间运行着日月星三光。五行是古人解释世界的一套分类。",
+ "talk": "五行里有哪五样？",
+ "notes": "",
+ "py": [
+  "wǔ",
+  "xíng",
+  "shēng",
+  "wàn",
+  "wù",
+  "liù",
+  "hé",
+  "yùn",
+  "sān",
+  "guāng"
+ ]
+}

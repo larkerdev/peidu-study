@@ -1,0 +1,22 @@
+{
+ "no": 19,
+ "book": "wuzijian",
+ "chapterId": "xiashang",
+ "chapterTitle": "夏商纪",
+ "text": "采金铸九鼎　流传享上帝",
+ "plain": "禹王采集金属铸成九鼎，象征天下九州，传祭于上帝。鼎后来成了国家的重器。",
+ "talk": "九鼎后来去哪了？",
+ "notes": "",
+ "py": [
+  "cǎi",
+  "jīn",
+  "zhù",
+  "jiǔ",
+  "dǐng",
+  "liú",
+  "chuán",
+  "xiǎng",
+  "shàng",
+  "dì"
+ ]
+}

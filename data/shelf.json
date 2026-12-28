@@ -1420,18 +1420,18 @@
  {
   "id": "wuzijian",
   "title": "五字鉴",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 21 组 · 已上线",
+  "status": "online",
   "group": "mengxue",
   "era": "明 · 李廷机",
   "ageHint": "8–12 岁",
   "intro": "五字一句讲中国历史，从三皇到明，读完有一条时间线。",
-  "promise": "五字一句读通历史",
+  "promise": "精选 21 组，一晚一组",
   "track": "诵",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0
+  "total": 21,
+  "chapters": 4
  },
  {
   "id": "jijiuzhang",
