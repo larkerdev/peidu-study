@@ -23,7 +23,8 @@
    "level": 1,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 1
   },
   {
    "id": "sanzijing",
@@ -41,7 +42,8 @@
     "zhonghua"
    ],
    "total": 31,
-   "chapters": 5
+   "chapters": 5,
+   "seq": 2
   },
   {
    "id": "baijiaxing",
@@ -57,7 +59,8 @@
    "level": 1,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 3
   },
   {
    "id": "qianziwen",
@@ -73,7 +76,8 @@
    "level": 1,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 4
   },
   {
    "id": "shenglvqimeng",
@@ -89,23 +93,26 @@
    "level": 2,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 5
   },
   {
    "id": "lanyingduiyun",
    "title": "笠翁对韵",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 21 组 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "清 · 李渔",
    "ageHint": "7–12 岁",
-   "intro": "与《声律启蒙》同路，对仗更俏皮，「天对地，雨对风」一路对下去，接在后面读正好。",
-   "promise": "对仗练到顺手",
+   "intro": "「天对地，雨对风」，与《声律启蒙》同路，对仗更俏皮、典故更多，接在后面读正好。",
+   "promise": "精选 21 组，一晚一组",
    "track": "诵",
    "level": 2,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 14,
+   "processedAt": "2026-12-28"
   },
   {
    "id": "zengguangxianwen",
@@ -121,7 +128,8 @@
    "level": 2,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 6
   },
   {
    "id": "youxueqionglin",
@@ -137,7 +145,8 @@
    "level": 3,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 20
   },
   {
    "id": "mengqiu",
@@ -153,7 +162,8 @@
    "level": 3,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 23
   },
   {
    "id": "zhuzijiaxun",
@@ -166,7 +176,8 @@
    "intro": "五百余字讲居家过日子：「黎明即起，洒扫庭除」「一粥一饭，当思来处不易」，比《弟子规》更像家书。",
    "promise": "精选 26 组，一晚一组",
    "track": "讲",
-   "level": 1
+   "level": 1,
+   "seq": 7
   },
   {
    "id": "lunyu",
@@ -182,7 +193,8 @@
    "level": 2,
    "src": [
     "fandeng"
-   ]
+   ],
+   "seq": 27
   },
   {
    "id": "mengzi",
@@ -198,7 +210,8 @@
    "level": 3,
    "src": [
     "fandeng"
-   ]
+   ],
+   "seq": 31
   },
   {
    "id": "daxue",
@@ -214,7 +227,8 @@
    "level": 2,
    "src": [
     "fandeng"
-   ]
+   ],
+   "seq": 25
   },
   {
    "id": "zhongyong",
@@ -230,7 +244,8 @@
    "level": 3,
    "src": [
     "fandeng"
-   ]
+   ],
+   "seq": 29
   },
   {
    "id": "shijing",
@@ -243,7 +258,8 @@
    "intro": "「关关雎鸠」「蒹葭苍苍」，先读声音与画面，不急着讲背景。",
    "promise": "先读声音与画面",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 28
   },
   {
    "id": "shangshu",
@@ -256,7 +272,8 @@
    "intro": "只挑「满招损，谦受益」这类好念的名句，不当历史课读。",
    "promise": "只挑好念的句子",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 32
   },
   {
    "id": "liji",
@@ -269,7 +286,8 @@
    "intro": "选「学记」「礼运」，讲怎么学、怎么与人相处，与《论语》对读很顺。",
    "promise": "讲怎么学",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 33
   },
   {
    "id": "zhouyi",
@@ -282,7 +300,8 @@
    "intro": "只选「天行健，君子以自强不息」这类名句，讲的是态度，不作占卜。",
    "promise": "只读名句",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 30
   },
   {
    "id": "xiaojing",
@@ -295,7 +314,8 @@
    "intro": "一千八百字讲孝的层次，短，可与《弟子规》对读，看它把同一件事说得多细。",
    "promise": "可与弟子规对读",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 26
   },
   {
    "id": "tangshi",
@@ -308,7 +328,8 @@
    "intro": "按景、情、事分组，选五言七言的短诗，先读好懂的，再认识诗人。",
    "promise": "短诗先读，好懂的",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 44
   },
   {
    "id": "songci",
@@ -321,7 +342,8 @@
    "intro": "选苏轼、李清照、辛弃疾几首好懂的，先读景与情，不抠典故。",
    "promise": "先读景与情",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 47
   },
   {
    "id": "qianjiashi",
@@ -337,7 +359,8 @@
    "level": 1,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 43
   },
   {
    "id": "guwenguanzhi",
@@ -350,7 +373,8 @@
    "intro": "只选短文：《陋室铭》《爱莲说》《岳阳楼记》片段，一篇一个意思。",
    "promise": "只选短文",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 53
   },
   {
    "id": "chuci",
@@ -363,7 +387,8 @@
    "intro": "选《离骚》片段与《九歌》，句子长、气韵足，读的是声音的起伏。",
    "promise": "读的是气韵",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 56
   },
   {
    "id": "yuefu",
@@ -376,7 +401,8 @@
    "intro": "《长歌行》《江南》这类，白话近、画面清楚，孩子一听就懂。",
    "promise": "画面清楚",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 50
   },
   {
    "id": "taoshi",
@@ -389,7 +415,8 @@
    "intro": "「采菊东篱下」「种豆南山下」一路读下去，最宜睡前，气最平。",
    "promise": "最宜睡前",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 52
   },
   {
    "id": "yuanqu",
@@ -402,7 +429,8 @@
    "intro": "《天净沙 · 秋思》这类小令，短得像一幅画，读完可以让孩子画一张。",
    "promise": "短得像画",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 42
   },
   {
    "id": "shiji",
@@ -415,7 +443,8 @@
    "intro": "选「完璧归赵」「负荆请罪」这类完整故事，一段一人物，读完能复述。",
    "promise": "一段一个故事",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 58
   },
   {
    "id": "zuozhuan",
@@ -428,7 +457,8 @@
    "intro": "选「曹刿论战」这类，讲的是判断与分寸，不背年份。",
    "promise": "讲判断与分寸",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 62
   },
   {
    "id": "zhanguoce",
@@ -441,7 +471,8 @@
    "intro": "策士说话的故事，读的是怎么把话说清楚、说到位。",
    "promise": "学怎么说话",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 63
   },
   {
    "id": "tongjian",
@@ -454,7 +485,8 @@
    "intro": "挑短小的段落当故事听，讲人的选择，不作历史课。",
    "promise": "当故事听",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 66
   },
   {
    "id": "shishuoxinyu",
@@ -467,7 +499,8 @@
    "intro": "一句话一个人物，最短的古文段子，读起来最轻松的一本。",
    "promise": "一句话一个人物",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 57
   },
   {
    "id": "hanshu",
@@ -480,7 +513,8 @@
    "intro": "选「苏武牧羊」这类，讲的是守与持，篇幅稍长，适合大孩子。",
    "promise": "讲守与持",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 64
   },
   {
    "id": "xiyouji",
@@ -496,7 +530,8 @@
    "level": 1,
    "src": [
     "kebiao"
-   ]
+   ],
+   "seq": 67
   },
   {
    "id": "sanguo",
@@ -512,7 +547,8 @@
    "level": 2,
    "src": [
     "kebiao"
-   ]
+   ],
+   "seq": 68
   },
   {
    "id": "shuihu",
@@ -528,7 +564,8 @@
    "level": 2,
    "src": [
     "kebiao"
-   ]
+   ],
+   "seq": 70
   },
   {
    "id": "honglou",
@@ -544,7 +581,8 @@
    "level": 3,
    "src": [
     "kebiao"
-   ]
+   ],
+   "seq": 76
   },
   {
    "id": "rulinwaishi",
@@ -557,7 +595,8 @@
    "intro": "选「范进中举」，读讽刺也读人情，读完可以聊聊「为什么大家都笑他」。",
    "promise": "读讽刺与人情",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 75
   },
   {
    "id": "liaozhai",
@@ -570,7 +609,8 @@
    "intro": "选《狼》《山市》这类短文，课本里也常见，文言短、故事清。",
    "promise": "短文，课本常见",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 71
   },
   {
    "id": "mingxianji",
@@ -583,7 +623,8 @@
    "intro": "四言、五言的格言集，「但行好事，莫问前程」这类句子都在里面。",
    "promise": "精选 18 组，一晚一组",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 8
   },
   {
    "id": "shentongshi",
@@ -596,7 +637,8 @@
    "intro": "旧时童子读的诗，「天子重英豪，文章教尔曹」，读来朗朗上口。",
    "promise": "精选 20 组，一晚一组",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 9
   },
   {
    "id": "xunmengpianju",
@@ -609,7 +651,8 @@
    "intro": "四字对句写成的小百科，可当《声律启蒙》的加练。",
    "promise": "对句加练",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 15
   },
   {
    "id": "laozi",
@@ -622,7 +665,8 @@
    "intro": "只选「上善若水」「千里之行，始于足下」这类句子，讲的是另一种看法。",
    "promise": "另一种看事情的方式",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 39
   },
   {
    "id": "zhuangzi",
@@ -635,7 +679,8 @@
    "intro": "选「庖丁解牛」「濠梁之辩」，故事好玩，道理要慢慢想。",
    "promise": "故事好玩，道理要慢想",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 37
   },
   {
    "id": "xunzi",
@@ -648,7 +693,8 @@
    "intro": "选「劝学」开篇，讲学习为什么要坚持，句子整齐好背。",
    "promise": "讲为什么要学",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 40
   },
   {
    "id": "mozi",
@@ -661,7 +707,8 @@
    "intro": "选「兼爱」「非攻」的短段，讲的是另一种立场，可与孟子对照。",
    "promise": "另一种立场",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 36
   },
   {
    "id": "hanfeizi",
@@ -674,7 +721,8 @@
    "intro": "选「守株待兔」「自相矛盾」的原文，成语的老家在这里。",
    "promise": "成语的老家",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 41
   },
   {
    "id": "sunzibingfa",
@@ -687,7 +735,8 @@
    "intro": "只读「知己知彼」「不战而屈人之兵」这类名句，讲判断与分寸。",
    "promise": "只读名句",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 35
   },
   {
    "id": "gushi19",
@@ -700,7 +749,8 @@
    "intro": "汉末的无名之作，「行行重行行」，句子浅、情意深，最适合大孩子。",
    "promise": "句子浅，情意深",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 54
   },
   {
    "id": "libai",
@@ -713,7 +763,8 @@
    "intro": "从「静夜思」「望庐山瀑布」读到「将进酒」，一路看诗仙的气。",
    "promise": "一路看诗仙的气",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 46
   },
   {
    "id": "dufu",
@@ -726,7 +777,8 @@
    "intro": "从「春夜喜雨」读到「茅屋为秋风所破歌」，读的是心里装着别人。",
    "promise": "读的是心里装着别人",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 49
   },
   {
    "id": "sushi",
@@ -739,7 +791,8 @@
    "intro": "诗、词、文都有好懂的，「但愿人长久」「竹杖芒鞋轻胜马」。",
    "promise": "一个人，三种体裁",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 51
   },
   {
    "id": "mingqingxiaopin",
@@ -752,7 +805,8 @@
    "intro": "《湖心亭看雪》这类短文，几十字一幅画，读起来最省力。",
    "promise": "几十字一幅画",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 55
   },
   {
    "id": "sanguozhi",
@@ -765,7 +819,8 @@
    "intro": "正史里的三国，与演义对照着读，能看出哪些是故事、哪些是记载。",
    "promise": "正史与演义对照",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 59
   },
   {
    "id": "guoyu",
@@ -778,7 +833,8 @@
    "intro": "与《左传》同时代的记言，选短段当故事听。",
    "promise": "当故事听",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 61
   },
   {
    "id": "houhanshu",
@@ -791,7 +847,8 @@
    "intro": "选「杨震四知」这类短段，讲的是不收礼的那点分寸。",
    "promise": "讲一点分寸",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 60
   },
   {
    "id": "jinghuayuan",
@@ -804,7 +861,8 @@
    "intro": "海外游历的故事，君子国、女儿国，读的是奇想与讽刺。",
    "promise": "读奇想与讽刺",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 73
   },
   {
    "id": "fengshen",
@@ -817,7 +875,8 @@
    "intro": "哪吒、姜子牙的段落独立成篇，神话多、文言浅。",
    "promise": "神话多，文言浅",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 69
   },
   {
    "id": "dongzhou",
@@ -830,7 +889,8 @@
    "intro": "把春秋战国的故事串成一条线，可与《左传》故事对读。",
    "promise": "一条线串起春秋战国",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 74
   },
   {
    "id": "erya",
@@ -843,7 +903,8 @@
    "intro": "中国最早的词典，讲字词的古义，挑「释亲」「释天」读最有趣。",
    "promise": "最早的词典",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 82
   },
   {
    "id": "shuowen",
@@ -856,7 +917,8 @@
    "intro": "挑几十个部首看字形怎么来的，「日」「月」「水」「木」一眼就懂。",
    "promise": "看字形怎么来的",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 80
   },
   {
    "id": "mengxibitan",
@@ -869,7 +931,8 @@
    "intro": "活字印刷、指南针的记载都在这里，读的是古人怎么想问题。",
    "promise": "古人怎么想问题",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 85
   },
   {
    "id": "tiangong",
@@ -882,7 +945,8 @@
    "intro": "怎么造纸、怎么织布、怎么炼铁，配图看最直观。",
    "promise": "东西是怎么造出来的",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 81
   },
   {
    "id": "chajing",
@@ -895,7 +959,8 @@
    "intro": "一整套喝茶的讲究，读几段就知道「一盏茶」有多费事。",
    "promise": "一盏茶有多费事",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 79
   },
   {
    "id": "xuxiake",
@@ -908,7 +973,8 @@
    "intro": "写山写水的日记，句子干净，读完想出门。",
    "promise": "读完想出门",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 83
   },
   {
    "id": "longwenbianying",
@@ -924,7 +990,8 @@
    "level": 3,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 24
   },
   {
    "id": "xiaoeryu",
@@ -937,7 +1004,8 @@
    "intro": "专门写给小孩的白话韵语，「一切言动，都要安详」，最容易上手。",
    "promise": "精选 13 组，一晚一组",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 10
   },
   {
    "id": "tongmengxuzhi",
@@ -953,7 +1021,8 @@
    "level": 1,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 11
   },
   {
    "id": "dizizhi",
@@ -966,7 +1035,8 @@
    "intro": "《管子》里的一篇，讲学生怎么侍奉老师、怎么起居，古书里少见的「学生守则」。",
    "promise": "古书里的学生守则",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 21
   },
   {
    "id": "xiaoxue",
@@ -979,7 +1049,8 @@
    "intro": "选「立教」「明伦」里的短段，是《弟子规》的前身之一。",
    "promise": "弟子规的前身",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 19
   },
   {
    "id": "tangshi300",
@@ -992,7 +1063,8 @@
    "intro": "流通最广的唐诗选本，按体裁分组，挑五绝七绝先读。",
    "promise": "最通行的一本唐诗",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 45
   },
   {
    "id": "songci300",
@@ -1005,7 +1077,8 @@
    "intro": "词的正选本，先读小令，长调留到以后。",
    "promise": "先读小令",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 48
   },
   {
    "id": "liezi",
@@ -1018,7 +1091,8 @@
    "intro": "「愚公移山」「杞人忧天」的原文都在这儿，故事性强。",
    "promise": "寓言的老家",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 34
   },
   {
    "id": "huainanzi",
@@ -1031,7 +1105,8 @@
    "intro": "「塞翁失马」出自这里，讲的是事情的两面。",
    "promise": "事情的两面",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 38
   },
   {
    "id": "shanhaijing",
@@ -1044,7 +1119,8 @@
    "intro": "山川、神兽、异国，读的是想象力，配图看最带劲。",
    "promise": "读的是想象力",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 78
   },
   {
    "id": "sanshiliuji",
@@ -1057,7 +1133,8 @@
    "intro": "三十六条计名与短解，讲的是怎么想对策，不必当兵法。",
    "promise": "讲怎么想对策",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 77
   },
   {
    "id": "bencao",
@@ -1070,7 +1147,8 @@
    "intro": "挑常见的草木虫鱼看古人怎么记，长见识，不当药方用。",
    "promise": "古人怎么记草木",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 84
   },
   {
    "id": "qiminyaoshu",
@@ -1083,7 +1161,8 @@
    "intro": "怎么种地、怎么存粮、怎么做酱，古代生活百科。",
    "promise": "古代生活百科",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 86
   },
   {
    "id": "yanshijiaxun",
@@ -1096,7 +1175,8 @@
    "intro": "「积财千万，不如薄伎在身」，讲的是家教与读书。",
    "promise": "讲家教与读书",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 93
   },
   {
    "id": "zengguofan",
@@ -1109,7 +1189,8 @@
    "intro": "写给弟弟儿子的信，讲怎么读书、怎么持家，口气最像家里人说话。",
    "promise": "最像家里人说话",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 88
   },
   {
    "id": "caigentan",
@@ -1122,7 +1203,8 @@
    "intro": "一句一条处世话，「咬得菜根，百事可做」，适合挑着抄。",
    "promise": "一句一条，挑着抄",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 92
   },
   {
    "id": "weiluyehua",
@@ -1135,7 +1217,8 @@
    "intro": "冬夜围炉说的话，短句多、火气少，睡前读正合适。",
    "promise": "睡前读正合适",
    "track": "讲",
-   "level": 2
+   "level": 2,
+   "seq": 87
   },
   {
    "id": "youmengying",
@@ -1148,7 +1231,8 @@
    "intro": "文人的闲话与妙语，「少年读书，如隙中窥月」，句子漂亮。",
    "promise": "句子最漂亮",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 91
   },
   {
    "id": "geyanlianbi",
@@ -1164,7 +1248,8 @@
    "level": 2,
    "src": [
     "zhonghua"
-   ]
+   ],
+   "seq": 89
   },
   {
    "id": "xiaochuangyouji",
@@ -1177,7 +1262,8 @@
    "intro": "与《菜根谭》同路的清言小品，句子更轻，适合抄在本子上。",
    "promise": "句子最轻的一本",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 90
   },
   {
    "id": "xuxiaoeryu",
@@ -1190,7 +1276,8 @@
    "intro": "《小儿语》的续篇，更偏做人做事，白话、短句、好念。",
    "promise": "精选 12 组，一晚一组",
    "track": "诵",
-   "level": 1
+   "level": 1,
+   "seq": 12
   },
   {
    "id": "wuzijian",
@@ -1203,7 +1290,8 @@
    "intro": "五字一句讲中国历史，从三皇到明，读完有一条时间线。",
    "promise": "精选 21 组，一晚一组",
    "track": "诵",
-   "level": 2
+   "level": 2,
+   "seq": 13
   },
   {
    "id": "jijiuzhang",
@@ -1216,7 +1304,8 @@
    "intro": "汉代儿童的识字课本，三言七言混排，看最早的「课本」长什么样。",
    "promise": "最早的儿童课本",
    "track": "讲",
-   "level": 3
+   "level": 3,
+   "seq": 22
   },
   {
    "id": "shenglvfameng",
@@ -1229,7 +1318,8 @@
    "intro": "《声律启蒙》之前的对韵本子，可当同题材的另一种读法。",
    "promise": "对韵的另一种读法",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 18
   },
   {
    "id": "mingwumengqiu",
@@ -1242,7 +1332,8 @@
    "intro": "四字一句讲天地、器物、草木，是「认世界」的蒙学。",
    "promise": "认世界的蒙学",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 17
   },
   {
    "id": "shiqishimengqiu",
@@ -1255,7 +1346,8 @@
    "intro": "把十七部史书里的故事编成四言韵语，一句一个典故。",
    "promise": "一句一个典故",
    "track": "诵",
-   "level": 3
+   "level": 3,
+   "seq": 16
   },
   {
    "id": "zhenguanzhengyao",
@@ -1268,7 +1360,8 @@
    "intro": "唐太宗与大臣的问答，讲怎么听意见、怎么用人，家教书单常见。",
    "promise": "讲怎么听意见",
    "track": "听",
-   "level": 3
+   "level": 3,
+   "seq": 65
   },
   {
    "id": "shuoyue",
@@ -1281,7 +1374,8 @@
    "intro": "岳飞的故事，忠义与冤屈都写到了，读的时候可以聊「值不值」。",
    "promise": "读完可以聊值不值",
    "track": "听",
-   "level": 2
+   "level": 2,
+   "seq": 72
   }
  ],
  "groups": [

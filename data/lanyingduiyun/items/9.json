@@ -1,0 +1,23 @@
+{
+ "no": 9,
+ "book": "lanyingduiyun",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 晨对午",
+ "text": "晨对午　夏对冬　下饷对高舂",
+ "plain": "清晨对正午，夏天对冬天，午后小憩对傍晚舂米。先是时间相对，再把一天里的早晚、一年里的寒暑排成对子。",
+ "talk": "早晨和正午，你分别在做什么？",
+ "notes": "",
+ "py": [
+  "chén",
+  "duì",
+  "wǔ",
+  "xià",
+  "duì",
+  "dōng",
+  "xià",
+  "xiǎng",
+  "duì",
+  "gāo",
+  "chōng"
+ ]
+}

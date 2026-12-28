@@ -1,0 +1,23 @@
+{
+ "no": 14,
+ "book": "lanyingduiyun",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 晨对午",
+ "text": "花灼灼　草茸茸　浪蝶对狂蜂",
+ "plain": "花开得鲜明，草长得软绒绒，乱飞的蝴蝶对着乱窜的蜜蜂。叠字写花草的样子，再用两种小虫成对。",
+ "talk": "「灼灼」「茸茸」分别形容花和草的什么？",
+ "notes": "",
+ "py": [
+  "huā",
+  "zhuó",
+  "zhuó",
+  "cǎo",
+  "rōng",
+  "rōng",
+  "làng",
+  "dié",
+  "duì",
+  "kuáng",
+  "fēng"
+ ]
+}

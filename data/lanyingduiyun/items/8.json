@@ -1,0 +1,23 @@
+{
+ "no": 8,
+ "book": "lanyingduiyun",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 天对地",
+ "text": "清暑殿　广寒宫　拾翠对题红",
+ "plain": "避暑的宫殿对着月中的广寒宫，采摘翠羽对着在红叶上题诗。殿名对殿名，两个文雅的典故也两两成对。",
+ "talk": "广寒宫里住着谁的传说？",
+ "notes": "",
+ "py": [
+  "qīng",
+  "shǔ",
+  "diàn",
+  "guǎng",
+  "hán",
+  "gōng",
+  "shí",
+  "cuì",
+  "duì",
+  "tí",
+  "hóng"
+ ]
+}

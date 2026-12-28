@@ -15,6 +15,7 @@ import glob
 import json
 import os
 import re
+from datetime import datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "build", "source")
@@ -73,6 +74,7 @@ PY_FIX = [
     ("丧尽礼", "丧", "sāng"), ("尽礼", "尽", "jìn"), ("尽诚", "尽", "jìn"),
     ("即为偷", "为", "wéi"), ("信为先", "为", "wéi"),
     ("应乎中", "应", "yìng"), ("择邻处", "处", "chǔ"),
+    ("奇对偶", "奇", "jī"), ("荷锄翁", "荷", "hè"), ("参商", "参", "shēn"),
 ]
 
 
@@ -267,10 +269,44 @@ def main():
                 "src": b.get("src", []),
                 "total": b.get("total", 0),
                 "chapters": b.get("chapters", 0),
+                "seq": b.get("seq", 0),
+                "processedAt": b.get("processedAt", ""),
             }
         )
 
     dump(os.path.join(OUT, "shelf.json"), shelf)
+
+    # 批次进度：按清单顺序排，已上线的记处理时间，排队的按每天 5 本估算下一次预计时间
+    DAILY = 5
+    RUN_TIME = "21:40"
+    today = datetime.now().date()
+    queue = 0
+    progress_items = []
+    for b in sorted(shelf, key=lambda x: x["seq"]):
+        online = b["status"] == "online"
+        plan_at = ""
+        if not online:
+            queue += 1
+            day_offset = (queue - 1) // DAILY + 1
+            plan_at = (today + timedelta(days=day_offset)).strftime("%Y-%m-%d") + " " + RUN_TIME
+        progress_items.append({
+            "seq": b["seq"],
+            "id": b["id"],
+            "title": b["title"],
+            "status": b["status"],
+            "group": b.get("group", ""),
+            "total": b.get("total", 0),
+            "chapters": b.get("chapters", 0),
+            "processedAt": b.get("processedAt", ""),
+            "planAt": plan_at,
+        })
+    progress = {
+        "schedule": {"daily": DAILY, "time": RUN_TIME, "tz": "Asia/Shanghai",
+                     "note": "每天 21:40 处理一批，每批 5 本，按清单顺序；预计时间为估算，实际以上线为准。"},
+        "updated": today.strftime("%Y-%m-%d"),
+        "items": progress_items,
+    }
+    dump(os.path.join(OUT, "progress.json"), progress)
 
     meta = dict(site)
     meta["groups"] = groups

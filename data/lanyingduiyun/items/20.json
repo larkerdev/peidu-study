@@ -1,0 +1,23 @@
+{
+ "no": 20,
+ "book": "lanyingduiyun",
+ "chapterId": "sanjiang",
+ "chapterTitle": "三江 · 奇对偶",
+ "text": "灯闪闪　月幢幢　揽辔对飞艭",
+ "plain": "灯火闪闪，月色幢幢，拉住马缰绳对驾着快船。幢幢是影子摇晃的样子，艭是轻快的小船。一动一静，陆上水上成对。",
+ "talk": "「幢幢」在这里形容影子怎么动？",
+ "notes": "幢：chuáng，影子摇晃；艭：shuāng，快船",
+ "py": [
+  "dēng",
+  "shǎn",
+  "shǎn",
+  "yuè",
+  "chuáng",
+  "chuáng",
+  "lǎn",
+  "pèi",
+  "duì",
+  "fēi",
+  "shuāng"
+ ]
+}

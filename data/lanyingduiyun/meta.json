@@ -1,16 +1,21 @@
 {
  "id": "lanyingduiyun",
  "title": "笠翁对韵",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 21 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "清 · 李渔",
  "ageHint": "7–12 岁",
- "intro": "与《声律启蒙》同路，对仗更俏皮，「天对地，雨对风」一路对下去，接在后面读正好。",
- "promise": "对仗练到顺手",
+ "intro": "「天对地，雨对风」，与《声律启蒙》同路，对仗更俏皮、典故更多，接在后面读正好。",
+ "promise": "精选 21 组，一晚一组",
  "track": "诵",
  "level": 2,
  "src": [
   "zhonghua"
- ]
+ ],
+ "seq": 14,
+ "processedAt": "2026-12-28",
+ "total": 21,
+ "chapters": 3,
+ "chars": 228
 }

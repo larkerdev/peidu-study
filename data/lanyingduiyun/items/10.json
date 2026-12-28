@@ -1,0 +1,22 @@
+{
+ "no": 10,
+ "book": "lanyingduiyun",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 晨对午",
+ "text": "青春对白昼　古柏对苍松",
+ "plain": "青葱的春色对着明亮的白昼，古老的柏树对着苍翠的松树。颜色和树名相配，都是常青不老的意象。",
+ "talk": "柏树和松树为什么常放在一起说？",
+ "notes": "",
+ "py": [
+  "qīng",
+  "chūn",
+  "duì",
+  "bái",
+  "zhòu",
+  "gǔ",
+  "bǎi",
+  "duì",
+  "cāng",
+  "sōng"
+ ]
+}

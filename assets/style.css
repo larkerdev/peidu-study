@@ -1565,3 +1565,15 @@ html[data-py="off"] .read-original { line-height: 1.95; }
   color: var(--red);
   letter-spacing: .04em;
 }
+
+/* 批次进度页 */
+.pg-row { display: flex; gap: 12px; align-items: baseline; padding: 12px 0; border-bottom: 1px dashed var(--line-2); }
+.pg-seq { flex: 0 0 26px; font-family: var(--font-song); font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.pg-body { flex: 1 1 auto; min-width: 0; }
+.pg-row1 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.pg-name { font-family: var(--font-kai); font-size: 17px; letter-spacing: .1em; color: var(--ink); }
+a.pg-name { border-bottom: 1px solid rgba(143, 58, 43, .3); }
+.pg-meta { font-size: 11px; color: var(--ink-3); letter-spacing: .06em; }
+.pg-time { margin-top: 3px; font-size: 12px; color: var(--ink-3); letter-spacing: .04em; }
+.pg-row.queue .pg-name { color: var(--ink-2); }
+.pg-row.queue .pg-time { color: var(--gold); }

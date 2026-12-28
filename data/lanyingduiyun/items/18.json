@@ -1,0 +1,23 @@
+{
+ "no": 18,
+ "book": "lanyingduiyun",
+ "chapterId": "sanjiang",
+ "chapterTitle": "三江 · 奇对偶",
+ "text": "朱漆槛　碧纱窗　舞调对歌腔",
+ "plain": "朱红漆的栏杆，碧绿的纱窗，舞蹈的调子对歌唱的腔调。颜色写建筑，声调写歌舞，两句之间仍是对仗。",
+ "talk": "「朱」和「碧」分别是什么颜色？",
+ "notes": "",
+ "py": [
+  "zhū",
+  "qī",
+  "kǎn",
+  "bì",
+  "shā",
+  "chuāng",
+  "wǔ",
+  "diào",
+  "duì",
+  "gē",
+  "qiāng"
+ ]
+}

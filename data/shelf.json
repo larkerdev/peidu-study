@@ -15,7 +15,9 @@
    "zhonghua"
   ],
   "total": 90,
-  "chapters": 8
+  "chapters": 8,
+  "seq": 1,
+  "processedAt": ""
  },
  {
   "id": "sanzijing",
@@ -33,7 +35,9 @@
    "zhonghua"
   ],
   "total": 31,
-  "chapters": 5
+  "chapters": 5,
+  "seq": 2,
+  "processedAt": ""
  },
  {
   "id": "baijiaxing",
@@ -51,7 +55,9 @@
    "zhonghua"
   ],
   "total": 20,
-  "chapters": 4
+  "chapters": 4,
+  "seq": 3,
+  "processedAt": ""
  },
  {
   "id": "qianziwen",
@@ -69,7 +75,9 @@
    "zhonghua"
   ],
   "total": 28,
-  "chapters": 4
+  "chapters": 4,
+  "seq": 4,
+  "processedAt": ""
  },
  {
   "id": "shenglvqimeng",
@@ -87,25 +95,29 @@
    "zhonghua"
   ],
   "total": 18,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 5,
+  "processedAt": ""
  },
  {
   "id": "lanyingduiyun",
   "title": "笠翁对韵",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 21 组 · 已上线",
+  "status": "online",
   "group": "mengxue",
   "era": "清 · 李渔",
   "ageHint": "7–12 岁",
-  "intro": "与《声律启蒙》同路，对仗更俏皮，「天对地，雨对风」一路对下去，接在后面读正好。",
-  "promise": "对仗练到顺手",
+  "intro": "「天对地，雨对风」，与《声律启蒙》同路，对仗更俏皮、典故更多，接在后面读正好。",
+  "promise": "精选 21 组，一晚一组",
   "track": "诵",
   "level": 2,
   "src": [
    "zhonghua"
   ],
-  "total": 0,
-  "chapters": 0
+  "total": 21,
+  "chapters": 3,
+  "seq": 14,
+  "processedAt": "2026-12-28"
  },
  {
   "id": "zengguangxianwen",
@@ -123,7 +135,9 @@
    "zhonghua"
   ],
   "total": 26,
-  "chapters": 4
+  "chapters": 4,
+  "seq": 6,
+  "processedAt": ""
  },
  {
   "id": "youxueqionglin",
@@ -141,7 +155,9 @@
    "zhonghua"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 20,
+  "processedAt": ""
  },
  {
   "id": "mengqiu",
@@ -159,7 +175,9 @@
    "zhonghua"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 23,
+  "processedAt": ""
  },
  {
   "id": "zhuzijiaxun",
@@ -175,7 +193,9 @@
   "level": 1,
   "src": [],
   "total": 26,
-  "chapters": 4
+  "chapters": 4,
+  "seq": 7,
+  "processedAt": ""
  },
  {
   "id": "lunyu",
@@ -193,7 +213,9 @@
    "fandeng"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 27,
+  "processedAt": ""
  },
  {
   "id": "mengzi",
@@ -211,7 +233,9 @@
    "fandeng"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 31,
+  "processedAt": ""
  },
  {
   "id": "daxue",
@@ -229,7 +253,9 @@
    "fandeng"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 25,
+  "processedAt": ""
  },
  {
   "id": "zhongyong",
@@ -247,7 +273,9 @@
    "fandeng"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 29,
+  "processedAt": ""
  },
  {
   "id": "shijing",
@@ -263,7 +291,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 28,
+  "processedAt": ""
  },
  {
   "id": "shangshu",
@@ -279,7 +309,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 32,
+  "processedAt": ""
  },
  {
   "id": "liji",
@@ -295,7 +327,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 33,
+  "processedAt": ""
  },
  {
   "id": "zhouyi",
@@ -311,7 +345,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 30,
+  "processedAt": ""
  },
  {
   "id": "xiaojing",
@@ -327,7 +363,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 26,
+  "processedAt": ""
  },
  {
   "id": "tangshi",
@@ -343,7 +381,9 @@
   "level": 1,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 44,
+  "processedAt": ""
  },
  {
   "id": "songci",
@@ -359,7 +399,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 47,
+  "processedAt": ""
  },
  {
   "id": "qianjiashi",
@@ -377,7 +419,9 @@
    "zhonghua"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 43,
+  "processedAt": ""
  },
  {
   "id": "guwenguanzhi",
@@ -393,7 +437,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 53,
+  "processedAt": ""
  },
  {
   "id": "chuci",
@@ -409,7 +455,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 56,
+  "processedAt": ""
  },
  {
   "id": "yuefu",
@@ -425,7 +473,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 50,
+  "processedAt": ""
  },
  {
   "id": "taoshi",
@@ -441,7 +491,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 52,
+  "processedAt": ""
  },
  {
   "id": "yuanqu",
@@ -457,7 +509,9 @@
   "level": 1,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 42,
+  "processedAt": ""
  },
  {
   "id": "shiji",
@@ -473,7 +527,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 58,
+  "processedAt": ""
  },
  {
   "id": "zuozhuan",
@@ -489,7 +545,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 62,
+  "processedAt": ""
  },
  {
   "id": "zhanguoce",
@@ -505,7 +563,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 63,
+  "processedAt": ""
  },
  {
   "id": "tongjian",
@@ -521,7 +581,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 66,
+  "processedAt": ""
  },
  {
   "id": "shishuoxinyu",
@@ -537,7 +599,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 57,
+  "processedAt": ""
  },
  {
   "id": "hanshu",
@@ -553,7 +617,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 64,
+  "processedAt": ""
  },
  {
   "id": "xiyouji",
@@ -571,7 +637,9 @@
    "kebiao"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 67,
+  "processedAt": ""
  },
  {
   "id": "sanguo",
@@ -589,7 +657,9 @@
    "kebiao"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 68,
+  "processedAt": ""
  },
  {
   "id": "shuihu",
@@ -607,7 +677,9 @@
    "kebiao"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 70,
+  "processedAt": ""
  },
  {
   "id": "honglou",
@@ -625,7 +697,9 @@
    "kebiao"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 76,
+  "processedAt": ""
  },
  {
   "id": "rulinwaishi",
@@ -641,7 +715,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 75,
+  "processedAt": ""
  },
  {
   "id": "liaozhai",
@@ -657,7 +733,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 71,
+  "processedAt": ""
  },
  {
   "id": "mingxianji",
@@ -673,7 +751,9 @@
   "level": 2,
   "src": [],
   "total": 18,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 8,
+  "processedAt": ""
  },
  {
   "id": "shentongshi",
@@ -689,7 +769,9 @@
   "level": 1,
   "src": [],
   "total": 20,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 9,
+  "processedAt": ""
  },
  {
   "id": "xunmengpianju",
@@ -705,7 +787,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 15,
+  "processedAt": ""
  },
  {
   "id": "laozi",
@@ -721,7 +805,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 39,
+  "processedAt": ""
  },
  {
   "id": "zhuangzi",
@@ -737,7 +823,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 37,
+  "processedAt": ""
  },
  {
   "id": "xunzi",
@@ -753,7 +841,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 40,
+  "processedAt": ""
  },
  {
   "id": "mozi",
@@ -769,7 +859,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 36,
+  "processedAt": ""
  },
  {
   "id": "hanfeizi",
@@ -785,7 +877,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 41,
+  "processedAt": ""
  },
  {
   "id": "sunzibingfa",
@@ -801,7 +895,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 35,
+  "processedAt": ""
  },
  {
   "id": "gushi19",
@@ -817,7 +913,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 54,
+  "processedAt": ""
  },
  {
   "id": "libai",
@@ -833,7 +931,9 @@
   "level": 1,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 46,
+  "processedAt": ""
  },
  {
   "id": "dufu",
@@ -849,7 +949,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 49,
+  "processedAt": ""
  },
  {
   "id": "sushi",
@@ -865,7 +967,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 51,
+  "processedAt": ""
  },
  {
   "id": "mingqingxiaopin",
@@ -881,7 +985,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 55,
+  "processedAt": ""
  },
  {
   "id": "sanguozhi",
@@ -897,7 +1003,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 59,
+  "processedAt": ""
  },
  {
   "id": "guoyu",
@@ -913,7 +1021,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 61,
+  "processedAt": ""
  },
  {
   "id": "houhanshu",
@@ -929,7 +1039,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 60,
+  "processedAt": ""
  },
  {
   "id": "jinghuayuan",
@@ -945,7 +1057,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 73,
+  "processedAt": ""
  },
  {
   "id": "fengshen",
@@ -961,7 +1075,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 69,
+  "processedAt": ""
  },
  {
   "id": "dongzhou",
@@ -977,7 +1093,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 74,
+  "processedAt": ""
  },
  {
   "id": "erya",
@@ -993,7 +1111,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 82,
+  "processedAt": ""
  },
  {
   "id": "shuowen",
@@ -1009,7 +1129,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 80,
+  "processedAt": ""
  },
  {
   "id": "mengxibitan",
@@ -1025,7 +1147,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 85,
+  "processedAt": ""
  },
  {
   "id": "tiangong",
@@ -1041,7 +1165,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 81,
+  "processedAt": ""
  },
  {
   "id": "chajing",
@@ -1057,7 +1183,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 79,
+  "processedAt": ""
  },
  {
   "id": "xuxiake",
@@ -1073,7 +1201,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 83,
+  "processedAt": ""
  },
  {
   "id": "longwenbianying",
@@ -1091,7 +1221,9 @@
    "zhonghua"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 24,
+  "processedAt": ""
  },
  {
   "id": "xiaoeryu",
@@ -1107,7 +1239,9 @@
   "level": 1,
   "src": [],
   "total": 13,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 10,
+  "processedAt": ""
  },
  {
   "id": "tongmengxuzhi",
@@ -1125,7 +1259,9 @@
    "zhonghua"
   ],
   "total": 12,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 11,
+  "processedAt": ""
  },
  {
   "id": "dizizhi",
@@ -1141,7 +1277,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 21,
+  "processedAt": ""
  },
  {
   "id": "xiaoxue",
@@ -1157,7 +1295,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 19,
+  "processedAt": ""
  },
  {
   "id": "tangshi300",
@@ -1173,7 +1313,9 @@
   "level": 1,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 45,
+  "processedAt": ""
  },
  {
   "id": "songci300",
@@ -1189,7 +1331,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 48,
+  "processedAt": ""
  },
  {
   "id": "liezi",
@@ -1205,7 +1349,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 34,
+  "processedAt": ""
  },
  {
   "id": "huainanzi",
@@ -1221,7 +1367,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 38,
+  "processedAt": ""
  },
  {
   "id": "shanhaijing",
@@ -1237,7 +1385,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 78,
+  "processedAt": ""
  },
  {
   "id": "sanshiliuji",
@@ -1253,7 +1403,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 77,
+  "processedAt": ""
  },
  {
   "id": "bencao",
@@ -1269,7 +1421,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 84,
+  "processedAt": ""
  },
  {
   "id": "qiminyaoshu",
@@ -1285,7 +1439,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 86,
+  "processedAt": ""
  },
  {
   "id": "yanshijiaxun",
@@ -1301,7 +1457,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 93,
+  "processedAt": ""
  },
  {
   "id": "zengguofan",
@@ -1317,7 +1475,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 88,
+  "processedAt": ""
  },
  {
   "id": "caigentan",
@@ -1333,7 +1493,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 92,
+  "processedAt": ""
  },
  {
   "id": "weiluyehua",
@@ -1349,7 +1511,9 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 87,
+  "processedAt": ""
  },
  {
   "id": "youmengying",
@@ -1365,7 +1529,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 91,
+  "processedAt": ""
  },
  {
   "id": "geyanlianbi",
@@ -1383,7 +1549,9 @@
    "zhonghua"
   ],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 89,
+  "processedAt": ""
  },
  {
   "id": "xiaochuangyouji",
@@ -1399,7 +1567,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 90,
+  "processedAt": ""
  },
  {
   "id": "xuxiaoeryu",
@@ -1415,7 +1585,9 @@
   "level": 1,
   "src": [],
   "total": 12,
-  "chapters": 3
+  "chapters": 3,
+  "seq": 12,
+  "processedAt": ""
  },
  {
   "id": "wuzijian",
@@ -1431,7 +1603,9 @@
   "level": 2,
   "src": [],
   "total": 21,
-  "chapters": 4
+  "chapters": 4,
+  "seq": 13,
+  "processedAt": ""
  },
  {
   "id": "jijiuzhang",
@@ -1447,7 +1621,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 22,
+  "processedAt": ""
  },
  {
   "id": "shenglvfameng",
@@ -1463,7 +1639,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 18,
+  "processedAt": ""
  },
  {
   "id": "mingwumengqiu",
@@ -1479,7 +1657,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 17,
+  "processedAt": ""
  },
  {
   "id": "shiqishimengqiu",
@@ -1495,7 +1675,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 16,
+  "processedAt": ""
  },
  {
   "id": "zhenguanzhengyao",
@@ -1511,7 +1693,9 @@
   "level": 3,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 65,
+  "processedAt": ""
  },
  {
   "id": "shuoyue",
@@ -1527,6 +1711,8 @@
   "level": 2,
   "src": [],
   "total": 0,
-  "chapters": 0
+  "chapters": 0,
+  "seq": 72,
+  "processedAt": ""
  }
 ]
