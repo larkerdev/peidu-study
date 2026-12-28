@@ -50,7 +50,7 @@
 
   /* ---------- 阅读设置（字体 / 字号 / 自动连播 / 定时停止） ---------- */
   const PREFS_KEY = "peidu.prefs";
-  const DEFAULT_PREFS = { font: "kai", size: "m", autoNext: true, sleepMin: 0 };
+  const DEFAULT_PREFS = { font: "kai", size: "m", autoNext: true, sleepMin: 0, pinyin: true };
 
   function getPrefs() {
     let saved = {};
@@ -70,6 +70,7 @@
     const p = prefs || getPrefs();
     document.documentElement.dataset.font = p.font;
     document.documentElement.dataset.size = p.size;
+    document.documentElement.dataset.py = p.pinyin ? "on" : "off";
   }
 
   const FONT_OPTIONS = [
@@ -112,6 +113,10 @@
           <div class="seg" data-group="size">
             ${SIZE_OPTIONS.map((o) => `<button data-val="${o.val}">${o.text}</button>`).join("")}
           </div>
+        </div>
+        <div class="set-row">
+          <div class="set-label">原文拼音<small>原文上方标读音，关掉就只看大字</small></div>
+          <label class="switch"><input type="checkbox" id="set-py"><i></i></label>
         </div>
         <div class="set-row">
           <div class="set-label">自动连播<small>一条读完，自动跳到下一条</small></div>
@@ -166,6 +171,10 @@
     document.getElementById("set-autonext").addEventListener("change", (e) => {
       savePrefs({ autoNext: e.target.checked });
     });
+    document.getElementById("set-py").addEventListener("change", (e) => {
+      savePrefs({ pinyin: e.target.checked });
+      document.dispatchEvent(new Event("peidu:pychange"));
+    });
 
     document.getElementById("set-reset").addEventListener("click", () => {
       savePrefs(DEFAULT_PREFS);
@@ -194,6 +203,8 @@
     });
     const chk = document.getElementById("set-autonext");
     if (chk) chk.checked = !!prefs.autoNext;
+    const py = document.getElementById("set-py");
+    if (py) py.checked = !!prefs.pinyin;
   }
 
   /* ---------- 书脊/书卡 点开详情（首页推荐位与书架页共用） ----------

@@ -167,6 +167,15 @@
       $("kicker-book").textContent = index.title;
       $("kicker-chapter").textContent = data.chapterTitle;
       $("kicker-no").textContent = `第 ${no} 条 / 共 ${total}`;
+      // 原文逐字加拼音（ruby），两小句一行；拼音由设置里的「原文拼音」控制显隐
+      const PY = Array.isArray(data.py) ? data.py : [];
+      let pyi = 0;
+      const isHan = (c) => /[\u4e00-\u9fff]/.test(c);
+      const toRuby = (s) => s.split("").map((c) => {
+        if (!isHan(c)) return PD.esc(c);
+        const p = PY[pyi++] || "";
+        return p ? `<ruby>${PD.esc(c)}<rt>${PD.esc(p)}</rt></ruby>` : PD.esc(c);
+      }).join("");
       $("original").innerHTML = data.text
         .split(/[\u3000 ]+/)
         .filter(Boolean)
@@ -175,8 +184,24 @@
           else acc[acc.length - 1].push(cur);
           return acc;
         }, [])
-        .map((pair) => pair.join("\u3000"))
+        .map((pair) => pair.map(toRuby).join("\u3000"))
         .join("<br>");
+
+      // 拼音开关（与设置面板里的「原文拼音」同一份偏好）
+      const pyBtn = $("py-toggle");
+      const paintPy = () => {
+        const on = !!(PD.getPrefs && PD.getPrefs().pinyin);
+        pyBtn.textContent = on ? "拼音 · 开" : "拼音 · 关";
+        pyBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        pyBtn.classList.toggle("off", !on);
+      };
+      pyBtn.addEventListener("click", () => {
+        const on = !!(PD.getPrefs && PD.getPrefs().pinyin);
+        PD.savePrefs({ pinyin: !on });
+        paintPy();
+      });
+      document.addEventListener("peidu:pychange", paintPy);
+      paintPy();
       $("notes").textContent = data.notes || "";
       $("notes").style.display = data.notes ? "" : "none";
       $("plain").textContent = data.plain;

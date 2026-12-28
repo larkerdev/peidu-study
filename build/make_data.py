@@ -54,6 +54,48 @@ def clean_dir(path):
             os.remove(f)
 
 
+try:
+    from pypinyin import lazy_pinyin, Style
+    _HAS_PY = True
+except Exception:  # 没装 pypinyin 也能生成，只是没有拼音
+    _HAS_PY = False
+
+
+# 多音字校正：按「词 + 该读的字 + 正确读音」覆盖自动注音（弟子规通行读法）
+PY_FIX = [
+    ("首孝弟", "弟", "tì"), ("擅为", "为", "wéi"), ("所好", "好", "hào"),
+    ("使更", "更", "gēng"), ("号泣", "号", "háo"), ("勿见能", "见", "xiàn"),
+    ("晨则省", "省", "xǐng"), ("朝起早", "朝", "zhāo"), ("子道亏", "子", "zǐ"),
+    ("循分", "分", "fèn"), ("下称家", "称", "chèn"), ("最为丑", "为", "wéi"),
+    ("及时还", "还", "huán"), ("未的", "的", "dì"), ("报恩长", "长", "cháng"),
+    ("婢仆", "仆", "pú"), ("工夫到", "夫", "fū"), ("滞塞", "塞", "sè"),
+    ("还原处", "还", "huán"), ("屏勿视", "屏", "bǐng"), ("丧三年", "丧", "sāng"),
+    ("丧尽礼", "丧", "sāng"), ("尽礼", "尽", "jìn"), ("尽诚", "尽", "jìn"),
+    ("即为偷", "为", "wéi"), ("信为先", "为", "wéi"),
+]
+
+
+def pinyin_of(text):
+    """逐字注音：只给汉字出音节，顺序与原文里的汉字一一对应"""
+    if not _HAS_PY:
+        return []
+    py = lazy_pinyin(text, style=Style.TONE, errors="ignore")
+    cjk = [c for c in text if "\u4e00" <= c <= "\u9fff"]
+    if len(py) != len(cjk):
+        return py
+    joined = "".join(cjk)
+    for word, target, right in PY_FIX:
+        start = 0
+        while True:
+            i = joined.find(word, start)
+            if i < 0:
+                break
+            k = i + word.index(target)
+            py[k] = right
+            start = i + len(word)
+    return py
+
+
 def brief(text, n=26):
     return text[:n] + ("…" if len(text) > n else "")
 
@@ -88,6 +130,7 @@ def build_book(spec, books_meta):
                 "plain": it["plain"],
                 "talk": it.get("talk", ""),
                 "notes": it.get("notes", ""),
+                "py": pinyin_of(it["text"]),
             }
             items.append(full)
             ch_items.append({"no": no, "text": it["text"], "brief": brief(it["plain"])})

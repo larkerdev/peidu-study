@@ -58,3 +58,7 @@ python3 -m http.server 8099   # 在本目录执行
 - 朗读：详情页右下角圆按钮，浏览器 `speechSynthesis`，按「原文 → 白话 → 今晚可以聊」连读，读完自动下一则；小圆按钮切语速 0.8×–1.4×。
 - 已读：`localStorage`，键 `peidu.read.<book>`；不上传，清缓存即清零。
 - 详细设计与扩展方式见 `docs/架构设计.md`。
+
+## 拼音
+
+原文拼音不手写：`python3 build/make_data.py` 会用 `pypinyin` 自动给每条原文逐字注音，写进 `data/<book>/items/<no>.json` 的 `py`。多音字在 `build/make_data.py` 顶部的 `PY_FIX` 表里校正（按「词 + 字 + 读音」）。没安装 pypinyin 也能构建，只是没有拼音。

@@ -1410,3 +1410,41 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .cr-bar i { display: block; height: 100%; background: var(--gold); }
 .cr-count { flex: 0 0 auto; font-size: 10.5px; color: var(--ink-3); }
 .cr-go { flex: 0 0 auto; font-size: 11.5px; color: var(--red); letter-spacing: .02em; }
+
+/* ================= 原文拼音 ================= */
+.read-original ruby {
+  ruby-position: over;
+  ruby-align: center;
+  margin: 0 .5px;
+}
+.read-original rt {
+  font-family: var(--font-hei);
+  font-size: .46em;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--gold);
+  line-height: 1.1;
+  opacity: .95;
+}
+html[data-py="on"] .read-original { line-height: 2.45; }
+html[data-py="off"] .read-original rt { display: none; }
+html[data-py="off"] .read-original { line-height: 1.95; }
+
+.py-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 10px 0 0;
+}
+.py-btn {
+  border: 1px solid var(--line-2);
+  background: rgba(255, 251, 240, .6);
+  border-radius: 2px;
+  padding: 3px 9px;
+  font-family: var(--font-kai);
+  font-size: 11.5px;
+  letter-spacing: .08em;
+  color: var(--red);
+}
+.py-btn.off { color: var(--ink-3); border-style: dashed; }
+.py-hint { font-size: 10.5px; color: var(--ink-3); letter-spacing: .04em; }
