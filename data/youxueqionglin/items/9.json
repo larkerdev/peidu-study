@@ -1,0 +1,32 @@
+{
+ "no": 9,
+ "book": "youxueqionglin",
+ "chapterId": "diyu",
+ "chapterTitle": "地舆",
+ "text": "东岳泰山　西岳华山　南岳衡山　北岳恒山　中岳嵩山",
+ "plain": "东岳泰山、西岳华山、南岳衡山、北岳恒山、中岳嵩山，合称五岳。先记住这五座名山的方位与名字。",
+ "talk": "五岳里，中岳是哪一座山？",
+ "notes": "",
+ "py": [
+  "dōng",
+  "yuè",
+  "tài",
+  "shān",
+  "xī",
+  "yuè",
+  "huà",
+  "shān",
+  "nán",
+  "yuè",
+  "héng",
+  "shān",
+  "běi",
+  "yuè",
+  "héng",
+  "shān",
+  "zhōng",
+  "yuè",
+  "sōng",
+  "shān"
+ ]
+}

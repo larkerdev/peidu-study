@@ -1,0 +1,30 @@
+{
+ "no": 3,
+ "book": "youxueqionglin",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文",
+ "text": "雪花飞六出　先兆丰年　日上已三竿　乃云时晏",
+ "plain": "雪花多是六角形，下雪预示来年丰收；太阳升到三竿高，就说天色已经不早。两句一句讲兆头，一句讲时辰。",
+ "talk": "「六出」是说雪花有几个角？",
+ "notes": "晏：yàn，晚",
+ "py": [
+  "xuě",
+  "huā",
+  "fēi",
+  "liù",
+  "chū",
+  "xiān",
+  "zhào",
+  "fēng",
+  "nián",
+  "rì",
+  "shàng",
+  "yǐ",
+  "sān",
+  "gān",
+  "nǎi",
+  "yún",
+  "shí",
+  "yàn"
+ ]
+}

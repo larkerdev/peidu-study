@@ -1,0 +1,24 @@
+{
+ "no": 19,
+ "book": "youxueqionglin",
+ "chapterId": "suishi",
+ "chapterTitle": "岁时",
+ "text": "月与日对谓之望　十五日之称",
+ "plain": "月亮和太阳遥遥相对，叫望，就是农历十五。这一天月亮最圆，隔着天空与太阳相望。",
+ "talk": "「望」日是农历十五还是初一？",
+ "notes": "",
+ "py": [
+  "yuè",
+  "yǔ",
+  "rì",
+  "duì",
+  "wèi",
+  "zhī",
+  "wàng",
+  "shí",
+  "wǔ",
+  "rì",
+  "zhī",
+  "chēng"
+ ]
+}

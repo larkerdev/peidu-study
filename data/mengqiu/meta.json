@@ -1,17 +1,21 @@
 {
  "id": "mengqiu",
  "title": "蒙求",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "唐 · 李瀚",
  "ageHint": "8–12 岁",
  "intro": "四字一句讲历史人物典故，一句一个人物，读完能认出不少成语的来历。",
- "promise": "一句一个人物",
+ "promise": "精选 10 组，一晚一组",
  "track": "诵",
  "level": 3,
  "src": [
   "zhonghua"
  ],
- "seq": 23
+ "seq": 23,
+ "processedAt": "2026-12-28 23:55",
+ "total": 10,
+ "chapters": 2,
+ "chars": 72
 }

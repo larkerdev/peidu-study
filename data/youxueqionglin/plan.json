@@ -1,0 +1,127 @@
+{
+ "book": "youxueqionglin",
+ "title": "幼学琼林",
+ "total": 19,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "tianwen",
+   "chapterTitle": "天文",
+   "chapterSubtitle": "七组：混沌天地、七政三才、六出三竿、蜀犬吴牛、参商牛女、披星沐雨、杞人夸父",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "diyu",
+   "chapterTitle": "地舆",
+   "chapterSubtitle": "六组：画野治水、五岳五湖、桑田海晏、风波砥柱、东隅桑榆、蠡海精卫",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 9,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "suishi",
+   "chapterTitle": "岁时",
+   "chapterSubtitle": "六组：爆竹桃符、端阳重九、七夕乞巧、夏至冬至、晦朔、望",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 14,
+     "to": 15,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

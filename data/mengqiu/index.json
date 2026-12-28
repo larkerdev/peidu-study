@@ -1,0 +1,20 @@
+{
+ "id": "mengqiu",
+ "title": "蒙求",
+ "total": 10,
+ "chars": 72,
+ "chapters": [
+  {
+   "id": "qinxue",
+   "title": "勤学贤达",
+   "subtitle": "五组：卧龙非熊、凿壁闭户、悲丝泣岐、割席专车、映雪聚萤",
+   "count": 5
+  },
+  {
+   "id": "jiaoyou",
+   "title": "交友孝亲",
+   "subtitle": "五组：胶漆鸡黍、一诺三语、子路负米、陆绩怀橘、伯牙绝弦",
+   "count": 5
+  }
+ ]
+}

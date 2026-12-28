@@ -1,14 +1,18 @@
 {
  "id": "jijiuzhang",
  "title": "急就章",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 7 条 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "汉 · 史游",
  "ageHint": "9–12 岁",
- "intro": "汉代儿童的识字课本，三言七言混排，看最早的「课本」长什么样。",
- "promise": "最早的儿童课本",
+ "intro": "汉代儿童识字课本，七言三言混排，看最早的「课本」怎么分门别类记生字。",
+ "promise": "精选 7 条，一晚一条",
  "track": "讲",
  "level": 3,
- "seq": 22
+ "seq": 22,
+ "processedAt": "2026-12-28 23:50",
+ "total": 7,
+ "chapters": 2,
+ "chars": 83
 }

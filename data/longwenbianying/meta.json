@@ -1,17 +1,21 @@
 {
  "id": "longwenbianying",
  "title": "龙文鞭影",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "明 · 萧良有",
  "ageHint": "8–12 岁",
- "intro": "四字一句讲典故，与《蒙求》同路，读完能认出一大批成语。",
- "promise": "四字一句，全是典故",
+ "intro": "四字一句讲典故，与《蒙求》同路，读完能认出一大批成语和历史人物。",
+ "promise": "精选 10 组，一晚一组",
  "track": "诵",
  "level": 3,
  "src": [
   "zhonghua"
  ],
- "seq": 24
+ "seq": 24,
+ "processedAt": "2026-12-28 23:59",
+ "total": 10,
+ "chapters": 2,
+ "chars": 72
 }

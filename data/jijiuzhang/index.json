@@ -1,0 +1,20 @@
+{
+ "id": "jijiuzhang",
+ "title": "急就章",
+ "total": 7,
+ "chars": 83,
+ "chapters": [
+  {
+   "id": "kaipian",
+   "title": "开篇",
+   "subtitle": "三组：奇觚异众、分别部居、勉力务之",
+   "count": 3
+  },
+  {
+   "id": "yinshi",
+   "title": "五谷菜果",
+   "subtitle": "四组：五谷饭羹、辛香调料、桃李枣杏、园菜果蓏",
+   "count": 4
+  }
+ ]
+}

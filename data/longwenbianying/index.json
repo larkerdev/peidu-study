@@ -1,0 +1,20 @@
+{
+ "id": "longwenbianying",
+ "title": "龙文鞭影",
+ "total": 10,
+ "chars": 72,
+ "chapters": [
+  {
+   "id": "zhongxiao",
+   "title": "忠孝典故",
+   "subtitle": "五组：大孝精忠、王祥求鲤、闵损黄香、完璧负荆、塞翁臧谷",
+   "count": 5
+  },
+  {
+   "id": "caishi",
+   "title": "才识人物",
+   "subtitle": "五组：赤壁黄冈、骑鲸锦囊、江笔生花、孔融了了、开篇自序",
+   "count": 5
+  }
+ ]
+}

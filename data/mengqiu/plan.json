@@ -1,0 +1,88 @@
+{
+ "book": "mengqiu",
+ "title": "蒙求",
+ "total": 10,
+ "weeks": 2,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "qinxue",
+   "chapterTitle": "勤学贤达",
+   "chapterSubtitle": "五组：卧龙非熊、凿壁闭户、悲丝泣岐、割席专车、映雪聚萤",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "jiaoyou",
+   "chapterTitle": "交友孝亲",
+   "chapterSubtitle": "五组：胶漆鸡黍、一诺三语、子路负米、陆绩怀橘、伯牙绝弦",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

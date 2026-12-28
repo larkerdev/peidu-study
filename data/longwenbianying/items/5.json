@@ -1,0 +1,20 @@
+{
+ "no": 5,
+ "book": "longwenbianying",
+ "chapterId": "zhongxiao",
+ "chapterTitle": "忠孝典故",
+ "text": "塞翁失马　臧谷亡羊",
+ "plain": "边塞老人丢了马，祸福难料；臧和谷两人都丢了羊。两句讲得失祸福一时难说清，劝人看淡成败。",
+ "talk": "「塞翁失马」后来常配哪一句？",
+ "notes": "",
+ "py": [
+  "sài",
+  "wēng",
+  "shī",
+  "mǎ",
+  "zāng",
+  "gǔ",
+  "wáng",
+  "yáng"
+ ]
+}

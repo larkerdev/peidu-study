@@ -1,0 +1,19 @@
+{
+ "no": 7,
+ "book": "jijiuzhang",
+ "chapterId": "yinshi",
+ "chapterTitle": "五谷菜果",
+ "text": "园菜果蓏助米粮",
+ "plain": "园子里的蔬菜和瓜果，都能补助主食、搭着米饭吃。一句讲菜果在饮食里的位置。",
+ "talk": "「蓏」指瓜类还是木本果？",
+ "notes": "蓏：luǒ，瓜类果实",
+ "py": [
+  "yuán",
+  "cài",
+  "guǒ",
+  "luǒ",
+  "zhù",
+  "mǐ",
+  "liáng"
+ ]
+}

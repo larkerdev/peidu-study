@@ -134,36 +134,38 @@
   {
    "id": "youxueqionglin",
    "title": "幼学琼林",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 19 组 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "明 · 程登吉",
    "ageHint": "8–12 岁",
-   "intro": "古人的小百科：天文、地理、节令、婚丧、器物都编成对句，长见识最快的一本。",
-   "promise": "古人的小百科",
+   "intro": "古人的小百科：天文、地舆、岁时都编成对句，典故密集，长见识最快的一本。",
+   "promise": "精选 19 组，一晚一组",
    "track": "讲",
    "level": 3,
    "src": [
     "zhonghua"
    ],
-   "seq": 20
+   "seq": 20,
+   "processedAt": "2026-12-28 23:42"
   },
   {
    "id": "mengqiu",
    "title": "蒙求",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 10 组 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "唐 · 李瀚",
    "ageHint": "8–12 岁",
    "intro": "四字一句讲历史人物典故，一句一个人物，读完能认出不少成语的来历。",
-   "promise": "一句一个人物",
+   "promise": "精选 10 组，一晚一组",
    "track": "诵",
    "level": 3,
    "src": [
     "zhonghua"
    ],
-   "seq": 23
+   "seq": 23,
+   "processedAt": "2026-12-28 23:55"
   },
   {
    "id": "zhuzijiaxun",
@@ -980,19 +982,20 @@
   {
    "id": "longwenbianying",
    "title": "龙文鞭影",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 10 组 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "明 · 萧良有",
    "ageHint": "8–12 岁",
-   "intro": "四字一句讲典故，与《蒙求》同路，读完能认出一大批成语。",
-   "promise": "四字一句，全是典故",
+   "intro": "四字一句讲典故，与《蒙求》同路，读完能认出一大批成语和历史人物。",
+   "promise": "精选 10 组，一晚一组",
    "track": "诵",
    "level": 3,
    "src": [
     "zhonghua"
    ],
-   "seq": 24
+   "seq": 24,
+   "processedAt": "2026-12-28 23:59"
   },
   {
    "id": "xiaoeryu",
@@ -1028,16 +1031,17 @@
   {
    "id": "dizizhi",
    "title": "弟子职",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 10 段 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "春秋 · 管子（传）",
    "ageHint": "9–12 岁",
-   "intro": "《管子》里的一篇，讲学生怎么侍奉老师、怎么起居，古书里少见的「学生守则」。",
-   "promise": "古书里的学生守则",
+   "intro": "《管子》里的一篇，讲学生怎么侍奉老师、起居为学，古书里少见的「学生守则」。",
+   "promise": "精选 10 段，一晚一段",
    "track": "讲",
    "level": 3,
-   "seq": 21
+   "seq": 21,
+   "processedAt": "2026-12-28 23:45"
   },
   {
    "id": "xiaoxue",
@@ -1298,16 +1302,17 @@
   {
    "id": "jijiuzhang",
    "title": "急就章",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 7 条 · 已上线",
+   "status": "online",
    "group": "mengxue",
    "era": "汉 · 史游",
    "ageHint": "9–12 岁",
-   "intro": "汉代儿童的识字课本，三言七言混排，看最早的「课本」长什么样。",
-   "promise": "最早的儿童课本",
+   "intro": "汉代儿童识字课本，七言三言混排，看最早的「课本」怎么分门别类记生字。",
+   "promise": "精选 7 条，一晚一条",
    "track": "讲",
    "level": 3,
-   "seq": 22
+   "seq": 22,
+   "processedAt": "2026-12-28 23:50"
   },
   {
    "id": "shenglvfameng",

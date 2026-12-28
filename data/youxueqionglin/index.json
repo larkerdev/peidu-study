@@ -1,0 +1,26 @@
+{
+ "id": "youxueqionglin",
+ "title": "幼学琼林",
+ "total": 19,
+ "chars": 367,
+ "chapters": [
+  {
+   "id": "tianwen",
+   "title": "天文",
+   "subtitle": "七组：混沌天地、七政三才、六出三竿、蜀犬吴牛、参商牛女、披星沐雨、杞人夸父",
+   "count": 7
+  },
+  {
+   "id": "diyu",
+   "title": "地舆",
+   "subtitle": "六组：画野治水、五岳五湖、桑田海晏、风波砥柱、东隅桑榆、蠡海精卫",
+   "count": 6
+  },
+  {
+   "id": "suishi",
+   "title": "岁时",
+   "subtitle": "六组：爆竹桃符、端阳重九、七夕乞巧、夏至冬至、晦朔、望",
+   "count": 6
+  }
+ ]
+}

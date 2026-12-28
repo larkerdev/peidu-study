@@ -1,0 +1,20 @@
+{
+ "id": "dizizhi",
+ "title": "弟子职",
+ "total": 10,
+ "chars": 158,
+ "chapters": [
+  {
+   "id": "xueze",
+   "title": "学则",
+   "subtitle": "五组：奉教受学、见善闻义、心正行直、颜色夙兴、朝益暮习",
+   "count": 5
+  },
+  {
+   "id": "shishi",
+   "title": "侍师",
+   "subtitle": "五组：盥漱执事、恭敬危坐、言行思中、奉手问疑、息后切磋",
+   "count": 5
+  }
+ ]
+}

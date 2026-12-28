@@ -1,0 +1,88 @@
+{
+ "book": "dizizhi",
+ "title": "弟子职",
+ "total": 10,
+ "weeks": 2,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "xueze",
+   "chapterTitle": "学则",
+   "chapterSubtitle": "五组：奉教受学、见善闻义、心正行直、颜色夙兴、朝益暮习",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "shishi",
+   "chapterTitle": "侍师",
+   "chapterSubtitle": "五组：盥漱执事、恭敬危坐、言行思中、奉手问疑、息后切磋",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

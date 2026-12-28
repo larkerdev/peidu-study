@@ -1,14 +1,18 @@
 {
  "id": "dizizhi",
  "title": "弟子职",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 段 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "春秋 · 管子（传）",
  "ageHint": "9–12 岁",
- "intro": "《管子》里的一篇，讲学生怎么侍奉老师、怎么起居，古书里少见的「学生守则」。",
- "promise": "古书里的学生守则",
+ "intro": "《管子》里的一篇，讲学生怎么侍奉老师、起居为学，古书里少见的「学生守则」。",
+ "promise": "精选 10 段，一晚一段",
  "track": "讲",
  "level": 3,
- "seq": 21
+ "seq": 21,
+ "processedAt": "2026-12-28 23:45",
+ "total": 10,
+ "chapters": 2,
+ "chars": 158
 }

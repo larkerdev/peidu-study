@@ -1,0 +1,20 @@
+{
+ "no": 7,
+ "book": "longwenbianying",
+ "chapterId": "caishi",
+ "chapterTitle": "才识人物",
+ "text": "李白骑鲸　李贺锦囊",
+ "plain": "传说李白醉酒骑鲸捉月；李贺出门背着锦囊，想到诗句就记下投进囊中。两句写诗人的风采与苦吟。",
+ "talk": "李贺把想到的诗句投进什么袋子？",
+ "notes": "",
+ "py": [
+  "lǐ",
+  "bái",
+  "qí",
+  "jīng",
+  "lǐ",
+  "hè",
+  "jǐn",
+  "náng"
+ ]
+}
