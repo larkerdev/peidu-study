@@ -2,31 +2,39 @@
 """把 build/source 里的原稿生成为站点数据（页面只读 JSON，不含任何内容内联）。
 
 用法：python3 build/make_data.py
-输出：
-  data/meta.json                    站点元信息与统计
-  data/books.json                   书目（已上线 / 筹备中）
-  data/books/<book>/index.json      该书的章节目录 + 轻量条目（列表页用）
-  data/items/<book>/<no>.json       单条完整内容（详情页用）
+
+输出结构：一本书一个子目录，互不牵连
+  data/meta.json                     站点元信息与统计（首页）
+  data/shelf.json                    书架总览：只有书目概要，不含任何正文（首页）
+  data/<book>/meta.json              这本书的详情（清单页 / 详情页只取自己这一本）
+  data/<book>/index.json             章节目录（章名 + 条数，不带条目）
+  data/<book>/chapters/<chapter>.json 单章节的条目摘要（清单页滚到哪加载哪）
+  data/<book>/items/<no>.json        单条完整内容（详情页一次只取一条）
 """
+import glob
 import json
 import os
 import re
-import glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "build", "source")
 OUT = os.path.join(ROOT, "data")
 
-CHAPTER_ORDER = [
-    "00-zongxu.json",
-    "01-ruzeixiao.json",
-    "02-chuzeti.json",
-    "03-jin.json",
-    "04-xin.json",
-    "05-fanaizhong.json",
-    "06-qinren.json",
-    "07-yulixuewen.json",
-]
+# 第一期《弟子规》的原稿：按原书八节顺序
+DIZIGUI = {
+    "id": "dizigui",
+    "title": "弟子规",
+    "chapters": [
+        "00-zongxu.json",
+        "01-ruzeixiao.json",
+        "02-chuzeti.json",
+        "03-jin.json",
+        "04-xin.json",
+        "05-fanaizhong.json",
+        "06-qinren.json",
+        "07-yulixuewen.json",
+    ],
+}
 
 
 def load(path):
@@ -34,30 +42,46 @@ def load(path):
         return json.load(f)
 
 
-def safe_slug(s):
-    s = re.sub(r"[^\w\u4e00-\u9fa5-]+", "-", s).strip("-")
-    return s.lower()
+def dump(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
-def main():
-    books_meta = load(os.path.join(SRC, "books.json"))
-    site = books_meta["site"]
-    books = books_meta["books"]
+def clean_dir(path):
+    if os.path.isdir(path):
+        for f in glob.glob(os.path.join(path, "*.json")):
+            os.remove(f)
+
+
+def brief(text, n=26):
+    return text[:n] + ("…" if len(text) > n else "")
+
+
+def build_book(spec, books_meta):
+    """生成一本书的完整数据目录，返回 (meta, 条目数, 章节数)"""
+    source = os.path.join(SRC, spec["chapters"][0]) if False else None  # 占位，下方按需读
+    src_dir = os.path.join(SRC, spec["id"])
+    files = spec["chapters"] if os.path.isdir(src_dir) is False else sorted(
+        os.listdir(src_dir)
+    )
+    files = [f for f in files if f.endswith(".json")]
+
+    book_out = os.path.join(OUT, spec["id"])
+    clean_dir(os.path.join(book_out, "items"))
+    clean_dir(os.path.join(book_out, "chapters"))
 
     chapters = []
     items = []
     no = 0
-    for fname in CHAPTER_ORDER:
-        path = os.path.join(SRC, fname)
-        if not os.path.exists(path):
-            continue
-        ch = load(path)
+    for fname in files:
+        ch = load(os.path.join(src_dir, fname) if os.path.isdir(src_dir) else os.path.join(SRC, fname))
         ch_items = []
         for it in ch["items"]:
             no += 1
             full = {
                 "no": no,
-                "book": "dizigui",
+                "book": spec["id"],
                 "chapterId": ch["id"],
                 "chapterTitle": ch["title"],
                 "text": it["text"],
@@ -66,13 +90,7 @@ def main():
                 "notes": it.get("notes", ""),
             }
             items.append(full)
-            ch_items.append(
-                {
-                    "no": no,
-                    "text": it["text"],
-                    "brief": it["plain"][:26] + ("…" if len(it["plain"]) > 26 else ""),
-                }
-            )
+            ch_items.append({"no": no, "text": it["text"], "brief": brief(it["plain"])})
         chapters.append(
             {
                 "id": ch["id"],
@@ -83,50 +101,81 @@ def main():
             }
         )
 
-    # 逐条写文件
-    item_dir = os.path.join(OUT, "items", "dizigui")
-    os.makedirs(item_dir, exist_ok=True)
-    for f in glob.glob(os.path.join(item_dir, "*.json")):
-        os.remove(f)
+    # 单条（详情页一次取一条）
     for it in items:
-        with open(os.path.join(item_dir, f"{it['no']}.json"), "w", encoding="utf-8") as f:
-            json.dump(it, f, ensure_ascii=False, indent=1)
+        dump(os.path.join(book_out, "items", f"{it['no']}.json"), it)
 
-    # 书的索引
-    book_dir = os.path.join(OUT, "books", "dizigui")
-    os.makedirs(book_dir, exist_ok=True)
+    # 单章节（清单页滚到哪加载哪）
+    for ch in chapters:
+        dump(os.path.join(book_out, "chapters", f"{ch['id']}.json"), ch)
+
+    # 目录（只有章名与条数）
     index = {
-        "id": "dizigui",
-        "title": "弟子规",
+        "id": spec["id"],
+        "title": spec["title"],
         "total": len(items),
         "chars": sum(len(re.sub(r"\s", "", it["text"])) for it in items),
-        "chapters": chapters,
+        "chapters": [
+            {"id": c["id"], "title": c["title"], "subtitle": c["subtitle"], "count": c["count"]}
+            for c in chapters
+        ],
     }
-    with open(os.path.join(book_dir, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(index, f, ensure_ascii=False, indent=1)
+    dump(os.path.join(book_out, "index.json"), index)
 
-    # 书目
-    for b in books:
+    # 这本书的 meta
+    meta = next((b for b in books_meta if b["id"] == spec["id"]), None)
+    if meta is None:
+        meta = {"id": spec["id"], "title": spec["title"], "status": "planned"}
+    meta = dict(meta)
+    meta.update({"total": len(items), "chapters": len(chapters), "chars": index["chars"]})
+    dump(os.path.join(book_out, "meta.json"), meta)
+    return meta, len(items), len(chapters)
+
+
+def main():
+    site_meta = load(os.path.join(SRC, "books.json"))
+    site = site_meta["site"]
+    books_meta = site_meta["books"]
+
+    # 第一期：弟子规（原稿在 build/source 根下）
+    dizigui_meta, items, chapters = build_book(DIZIGUI, books_meta)
+
+    shelf = []
+    for b in books_meta:
         if b["id"] == "dizigui":
-            b["total"] = len(items)
-            b["chapters"] = len(chapters)
-    with open(os.path.join(OUT, "books.json"), "w", encoding="utf-8") as f:
-        json.dump(books, f, ensure_ascii=False, indent=1)
+            b = dict(b)
+            b.update({"total": items, "chapters": chapters})
+        # 筹备中的书也各自有 meta.json（只缺 chapter / items）
+        if b["id"] != "dizigui":
+            dump(os.path.join(OUT, b["id"], "meta.json"), b)
+        shelf.append(
+            {
+                "id": b["id"],
+                "title": b["title"],
+                "subtitle": b.get("subtitle", ""),
+                "status": b["status"],
+                "era": b.get("era", ""),
+                "ageHint": b.get("ageHint", ""),
+                "intro": b.get("intro", ""),
+                "promise": b.get("promise", ""),
+                "total": b.get("total", 0),
+                "chapters": b.get("chapters", 0),
+            }
+        )
 
-    # 站点元信息
+    dump(os.path.join(OUT, "shelf.json"), shelf)
+
     meta = dict(site)
     meta["stats"] = {
-        "books": len(books),
-        "online": sum(1 for b in books if b["status"] == "online"),
-        "planned": sum(1 for b in books if b["status"] == "planned"),
-        "items": len(items),
+        "books": len(books_meta),
+        "online": sum(1 for b in books_meta if b["status"] == "online"),
+        "planned": sum(1 for b in books_meta if b["status"] == "planned"),
+        "items": items,
     }
-    with open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8") as f:
-        json.dump(meta, f, ensure_ascii=False, indent=1)
+    dump(os.path.join(OUT, "meta.json"), meta)
 
-    print(f"生成完成：{len(books)} 本书目，{len(chapters)} 节，{len(items)} 条")
-    for ch in chapters:
-        print(f"  {ch['title']}: {ch['count']} 条")
+    print(f"生成完成：{len(books_meta)} 本书目，{chapters} 节，{items} 条")
+    print(f"  弟子规：{items} 条 / {chapters} 节，数据在 data/dizigui/")
 
 
 if __name__ == "__main__":

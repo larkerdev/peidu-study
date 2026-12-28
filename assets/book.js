@@ -4,31 +4,73 @@
   const { book } = PD.query();
   PD.mountHeader("book");
 
+  /* 清单页：目录先渲染，章节条目滚到哪儿加载哪儿（每章一个 JSON，一本书再大也不卡首屏） */
   function renderChapters(index) {
     const readSet = new Set(PD.getRead(book));
 
-    $("chapters").innerHTML = index.chapters.map((ch) => `
-      <section class="chapter-block" id="ch-${PD.esc(ch.id)}">
+    $("chapters").innerHTML = index.chapters.map((ch, i) => `
+      <section class="chapter-block" id="ch-${PD.esc(ch.id)}" data-chapter="${PD.esc(ch.id)}" data-loaded="0">
         <div class="chapter-head">
           <h2>${PD.esc(ch.title)}</h2>
           <div class="sub">${PD.esc(ch.subtitle)}</div>
           <div class="count">${ch.count} 条</div>
         </div>
-        ${ch.items.map((it) => `
-          <a class="item-row${readSet.has(it.no) ? " is-read" : ""}" href="./read.html?book=${encodeURIComponent(book)}&no=${it.no}">
-            <div class="idx">${it.no}</div>
-            <div class="body">
-              <div class="line1">${PD.esc(it.text)}</div>
-              <div class="line2">${PD.esc(it.brief)}</div>
-            </div>
-            <div class="mark">${readSet.has(it.no) ? "✓" : ""}</div>
-            <div class="chev">›</div>
-          </a>`).join("")}
+        <div class="ch-items">${i === 0 ? "" : ""}</div>
       </section>`).join("");
 
+    const loaded = new Set();
+
+    function paintItems(chId, items) {
+      const sec = document.querySelector(`.chapter-block[data-chapter="${CSS.escape(chId)}"]`);
+      if (!sec || sec.dataset.loaded === "1") return;
+      sec.dataset.loaded = "1";
+      sec.querySelector(".ch-items").innerHTML = items.map((it) => `
+        <a class="item-row${readSet.has(it.no) ? " is-read" : ""}" href="./read.html?book=${encodeURIComponent(book)}&no=${it.no}">
+          <div class="idx">${it.no}</div>
+          <div class="body">
+            <div class="line1">${PD.esc(it.text)}</div>
+            <div class="line2">${PD.esc(it.brief)}</div>
+          </div>
+          <div class="mark">${readSet.has(it.no) ? "✓" : ""}</div>
+          <div class="chev">›</div>
+        </a>`).join("");
+    }
+
+    async function loadChapter(chId) {
+      if (loaded.has(chId)) return;
+      loaded.add(chId);
+      try {
+        const data = await PD.fetchJSON(`data/${book}/chapters/${chId}.json`);
+        paintItems(chId, data.items || []);
+      } catch (e) {
+        const sec = document.querySelector(`.chapter-block[data-chapter="${CSS.escape(chId)}"]`);
+        if (sec) sec.querySelector(".ch-items").innerHTML =
+          `<div class="empty small">这一节加载失败，下拉刷新试试</div>`;
+      }
+    }
+
+    window.__loadChapter = loadChapter;
+
+    // 首屏先给前两节，剩余滚近再取
+    index.chapters.slice(0, 2).forEach((ch) => loadChapter(ch.id));
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            loadChapter(en.target.dataset.chapter);
+            io.unobserve(en.target);
+          }
+        });
+      }, { rootMargin: "600px 0px 600px 0px", threshold: 0 });
+      document.querySelectorAll(".chapter-block").forEach((el) => {
+        if (el.dataset.loaded !== "1") io.observe(el);
+      });
+    } else {
+      index.chapters.forEach((ch) => loadChapter(ch.id));
+    }
+
     const strip = $("chapter-strip");
-    strip.innerHTML = `
-      <a class="chip active" data-to="" href="#">全部<span class="n">${index.total}</span></a>` +
+    strip.innerHTML = `` +
       index.chapters.map((ch) => `
       <a class="chip" data-to="ch-${PD.esc(ch.id)}" href="#ch-${PD.esc(ch.id)}">${PD.esc(ch.title)}<span class="n">${ch.count}</span></a>`).join("");
 
@@ -77,11 +119,10 @@
 
   async function init() {
     try {
-      const [index, books] = await Promise.all([
-        PD.fetchJSON(`data/books/${book}/index.json`),
-        PD.fetchJSON("data/books.json"),
+      const [index, meta] = await Promise.all([
+        PD.fetchJSON(`data/${book}/index.json`),
+        PD.fetchJSON(`data/${book}/meta.json`),
       ]);
-      const meta = books.find((b) => b.id === book) || {};
       $("book-kicker").textContent = meta.subtitle || "清单";
       $("book-title").textContent = index.title;
       $("book-desc").textContent = meta.intro ? meta.intro.split("。")[0] + "。" : "";

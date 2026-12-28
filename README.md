@@ -6,6 +6,7 @@
 
 - 第一期《弟子规》：8 节 90 条，原文 + 疑难字注音 + 白话 + 「今晚可以聊」
 - 后面排队：三字经、百家姓、千字文、声律启蒙、论语选读、诗经选读、唐诗选读
+- 再往后：四大名著选读（西游记 / 三国演义 / 水浒传 / 红楼梦，一段一个完整故事）
 
 ## 目录
 
@@ -16,10 +17,13 @@
 ├── index.html / book.html / read.html / about.html    站点页面
 ├── assets/          style.css + app.js（数据层）+ home/book/read.js
 ├── data/            站点唯一内容源（构建产物，不手改）
-│   ├── meta.json                     站名、简介、统计
-│   ├── books.json                    书目与上线状态
-│   ├── books/<book>/index.json       章节目录 + 轻量条目
-│   └── items/<book>/<no>.json        单条完整内容
+│   ├── meta.json                     站名、简介、统计（首页）
+│   ├── shelf.json                    书架总览，只有概要（首页）
+│   └── <book>/                       一本书一个子目录
+│       ├── meta.json                 这本书的详情
+│       ├── index.json                章节目录（章名 + 条数）
+│       ├── chapters/<ch>.json        单章节条目摘要，滚到才加载
+│       └── items/<no>.json           单条完整内容
 ├── build/
 │   ├── source/      内容原稿（人写的地方）：books.json + 每节一个 JSON
 │   └── make_data.py 原稿 → data/
@@ -28,7 +32,7 @@
 
 ## 加内容
 
-1. 改 `build/source/`（新书另起节文件，格式照抄弟子规）；
+1. 改 `build/source/`（新书另起子目录，每节一个 JSON，格式照抄弟子规）；
 2. `python3 build/make_data.py`；
 3. 推送 `main`，Pages 自动重建。
 

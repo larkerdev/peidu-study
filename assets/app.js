@@ -48,7 +48,155 @@
 
   function isRead(book, no) { return getRead(book).includes(no); }
 
-  /* ---------- 全站共用头部（吸顶，左印章+站名，中站内导航，右进度） ---------- */
+  /* ---------- 阅读设置（字体 / 字号 / 自动连播 / 定时停止） ---------- */
+  const PREFS_KEY = "peidu.prefs";
+  const DEFAULT_PREFS = { font: "kai", size: "m", autoNext: true, sleepMin: 0 };
+
+  function getPrefs() {
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}") || {}; } catch (e) {}
+    return Object.assign({}, DEFAULT_PREFS, saved);
+  }
+
+  function savePrefs(patch) {
+    const next = Object.assign(getPrefs(), patch || {});
+    try { localStorage.setItem(PREFS_KEY, JSON.stringify(next)); } catch (e) {}
+    applyPrefs(next);
+    paintSettings(next);
+    return next;
+  }
+
+  function applyPrefs(prefs) {
+    const p = prefs || getPrefs();
+    document.documentElement.dataset.font = p.font;
+    document.documentElement.dataset.size = p.size;
+  }
+
+  const FONT_OPTIONS = [
+    { val: "kai", text: "楷体" },
+    { val: "song", text: "宋体" },
+    { val: "hei", text: "黑体" },
+  ];
+  const SIZE_OPTIONS = [
+    { val: "s", text: "小" },
+    { val: "m", text: "标准" },
+    { val: "l", text: "大" },
+    { val: "xl", text: "特大" },
+  ];
+  const SLEEP_OPTIONS = [
+    { val: "0", text: "关" },
+    { val: "3", text: "3 分钟" },
+    { val: "5", text: "5 分钟" },
+    { val: "10", text: "10 分钟" },
+  ];
+
+  function mountSettings() {
+    if (document.getElementById("set-sheet")) return;
+    const box = document.createElement("div");
+    box.innerHTML = `
+      <div class="sheet-scrim" id="set-scrim" hidden></div>
+      <section class="sheet" id="set-sheet" hidden role="dialog" aria-modal="true" aria-label="阅读设置">
+        <div class="sheet-grab"></div>
+        <div class="sheet-head">
+          <h2>阅读设置</h2>
+          <button class="sheet-x" id="set-x" aria-label="关闭">关闭</button>
+        </div>
+        <div class="set-row">
+          <div class="set-label">字体风格<small>原文与标题用这套字</small></div>
+          <div class="seg" data-group="font">
+            ${FONT_OPTIONS.map((o) => `<button data-val="${o.val}" style="font-family:${{ kai: "var(--font-kai)", song: "var(--font-song)", hei: "var(--font-hei)" }[o.val]}">${o.text}</button>`).join("")}
+          </div>
+        </div>
+        <div class="set-row">
+          <div class="set-label">字号<small>原文与正文的大小</small></div>
+          <div class="seg" data-group="size">
+            ${SIZE_OPTIONS.map((o) => `<button data-val="${o.val}">${o.text}</button>`).join("")}
+          </div>
+        </div>
+        <div class="set-row">
+          <div class="set-label">自动连播<small>一条读完，自动跳到下一条</small></div>
+          <label class="switch"><input type="checkbox" id="set-autonext"><i></i></label>
+        </div>
+        <div class="set-row">
+          <div class="set-label">定时停止<small>朗读到点自动停下，重新播放会重新计时</small></div>
+          <div class="seg" data-group="sleep">
+            ${SLEEP_OPTIONS.map((o) => `<button data-val="${o.val}">${o.text}</button>`).join("")}
+          </div>
+        </div>
+        <div class="sheet-foot">
+          <button id="set-reset">恢复默认</button>
+          <span>设置只存在这台设备，不上传</span>
+        </div>
+      </section>`;
+    document.body.appendChild(box);
+
+    const sheet = document.getElementById("set-sheet");
+    const scrim = document.getElementById("set-scrim");
+
+    function open() {
+      paintSettings(getPrefs());
+      scrim.hidden = false;
+      sheet.hidden = false;
+      requestAnimationFrame(() => {
+        scrim.classList.add("in");
+        sheet.classList.add("in");
+      });
+      document.body.style.overflow = "hidden";
+    }
+
+    function close() {
+      scrim.classList.remove("in");
+      sheet.classList.remove("in");
+      document.body.style.overflow = "";
+      setTimeout(() => { scrim.hidden = true; sheet.hidden = true; }, 220);
+    }
+
+    document.querySelectorAll(".seg").forEach((seg) => {
+      seg.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-val]");
+        if (!btn) return;
+        const group = seg.dataset.group;
+        const val = btn.dataset.val;
+        if (group === "font") savePrefs({ font: val });
+        else if (group === "size") savePrefs({ size: val });
+        else if (group === "sleep") savePrefs({ sleepMin: parseInt(val, 10) || 0 });
+      });
+    });
+
+    document.getElementById("set-autonext").addEventListener("change", (e) => {
+      savePrefs({ autoNext: e.target.checked });
+    });
+
+    document.getElementById("set-reset").addEventListener("click", () => {
+      savePrefs(DEFAULT_PREFS);
+    });
+
+    document.getElementById("set-x").addEventListener("click", close);
+    scrim.addEventListener("click", close);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !sheet.hidden) close();
+    });
+
+    window.PD_openSettings = open;
+    if (new URLSearchParams(location.search).get("settings") === "1") open();
+  }
+
+  function paintSettings(p) {
+    const prefs = p || getPrefs();
+    document.querySelectorAll('.seg[data-group="font"] button').forEach((b) => {
+      b.classList.toggle("on", b.dataset.val === prefs.font);
+    });
+    document.querySelectorAll('.seg[data-group="size"] button').forEach((b) => {
+      b.classList.toggle("on", b.dataset.val === prefs.size);
+    });
+    document.querySelectorAll('.seg[data-group="sleep"] button').forEach((b) => {
+      b.classList.toggle("on", parseInt(b.dataset.val, 10) === prefs.sleepMin);
+    });
+    const chk = document.getElementById("set-autonext");
+    if (chk) chk.checked = !!prefs.autoNext;
+  }
+
+  /* ---------- 全站共用头部（吸顶，左印章+站名，中站内导航，右进度与设置） ---------- */
   const NAV = [
     { key: "home", text: "书房", href: "./index.html" },
     { key: "book", text: "弟子规", href: "./book.html?book=dizigui" },
@@ -58,6 +206,7 @@
   function mountHeader(active) {
     const host = document.getElementById("hdr");
     if (!host) return;
+    applyPrefs();
     host.innerHTML = `
       <header class="top" id="site-top">
         <div class="wrap">
@@ -71,13 +220,29 @@
           <nav class="mainnav">
             ${NAV.map((n) => `<a href="${n.href}" data-nav="${n.key}"${n.key === active ? ' class="on"' : ""}>${n.text}</a>`).join("")}
           </nav>
-          <div class="top-side" id="hdr-side"></div>
+          <div class="top-side">
+            <span id="hdr-side"></span>
+            <button class="gear" id="set-open" aria-label="阅读设置" title="阅读设置">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                <circle cx="12" cy="12" r="3.2"></circle>
+                <path d="M12 3.5v2M12 18.5v2M4.8 7.9l1.7 1M17.5 15.1l1.7 1M4.8 16.1l1.7-1M17.5 8.9l1.7-1"></path>
+              </svg>
+            </button>
+          </div>
         </div>
       </header>`;
 
+    mountSettings();
     refreshHeaderStat();
 
+    const openBtn = document.getElementById("set-open");
+    if (openBtn) openBtn.addEventListener("click", () => window.PD_openSettings && window.PD_openSettings());
+
     const top = document.getElementById("site-top");
+    syncHeaderHeight(top);
+    if ("ResizeObserver" in window) new ResizeObserver(() => syncHeaderHeight(top)).observe(top);
+    window.addEventListener("resize", () => syncHeaderHeight(top));
+
     const onScroll = () => {
       if (window.scrollY > 6) top.classList.add("is-scrolled");
       else top.classList.remove("is-scrolled");
@@ -86,11 +251,21 @@
     onScroll();
   }
 
+  /* 头部实际高度（手机折行后会变高）写回 --hdr-h，章节条与锚点偏移都跟着走 */
+  function syncHeaderHeight(el) {
+    const h = Math.round(el.getBoundingClientRect().height);
+    if (h > 0) document.documentElement.style.setProperty("--hdr-h", h + "px");
+  }
+
   function refreshHeaderStat() {
     const el = document.getElementById("hdr-side");
     if (!el) return;
     el.innerHTML = `已读 <span class="num">${getRead("dizigui").length}</span> / 90`;
   }
 
-  window.PD = { fetchJSON, query, esc, getRead, setRead, isRead, readKey, mountHeader, refreshHeaderStat };
+  window.PD = {
+    fetchJSON, query, esc, getRead, setRead, isRead, readKey,
+    mountHeader, refreshHeaderStat, syncHeaderHeight,
+    getPrefs, savePrefs, applyPrefs, mountSettings,
+  };
 })();

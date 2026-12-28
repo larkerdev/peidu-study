@@ -1,0 +1,56 @@
+{
+ "id": "dizigui",
+ "title": "弟子规",
+ "total": 90,
+ "chars": 1080,
+ "chapters": [
+  {
+   "id": "zongxu",
+   "title": "总叙",
+   "subtitle": "整部书的开头，讲清楚这本书到底在教什么",
+   "count": 2
+  },
+  {
+   "id": "ruzeixiao",
+   "title": "入则孝",
+   "subtitle": "在家怎样对待父母：从一声应答开始",
+   "count": 14
+  },
+  {
+   "id": "chuzej",
+   "title": "出则悌",
+   "subtitle": "出门在外怎样对待兄长、长辈和别人的家人",
+   "count": 11
+  },
+  {
+   "id": "jin",
+   "title": "谨",
+   "subtitle": "生活里的分寸：起居、衣着、吃住、举止",
+   "count": 17
+  },
+  {
+   "id": "xin",
+   "title": "信",
+   "subtitle": "说话算数、该说不该说，都在这一节",
+   "count": 15
+  },
+  {
+   "id": "fan'aizhong",
+   "title": "泛爱众",
+   "subtitle": "对身边所有人：同学、邻居、陌生人和比你弱的人",
+   "count": 15
+  },
+  {
+   "id": "qinren",
+   "title": "亲仁",
+   "subtitle": "跟什么人走在一起，慢慢就会变成什么人",
+   "count": 4
+  },
+  {
+   "id": "yulixuewen",
+   "title": "余力学文",
+   "subtitle": "做人的根本站稳了，再谈读书方法",
+   "count": 12
+  }
+ ]
+}

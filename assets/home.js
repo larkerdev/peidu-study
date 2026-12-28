@@ -7,7 +7,7 @@
     try {
       const [meta, books] = await Promise.all([
         PD.fetchJSON("data/meta.json"),
-        PD.fetchJSON("data/books.json"),
+        PD.fetchJSON("data/shelf.json"),
       ]);
       $("site-intro").textContent = meta.intro;
       document.title = meta.name + " · " + meta.tagline;

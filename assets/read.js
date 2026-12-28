@@ -17,6 +17,38 @@
   let playing = false;
   const ttsTip = $("tts-tip");
 
+  /* 定时停止：截止时间存 sessionStorage，连播换页后仍按同一次计时 */
+  const SLEEP_KEY = "peidu.sleepUntil";
+  let sleepTimer = null;
+
+  function readPrefs() {
+    return PD.getPrefs ? PD.getPrefs() : { autoNext: true, sleepMin: 0 };
+  }
+
+  function clearSleep() {
+    if (sleepTimer) { clearTimeout(sleepTimer); sleepTimer = null; }
+    try { sessionStorage.removeItem(SLEEP_KEY); } catch (e) {}
+  }
+
+  function armSleep() {
+    if (sleepTimer) { clearTimeout(sleepTimer); sleepTimer = null; }
+    const min = parseInt(readPrefs().sleepMin, 10) || 0;
+    if (!min) { try { sessionStorage.removeItem(SLEEP_KEY); } catch (e) {} return; }
+    let until = 0;
+    try { until = parseInt(sessionStorage.getItem(SLEEP_KEY) || "0", 10) || 0; } catch (e) {}
+    const now = Date.now();
+    if (until && until <= now) until = 0;
+    if (!until) {
+      until = now + min * 60000;
+      try { sessionStorage.setItem(SLEEP_KEY, String(until)); } catch (e) {}
+    }
+    sleepTimer = setTimeout(() => {
+      clearSleep();
+      stop();
+      tip(`定时 ${min} 分钟到，先读到这儿`, 4200);
+    }, Math.max(until - now, 300));
+  }
+
   function tip(msg, ms) {
     ttsTip.textContent = msg;
     ttsTip.classList.add("show");
@@ -49,6 +81,7 @@
 
   function stop() {
     playing = false;
+    clearSleep();
     try { window.speechSynthesis.cancel(); } catch (e) {}
     clearHighlight();
     $("tts-play").classList.remove("on");
@@ -87,6 +120,7 @@
     ttsTip.classList.remove("show");
     window.speechSynthesis.cancel();
     if (segIdx >= segs.length) segIdx = 0;
+    armSleep();
     speakCurrent();
   }
 
@@ -98,12 +132,16 @@
     segIdx = 0;
     PD.setRead(book, no, true);
     renderDone();
-    if (no < total) {
+    if (no < total && readPrefs().autoNext) {
       tip("读完这一则，接着下一则…", 1600);
       setTimeout(() => {
         location.href = `./read.html?book=${encodeURIComponent(book)}&no=${no + 1}&play=1`;
       }, 1200);
+    } else if (no < total) {
+      clearSleep();
+      tip("读完了，点下面的下一则继续", 2600);
     } else {
+      clearSleep();
       tip("这一本读完了 · 打个勾休息吧", 2600);
     }
   }
@@ -117,13 +155,11 @@
 
   async function init() {
     try {
-      const [data, index, books] = await Promise.all([
-        PD.fetchJSON(`data/items/${book}/${no}.json`),
-        PD.fetchJSON(`data/books/${book}/index.json`),
-        PD.fetchJSON("data/books.json"),
+      const [data, index] = await Promise.all([
+        PD.fetchJSON(`data/${book}/items/${no}.json`),
+        PD.fetchJSON(`data/${book}/index.json`),
       ]);
       total = index.total;
-      const bookMeta = books.find((b) => b.id === book) || {};
 
       document.title = `${data.text.replace(/[　 ]+/g, " ")} · 陪读小书房`;
       $("kicker-book").textContent = index.title;
