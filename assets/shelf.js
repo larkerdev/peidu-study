@@ -49,13 +49,18 @@
             </div>
             <div class="shelf g-${PD.esc(g.id)}">
               ${list.map((b) => {
-                const sel = /·选读$/.test(b.title);
-                const name = b.title.replace(/·选读$/, "");
-                const long = name.length > 6;
+                // 书脊只写主书名（「论语 · 选读」→「论语」），后缀压成底部一个小字；
+                // 书脊高度按字数算，保证竖排永远单行、不折行
+                const parts = b.title.split(" · ");
+                const name = parts[0];
+                const tag = parts[1] ? parts[1].charAt(0) : "";
+                const fs = name.length > 6 ? 11.5 : 13.5;
+                const need = Math.ceil(name.length * fs * 1.16) + 46;
+                const h = Math.max(SHELF_H[b.level] || SHELF_H[2], need);
                 const isFirst = b.id === firstId;
-                return `<button class="spine${long ? " long" : ""}${b.status === "online" ? " live" : ""}${isFirst ? " first" : ""}" data-book="${PD.esc(b.id)}" data-level="${b.level}" style="height:${SHELF_H[b.level] || SHELF_H[2]}px" title="${PD.esc(b.title)}（难度${LV[b.level] || "中"}）">
+                return `<button class="spine${b.status === "online" ? " live" : ""}${isFirst ? " first" : ""}" data-book="${PD.esc(b.id)}" data-level="${b.level}" style="height:${h}px;font-size:${fs}px" title="${PD.esc(b.title)}（难度${LV[b.level] || "中"}）">
                   ${isFirst ? '<span class="sp-tip">首</span>' : ""}
-                  <span class="sp-txt">${PD.esc(name)}</span>${sel ? '<span class="sp-sel">选</span>' : ""}
+                  <span class="sp-txt">${PD.esc(name)}</span>${tag ? `<span class="sp-sel">${PD.esc(tag)}</span>` : ""}
                 </button>`;
               }).join("")}
             </div>

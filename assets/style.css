@@ -977,6 +977,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .spine:active { transform: translateY(-4px); }
 .spine .sp-txt {
   white-space: nowrap;
+  overflow: visible;
   writing-mode: vertical-rl;
   text-orientation: upright;
   font-family: var(--font-kai);
@@ -984,8 +985,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   letter-spacing: .12em;
   line-height: 1.05;
   color: #3a3128;
-  max-height: 100%;
-  overflow: hidden;
+  max-height: none;
 }
 .spine.long .sp-txt { font-size: 11.5px; letter-spacing: .02em; }
 .sp-sel {
