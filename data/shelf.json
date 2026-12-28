@@ -516,8 +516,8 @@
  {
   "id": "shiji",
   "title": "史记 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 8 条 · 已上线",
+  "status": "online",
   "group": "shishi",
   "era": "汉 · 司马迁",
   "ageHint": "9–12 岁",
@@ -526,16 +526,16 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 8,
+  "chapters": 1,
   "seq": 58,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:45"
  },
  {
   "id": "zuozhuan",
   "title": "左传 · 故事",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 6 条 · 已上线",
+  "status": "online",
   "group": "shishi",
   "era": "春秋 · 左丘明（传）",
   "ageHint": "10–12 岁",
@@ -544,10 +544,10 @@
   "track": "听",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 6,
+  "chapters": 1,
   "seq": 62,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:45"
  },
  {
   "id": "zhanguoce",
@@ -588,8 +588,8 @@
  {
   "id": "shishuoxinyu",
   "title": "世说新语",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 6 条 · 已上线",
+  "status": "online",
   "group": "shishi",
   "era": "南朝 · 刘义庆",
   "ageHint": "9–12 岁",
@@ -598,10 +598,10 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 6,
+  "chapters": 1,
   "seq": 57,
-  "processedAt": ""
+  "processedAt": "2026-12-29 01:45"
  },
  {
   "id": "hanshu",

@@ -1,8 +1,8 @@
 {
  "id": "zuozhuan",
  "title": "左传 · 故事",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 6 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "春秋 · 左丘明（传）",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "讲判断与分寸",
  "track": "听",
  "level": 3,
- "seq": 62
+ "seq": 62,
+ "processedAt": "2026-12-29 01:45",
+ "total": 6,
+ "chapters": 1,
+ "chars": 51
 }

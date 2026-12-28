@@ -1,8 +1,8 @@
 {
  "id": "shishuoxinyu",
  "title": "世说新语",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 6 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "南朝 · 刘义庆",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一句话一个人物",
  "track": "听",
  "level": 2,
- "seq": 57
+ "seq": 57,
+ "processedAt": "2026-12-29 01:45",
+ "total": 6,
+ "chapters": 1,
+ "chars": 62
 }

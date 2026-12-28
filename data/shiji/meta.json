@@ -1,8 +1,8 @@
 {
  "id": "shiji",
  "title": "史记 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 8 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "汉 · 司马迁",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一段一个故事",
  "track": "听",
  "level": 2,
- "seq": 58
+ "seq": 58,
+ "processedAt": "2026-12-29 01:45",
+ "total": 8,
+ "chapters": 1,
+ "chars": 93
 }

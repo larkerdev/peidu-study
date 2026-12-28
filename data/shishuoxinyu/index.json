@@ -1,0 +1,14 @@
+{
+ "id": "shishuoxinyu",
+ "title": "世说新语",
+ "total": 6,
+ "chars": 62,
+ "chapters": [
+  {
+   "id": "renwu",
+   "title": "魏晋风度",
+   "subtitle": "六条：王戎识李、咏雪、陈太丘、杨氏、割席、让梨",
+   "count": 6
+  }
+ ]
+}

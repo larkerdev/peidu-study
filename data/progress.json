@@ -627,23 +627,23 @@
    "seq": 57,
    "id": "shishuoxinyu",
    "title": "世说新语",
-   "status": "planned",
+   "status": "online",
    "group": "shishi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 6,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:45",
+   "planAt": ""
   },
   {
    "seq": 58,
    "id": "shiji",
    "title": "史记 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "shishi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 8,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:45",
+   "planAt": ""
   },
   {
    "seq": 59,
@@ -682,12 +682,12 @@
    "seq": 62,
    "id": "zuozhuan",
    "title": "左传 · 故事",
-   "status": "planned",
+   "status": "online",
    "group": "shishi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 6,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:45",
+   "planAt": ""
   },
   {
    "seq": 63,
@@ -698,7 +698,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 64,
@@ -709,7 +709,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 65,
@@ -742,7 +742,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 68,
@@ -753,7 +753,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 69,
@@ -764,7 +764,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 70,
@@ -797,7 +797,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 73,
@@ -808,7 +808,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 74,
@@ -819,7 +819,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 75,
@@ -852,7 +852,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 78,
@@ -863,7 +863,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 79,
@@ -874,7 +874,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-03 21:40"
+   "planAt": "2027-01-02 21:40"
   },
   {
    "seq": 80,
@@ -907,7 +907,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 83,
@@ -918,7 +918,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 84,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-04 21:40"
+   "planAt": "2027-01-03 21:40"
   },
   {
    "seq": 85,

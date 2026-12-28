@@ -454,8 +454,8 @@
   {
    "id": "shiji",
    "title": "史记 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 8 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "汉 · 司马迁",
    "ageHint": "9–12 岁",
@@ -463,13 +463,14 @@
    "promise": "一段一个故事",
    "track": "听",
    "level": 2,
-   "seq": 58
+   "seq": 58,
+   "processedAt": "2026-12-29 01:45"
   },
   {
    "id": "zuozhuan",
    "title": "左传 · 故事",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 6 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "春秋 · 左丘明（传）",
    "ageHint": "10–12 岁",
@@ -477,7 +478,8 @@
    "promise": "讲判断与分寸",
    "track": "听",
    "level": 3,
-   "seq": 62
+   "seq": 62,
+   "processedAt": "2026-12-29 01:45"
   },
   {
    "id": "zhanguoce",
@@ -510,8 +512,8 @@
   {
    "id": "shishuoxinyu",
    "title": "世说新语",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 6 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "南朝 · 刘义庆",
    "ageHint": "9–12 岁",
@@ -519,7 +521,8 @@
    "promise": "一句话一个人物",
    "track": "听",
    "level": 2,
-   "seq": 57
+   "seq": 57,
+   "processedAt": "2026-12-29 01:45"
   },
   {
    "id": "hanshu",

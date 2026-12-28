@@ -1,0 +1,49 @@
+{
+ "book": "shiji",
+ "title": "史记 · 选读",
+ "total": 8,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "gushi",
+   "chapterTitle": "本纪世家",
+   "chapterSubtitle": "八条：陈涉志向、鸿门、李广、项羽、刺客、将相和",
+   "count": 8,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 6,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

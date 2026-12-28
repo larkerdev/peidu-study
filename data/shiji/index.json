@@ -1,0 +1,14 @@
+{
+ "id": "shiji",
+ "title": "史记 · 选读",
+ "total": 8,
+ "chars": 93,
+ "chapters": [
+  {
+   "id": "gushi",
+   "title": "本纪世家",
+   "subtitle": "八条：陈涉志向、鸿门、李广、项羽、刺客、将相和",
+   "count": 8
+  }
+ ]
+}
