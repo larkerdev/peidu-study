@@ -1,16 +1,19 @@
 {
  "id": "sanzijing",
  "title": "三字经",
- "subtitle": "第二期 · 筹备中",
- "status": "planned",
+ "subtitle": "第二期 · 上篇已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 王应麟（传）",
  "ageHint": "6–10 岁",
- "intro": "三字一句，读起来有节奏，从做人讲到历史、再到读书次第，是《弟子规》之后最顺的一本。",
- "promise": "历史脉络一条线",
+ "intro": "三字一句，读起来有节奏。上篇十八组：从「人之初」讲到「此五常」，教养、孝弟、数字方位与五行五常都在里面；中篇经史、下篇历史随后补。",
+ "promise": "上篇十八组，一晚一组",
  "track": "诵",
  "level": 1,
  "src": [
   "zhonghua"
- ]
+ ],
+ "total": 18,
+ "chapters": 3,
+ "chars": 216
 }

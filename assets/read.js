@@ -162,6 +162,7 @@
         PD.fetchJSON(`data/${book}/index.json`),
       ]);
       total = index.total;
+      PD.setHeaderBook && PD.setHeaderBook(index.id, index.total);
 
       document.title = `${data.text.replace(/[　 ]+/g, " ")} · 陪读小书房`;
       $("kicker-book").textContent = index.title;

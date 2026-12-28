@@ -59,6 +59,10 @@ python3 -m http.server 8099   # 在本目录执行
 - 已读：`localStorage`，键 `peidu.read.<book>`；不上传，清缓存即清零。
 - 详细设计与扩展方式见 `docs/架构设计.md`。
 
+## 加内容
+
+一本书一个原稿目录：`build/source/<book-id>/*.json`（一个文件一节，字段 `id / title / subtitle / items[{text, plain, talk, notes}]`，text 用全角空格断句）。加好文件后跑 `python3 build/make_data.py`，数据会生成到 `data/<book-id>/`，并在 `shelf.json` 里出现；书目本身写在 `build/source/books.json`（含 status、group、level 等）。
+
 ## 拼音
 
 原文拼音不手写：`python3 build/make_data.py` 会用 `pypinyin` 自动给每条原文逐字注音，写进 `data/<book>/items/<no>.json` 的 `py`。多音字在 `build/make_data.py` 顶部的 `PY_FIX` 表里校正（按「词 + 字 + 读音」）。没安装 pypinyin 也能构建，只是没有拼音。

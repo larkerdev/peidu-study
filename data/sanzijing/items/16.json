@@ -1,0 +1,24 @@
+{
+ "no": 16,
+ "book": "sanzijing",
+ "chapterId": "changshi",
+ "chapterTitle": "首孝弟 · 数、时、方、行、常",
+ "text": "曰南北　曰西东　此四方　应乎中",
+ "plain": "南北西东是四个方向，中心就在自己站着的地方。",
+ "talk": "站在家门口，哪边是东？出门时指给他看。",
+ "notes": "应 yìng：对应。",
+ "py": [
+  "yuē",
+  "nán",
+  "běi",
+  "yuē",
+  "xī",
+  "dōng",
+  "cǐ",
+  "sì",
+  "fāng",
+  "yìng",
+  "hū",
+  "zhōng"
+ ]
+}

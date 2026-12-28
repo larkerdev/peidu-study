@@ -1,0 +1,24 @@
+{
+ "no": 15,
+ "book": "sanzijing",
+ "chapterId": "changshi",
+ "chapterTitle": "首孝弟 · 数、时、方、行、常",
+ "text": "曰春夏　曰秋冬　此四时　运不穷",
+ "plain": "春夏秋冬四季，一年一年转下去，不会停。",
+ "talk": "你最喜欢哪个季节？为什么？",
+ "notes": "",
+ "py": [
+  "yuē",
+  "chūn",
+  "xià",
+  "yuē",
+  "qiū",
+  "dōng",
+  "cǐ",
+  "sì",
+  "shí",
+  "yùn",
+  "bù",
+  "qióng"
+ ]
+}

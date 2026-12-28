@@ -3,9 +3,11 @@
   const $ = (id) => document.getElementById(id);
   const { book } = PD.query();
   PD.mountHeader("shelf");
+  const BOOK_ID = PD.query().book || "dizigui";
 
   /* 清单页：目录先渲染，章节条目滚到哪儿加载哪儿（每章一个 JSON，一本书再大也不卡首屏） */
   function renderChapters(index) {
+    PD.setHeaderBook && PD.setHeaderBook(index.id, index.total);
     const readSet = new Set(PD.getRead(book));
 
     $("chapters").innerHTML = index.chapters.map((ch, i) => `

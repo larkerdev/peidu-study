@@ -1,0 +1,26 @@
+{
+ "id": "sanzijing",
+ "title": "三字经",
+ "total": 18,
+ "chars": 216,
+ "chapters": [
+  {
+   "id": "jiaoyu",
+   "title": "人之初 · 教养从哪来",
+   "subtitle": "开头七组，讲的是「为什么非学不可」",
+   "count": 7
+  },
+  {
+   "id": "xiaoti",
+   "title": "为人子 · 孝弟先学",
+   "subtitle": "三组故事：黄香温席、孔融让梨",
+   "count": 3
+  },
+  {
+   "id": "changshi",
+   "title": "首孝弟 · 数、时、方、行、常",
+   "subtitle": "八组名物常识：数字、三才三光、四时四方、五行五常",
+   "count": 8
+  }
+ ]
+}

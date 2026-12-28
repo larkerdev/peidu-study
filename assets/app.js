@@ -336,16 +336,39 @@
     if (h > 0) document.documentElement.style.setProperty("--hdr-h", h + "px");
   }
 
+  // 头部已读：在某一本书的页面里显示这本书的进度，其它页面显示全站已读条数
+  let curBook = null;
+  function setHeaderBook(id, total) {
+    curBook = id ? { id, total } : null;
+    refreshHeaderStat();
+  }
+
+  function totalRead() {
+    let n = 0;
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith("peidu.read.")) {
+          const arr = JSON.parse(localStorage.getItem(k) || "[]");
+          if (Array.isArray(arr)) n += arr.length;
+        }
+      }
+    } catch (e) {}
+    return n;
+  }
+
   function refreshHeaderStat() {
     const el = document.getElementById("hdr-side");
     if (!el) return;
-    el.innerHTML = `已读 <span class="num">${getRead("dizigui").length}</span> / 90`;
+    el.innerHTML = curBook
+      ? `已读 <span class="num">${getRead(curBook.id).length}</span> / ${curBook.total}`
+      : `已读 <span class="num">${totalRead()}</span> 条`;
   }
 
   window.PD = {
     openBookCard,
     fetchJSON, query, esc, getRead, setRead, isRead, readKey,
-    mountHeader, refreshHeaderStat, syncHeaderHeight,
+    mountHeader, refreshHeaderStat, setHeaderBook, syncHeaderHeight,
     getPrefs, savePrefs, applyPrefs, mountSettings,
   };
 })();

@@ -72,6 +72,7 @@ PY_FIX = [
     ("还原处", "还", "huán"), ("屏勿视", "屏", "bǐng"), ("丧三年", "丧", "sāng"),
     ("丧尽礼", "丧", "sāng"), ("尽礼", "尽", "jìn"), ("尽诚", "尽", "jìn"),
     ("即为偷", "为", "wéi"), ("信为先", "为", "wéi"),
+    ("应乎中", "应", "yìng"), ("择邻处", "处", "chǔ"),
 ]
 
 
@@ -180,8 +181,23 @@ def main():
     site = site_meta["site"]
     books_meta = site_meta["books"]
 
-    # 第一期：弟子规（原稿在 build/source 根下）
-    dizigui_meta, items, chapters = build_book(DIZIGUI, books_meta)
+    # 逐本生成：弟子规原稿在 build/source 根下，其余书各有一个同名子目录
+    items_total = 0
+    chap_total = 0
+    built = []
+    for b in books_meta:
+        src_dir = os.path.join(SRC, b["id"])
+        has_root_src = b["id"] == "dizigui"
+        if not (has_root_src or os.path.isdir(src_dir)):
+            continue
+        spec = DIZIGUI if b["id"] == "dizigui" else {"id": b["id"], "title": b["title"]}
+        _meta, n_items, n_chaps = build_book(spec, books_meta)
+        built.append((b["title"], b["id"], n_items, n_chaps))
+        if b["id"] == "dizigui":
+            items, chapters = n_items, n_chaps
+        else:
+            items_total += n_items
+            chap_total += n_chaps
 
     groups = site_meta.get("groups", [])
     shelf = []
@@ -190,7 +206,7 @@ def main():
             b = dict(b)
             b.update({"total": items, "chapters": chapters})
         # 筹备中的书也各自有 meta.json（只缺 chapter / items）
-        if b["id"] != "dizigui":
+        if b["id"] not in ("dizigui",) and b["status"] != "online":
             dump(os.path.join(OUT, b["id"], "meta.json"), b)
         shelf.append(
             {
@@ -219,12 +235,13 @@ def main():
         "books": len(books_meta),
         "online": sum(1 for b in books_meta if b["status"] == "online"),
         "planned": sum(1 for b in books_meta if b["status"] == "planned"),
-        "items": items,
+        "items": items + items_total,
     }
     dump(os.path.join(OUT, "meta.json"), meta)
 
-    print(f"生成完成：{len(books_meta)} 本书目，{chapters} 节，{items} 条")
-    print(f"  弟子规：{items} 条 / {chapters} 节，数据在 data/dizigui/")
+    print(f"生成完成：{len(books_meta)} 本书目，{chapters + chap_total} 节，{items + items_total} 条")
+    for title, bid, ni, nc in built:
+        print(f"  {title}：{ni} 条 / {nc} 节，数据在 data/{bid}/")
 
 
 if __name__ == "__main__":

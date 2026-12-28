@@ -1,0 +1,24 @@
+{
+ "no": 13,
+ "book": "sanzijing",
+ "chapterId": "changshi",
+ "chapterTitle": "首孝弟 · 数、时、方、行、常",
+ "text": "三才者　天地人　三光者　日月星",
+ "plain": "三才说的是天、地、人；三光说的是太阳、月亮、星星。",
+ "talk": "今晚抬头，能看到几颗星？",
+ "notes": "",
+ "py": [
+  "sān",
+  "cái",
+  "zhě",
+  "tiān",
+  "dì",
+  "rén",
+  "sān",
+  "guāng",
+  "zhě",
+  "rì",
+  "yuè",
+  "xīng"
+ ]
+}
