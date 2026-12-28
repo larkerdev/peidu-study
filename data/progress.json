@@ -1029,6 +1029,61 @@
    "chapters": 1,
    "processedAt": "2026-12-29 01:22",
    "planAt": ""
+  },
+  {
+   "seq": 94,
+   "id": "chuke",
+   "title": "初刻拍案惊奇 · 选读",
+   "status": "planned",
+   "group": "mingzhu",
+   "total": 0,
+   "chapters": 0,
+   "processedAt": "",
+   "planAt": "2027-01-01 21:40"
+  },
+  {
+   "seq": 95,
+   "id": "erke",
+   "title": "二刻拍案惊奇 · 选读",
+   "status": "planned",
+   "group": "mingzhu",
+   "total": 0,
+   "chapters": 0,
+   "processedAt": "",
+   "planAt": "2027-01-02 21:40"
+  },
+  {
+   "seq": 96,
+   "id": "yushi",
+   "title": "喻世明言 · 选读",
+   "status": "planned",
+   "group": "mingzhu",
+   "total": 0,
+   "chapters": 0,
+   "processedAt": "",
+   "planAt": "2027-01-02 21:40"
+  },
+  {
+   "seq": 97,
+   "id": "jingshi",
+   "title": "警世通言 · 选读",
+   "status": "planned",
+   "group": "mingzhu",
+   "total": 0,
+   "chapters": 0,
+   "processedAt": "",
+   "planAt": "2027-01-02 21:40"
+  },
+  {
+   "seq": 98,
+   "id": "xingshi",
+   "title": "醒世恒言 · 选读",
+   "status": "planned",
+   "group": "mingzhu",
+   "total": 0,
+   "chapters": 0,
+   "processedAt": "",
+   "planAt": "2027-01-02 21:40"
   }
  ]
 }
