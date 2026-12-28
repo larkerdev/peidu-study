@@ -140,6 +140,7 @@ def main():
     # 第一期：弟子规（原稿在 build/source 根下）
     dizigui_meta, items, chapters = build_book(DIZIGUI, books_meta)
 
+    groups = site_meta.get("groups", [])
     shelf = []
     for b in books_meta:
         if b["id"] == "dizigui":
@@ -154,10 +155,14 @@ def main():
                 "title": b["title"],
                 "subtitle": b.get("subtitle", ""),
                 "status": b["status"],
+                "group": b.get("group", ""),
                 "era": b.get("era", ""),
                 "ageHint": b.get("ageHint", ""),
                 "intro": b.get("intro", ""),
                 "promise": b.get("promise", ""),
+                "track": b.get("track", ""),
+                "level": b.get("level", 0),
+                "src": b.get("src", []),
                 "total": b.get("total", 0),
                 "chapters": b.get("chapters", 0),
             }
@@ -166,6 +171,7 @@ def main():
     dump(os.path.join(OUT, "shelf.json"), shelf)
 
     meta = dict(site)
+    meta["groups"] = groups
     meta["stats"] = {
         "books": len(books_meta),
         "online": sum(1 for b in books_meta if b["status"] == "online"),

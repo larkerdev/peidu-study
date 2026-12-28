@@ -1,0 +1,16 @@
+{
+ "id": "daxue",
+ "title": "大学",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "jingdian",
+ "era": "战国 · 曾子（传）",
+ "ageHint": "9–12 岁",
+ "intro": "「大学之道，在明明德」，全篇很短，讲的是次序：先做什么，后做什么。",
+ "promise": "讲次序的一篇",
+ "track": "讲",
+ "level": 2,
+ "src": [
+  "fandeng"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "zhongyong",
+ "title": "中庸",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "jingdian",
+ "era": "战国 · 子思（传）",
+ "ageHint": "10–12 岁",
+ "intro": "讲「中和」与「诚」，句子短，适合慢慢念，不必一次读懂。",
+ "promise": "句子短，慢慢念",
+ "track": "讲",
+ "level": 3,
+ "src": [
+  "fandeng"
+ ]
+}

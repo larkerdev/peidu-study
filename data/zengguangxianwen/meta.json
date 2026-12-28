@@ -1,0 +1,16 @@
+{
+ "id": "zengguangxianwen",
+ "title": "增广贤文",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "mengxue",
+ "era": "明 · 佚名",
+ "ageHint": "8–12 岁",
+ "intro": "俗话与格言的合集，一句一个道理。不必全背，挑合用的抄在本子上。",
+ "promise": "一句一句挑着读",
+ "track": "讲",
+ "level": 2,
+ "src": [
+  "zhonghua"
+ ]
+}

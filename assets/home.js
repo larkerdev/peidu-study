@@ -1,6 +1,7 @@
 /* 首页：站点信息 + 书目 */
 (function () {
   const $ = (id) => document.getElementById(id);
+  const SRC_NAME = { zhonghua: "中华书局蒙学", fandeng: "帆书少儿国学", kebiao: "课标必读" };
   PD.mountHeader("home");
 
   async function init() {
@@ -45,13 +46,55 @@
         </a>`;
       }).join("");
 
-      $("planned-list").innerHTML = planned.map((b, i) => `
-        <div class="book-card planned">
-          <span class="idx-no">${String(i + 2).padStart(2, "0")}</span>
-          <div class="row1"><span class="name">${PD.esc(b.title)}</span></div>
-          <div class="meta">${PD.esc(b.subtitle)}</div>
-          <div class="promise">${PD.esc(b.promise || "")}</div>
-        </div>`).join("");
+      // 后续书目按大类分组；每组默认露 4 本，可展开
+      const groups = (meta.groups || []).slice();
+      const byGroup = new Map(groups.map((g) => [g.id, []]));
+      planned.forEach((b, i) => {
+        const key = byGroup.has(b.group) ? b.group : (groups[0] && groups[0].id);
+        if (key && byGroup.has(key)) byGroup.get(key).push({ b, i });
+      });
+
+      const TRAIL = { "诵": "诵", "讲": "讲", "听": "听" };
+      const LEVEL = { 1: "易", 2: "中", 3: "难" };
+
+      $("planned-list").innerHTML = groups.map((g) => {
+        const list = byGroup.get(g.id) || [];
+        if (!list.length) return "";
+        const cards = list.map(({ b, i }, j) => `
+          <div class="book-card planned" ${j >= 4 ? 'data-more="1"' : ""}>
+            <span class="idx-no">${String(i + 2).padStart(2, "0")}</span>
+            <div class="row1"><span class="name">${PD.esc(b.title)}</span></div>
+            <div class="meta">${PD.esc(b.subtitle)}</div>
+            <div class="promise">${PD.esc(b.promise || "")}</div>
+            <div class="chips">
+              ${b.track ? `<span class="c">${TRAIL[b.track] || PD.esc(b.track)}</span>` : ""}
+              ${b.level ? `<span class="c lv">${LEVEL[b.level] || ""}</span>` : ""}
+              ${(b.src || []).map((k) => `<span class="c src">${SRC_NAME[k] || ""}</span>`).join("")}
+            </div>
+          </div>`).join("");
+        return `
+          <div class="group" data-group="${g.id}">
+            <div class="group-title">
+              <span class="g-name">${PD.esc(g.title)}</span>
+              <span class="g-note">${PD.esc(g.note || "")}</span>
+              <span class="g-count">${list.length} 本</span>
+            </div>
+            <div class="grid-planned">${cards}</div>
+            ${list.length > 4 ? `<button class="more-btn" data-more-btn="${g.id}">展开这 ${list.length} 本 ▾</button>` : ""}
+          </div>`;
+      }).join("");
+
+      $("planned-list").querySelectorAll("[data-more]").forEach((el) => el.classList.add("hidden"));
+
+      $("planned-list").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-more-btn]");
+        if (!btn) return;
+        const box = btn.closest(".group");
+        const open = box.dataset.open === "1";
+        box.dataset.open = open ? "0" : "1";
+        box.querySelectorAll("[data-more]").forEach((el) => el.classList.toggle("hidden", open));
+        btn.textContent = open ? `展开这 ${box.querySelectorAll(".book-card").length} 本 ▾` : "收起 ▴";
+      });
 
       $("stat-line").textContent =
         `已上线 ${meta.stats.online} 本 / ${meta.stats.items} 条，${totalChapters} 节；排队 ${meta.stats.planned} 本。`;

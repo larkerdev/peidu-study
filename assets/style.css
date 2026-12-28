@@ -844,3 +844,74 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .book-card.live:hover { box-shadow: 0 10px 26px -18px rgba(78, 56, 24, .6); }
   .footer { padding-bottom: 56px; }
 }
+
+/* ================= 书目大类分组 ================= */
+.group { margin-top: 22px; }
+.group-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line-2);
+  margin-bottom: 2px;
+}
+.group-title .g-name {
+  font-family: var(--font-kai);
+  font-size: 16px;
+  letter-spacing: .16em;
+  color: var(--ink);
+}
+.group-title .g-name::before {
+  content: "◆";
+  margin-right: 6px;
+  font-size: 7px;
+  color: var(--red);
+  vertical-align: 2px;
+}
+.group-title .g-note {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+}
+.group-title .g-count {
+  margin-left: auto;
+  font-size: 10.5px;
+  color: var(--gold);
+  letter-spacing: .08em;
+}
+.group .grid-planned { margin-top: 2px; }
+
+/* 书目卡上的读法 / 难度 / 书单来源标签 */
+.book-card.planned .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+.book-card.planned .chips .c {
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: .06em;
+  color: var(--ink-3);
+  border: 1px solid var(--line-2);
+  border-radius: 2px;
+  padding: 0 5px;
+  background: rgba(255, 251, 240, .6);
+}
+.book-card.planned .chips .c.lv { color: var(--gold); border-color: rgba(176, 141, 76, .35); }
+.book-card.planned .chips .c.src { color: var(--red); border-color: rgba(143, 58, 43, .28); }
+
+.book-card.planned.hidden { display: none; }
+.more-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  border: 1px dashed var(--line);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--font-kai);
+  font-size: 13px;
+  letter-spacing: .1em;
+}

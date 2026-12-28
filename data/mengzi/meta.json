@@ -1,0 +1,16 @@
+{
+ "id": "mengzi",
+ "title": "孟子 · 选读",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "jingdian",
+ "era": "战国 · 孟轲",
+ "ageHint": "9–12 岁",
+ "intro": "选「鱼我所欲也」「生于忧患，死于安乐」这类段落，讲的是心气与取舍。",
+ "promise": "讲心气与取舍",
+ "track": "讲",
+ "level": 3,
+ "src": [
+  "fandeng"
+ ]
+}

@@ -1,10 +1,16 @@
 {
  "id": "shuihu",
- "title": "水浒传",
+ "title": "水浒传 · 选读",
  "subtitle": "第六期 · 筹备中",
  "status": "planned",
+ "group": "mingzhu",
  "era": "明 · 施耐庵",
  "ageHint": "10–12 岁",
- "intro": "选「武松打虎」「鲁智深倒拔垂杨柳」这类单独的段子，口语生动、节奏快，适合当长篇之后的放松篇。",
- "promise": "口语最生动的一本"
+ "intro": "选「武松打虎」「鲁智深倒拔垂杨柳」这类单独段子，口语生动、节奏快。",
+ "promise": "口语最生动",
+ "track": "听",
+ "level": 2,
+ "src": [
+  "kebiao"
+ ]
 }

@@ -3,11 +3,17 @@
  "title": "弟子规",
  "subtitle": "第一期 · 已上线",
  "status": "online",
+ "group": "mengxue",
  "era": "清 · 李毓秀",
  "ageHint": "6–12 岁，先读这本打底",
  "intro": "1080 字，讲的是在家、出门、起居、说话、待人、读书这六件事上怎么做人。全书分八节，每节 2–17 组句子，最适合每晚读两三组。",
  "promise": "九十个晚上，刚好一学期",
  "total": 90,
  "chapters": 8,
+ "track": "诵",
+ "level": 1,
+ "src": [
+  "zhonghua"
+ ],
  "chars": 1080
 }

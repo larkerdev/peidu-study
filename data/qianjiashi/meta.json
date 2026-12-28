@@ -1,0 +1,16 @@
+{
+ "id": "qianjiashi",
+ "title": "千家诗",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "shiwen",
+ "era": "宋 · 刘克庄（传）",
+ "ageHint": "6–10 岁",
+ "intro": "旧时蒙学的诗选，四句一首，好背好念，是唐诗之前的热身。",
+ "promise": "四句一首，好背",
+ "track": "诵",
+ "level": 1,
+ "src": [
+  "zhonghua"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "youxueqionglin",
+ "title": "幼学琼林",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "mengxue",
+ "era": "明 · 程登吉",
+ "ageHint": "8–12 岁",
+ "intro": "古人的小百科：天文、地理、节令、婚丧、器物都编成对句，长见识最快的一本。",
+ "promise": "古人的小百科",
+ "track": "讲",
+ "level": 3,
+ "src": [
+  "zhonghua"
+ ]
+}

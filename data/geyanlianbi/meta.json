@@ -1,0 +1,16 @@
+{
+ "id": "geyanlianbi",
+ "title": "格言联璧",
+ "subtitle": "待排期",
+ "status": "planned",
+ "group": "jiaxun",
+ "era": "清 · 金缨 编",
+ "ageHint": "9–12 岁",
+ "intro": "把历代格言编成对句，讲读书、处世、居家，最省事的格言本。",
+ "promise": "最省事的格言本",
+ "track": "讲",
+ "level": 2,
+ "src": [
+  "zhonghua"
+ ]
+}
