@@ -1,103 +1,112 @@
-/* 八周读计划：按章节把 90 条摊到周一至周五，勾选记本地 */
+/* 读计划：每本书一套（构建期已排好 data/<book>/plan.json），勾选按书记在本机 */
 (function () {
   const $ = (id) => document.getElementById(id);
-  const KEY = "peidu.plan.dizigui";
   const DAYS = ["周一", "周二", "周三", "周四", "周五"];
   PD.mountHeader("plan");
 
-  const getDone = () => {
-    try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); }
+  const keyOf = (book) => `peidu.plan.${book}`;
+  const getDone = (book) => {
+    try { return new Set(JSON.parse(localStorage.getItem(keyOf(book)) || "[]")); }
     catch (e) { return new Set(); }
   };
-  const saveDone = (set) => localStorage.setItem(KEY, JSON.stringify([...set]));
+  const saveDone = (book, set) => localStorage.setItem(keyOf(book), JSON.stringify([...set]));
 
-  const split = (start, count) => {
-    // 按 5 天（最多）均分，早几天多一条
-    const n = Math.min(5, count);
-    const base = Math.floor(count / n);
-    const rem = count % n;
-    const out = [];
-    let cur = start;
-    for (let i = 0; i < n; i++) {
-      const take = base + (i < rem ? 1 : 0);
-      out.push({ day: i, from: cur, to: cur + take - 1, n: take });
-      cur += take;
-    }
-    return out;
+  let books = [];
+  let plan = null;
+
+  const paint = () => {
+    const done = getDone(plan.book);
+    let blocks = 0;
+    document.querySelectorAll(".week").forEach((week) => {
+      let wDone = 0;
+      let wBlocks = 0;
+      week.querySelectorAll("[data-day]").forEach((btn) => {
+        wBlocks += 1;
+        const on = done.has(btn.dataset.day);
+        btn.textContent = on ? "✓" : "";
+        btn.closest(".day").classList.toggle("on", on);
+        if (on) wDone += 1;
+      });
+      blocks += wBlocks;
+      const tag = week.querySelector(".w-done");
+      if (tag) tag.textContent = wDone ? `已勾 ${wDone}/${wBlocks}` : `${wBlocks} 天`;
+    });
+    $("plan-sum").textContent = `已勾 ${[...done].length} / ${blocks} 段`;
+    $("plan-bar").style.width = `${blocks ? (done.size / blocks) * 100 : 0}%`;
   };
+
+  async function load(bookId) {
+    plan = await PD.fetchJSON(`data/${bookId}/plan.json`);
+    document.title = `${plan.title}读计划 · 陪读小书房`;
+    $("plan-title").textContent = `${plan.weeks} 周，把《${plan.title}》读完`;
+    $("plan-note").textContent =
+      `共 ${plan.total} 条、${plan.weeks} 节，排成 ${plan.blocks} 段；每段 ${plan.perDay}，某天没读，第二天顺着往下就行。`;
+
+    $("plan-list").innerHTML = plan.list.map((w) => `
+      <section class="week" data-week="${w.week}">
+        <div class="week-head">
+          <span class="w-no">第 ${w.week} 周</span>
+          <span class="w-name">${PD.esc(w.chapterTitle)}</span>
+          <span class="w-done"></span>
+          <span class="w-count">${w.count} 条 · ${w.days.length} 天</span>
+        </div>
+        <p class="w-sub">${PD.esc(w.chapterSubtitle || "")}</p>
+        <ul class="day-list">
+          ${w.days.map((d) => {
+            const id = `w${w.week}d${d.day}`;
+            const label = d.n === 1 ? `第 ${d.from} 条` : `第 ${d.from}–${d.to} 条`;
+            return `<li class="day">
+              <button class="day-check" data-day="${id}" aria-label="标记完成"></button>
+              <span class="day-name">${DAYS[d.day - 1]}</span>
+              <span class="day-items">${label}</span>
+              <span class="day-n">${d.n} 条</span>
+              <a class="day-go" href="./read.html?book=${encodeURIComponent(plan.book)}&no=${d.from}">去读 →</a>
+            </li>`;
+          }).join("")}
+          <li class="day rest">
+            <span class="day-name">周末</span>
+            <span class="day-items">复盘：挑这周最没读顺的一条，再读一遍</span>
+          </li>
+        </ul>
+      </section>`).join("");
+
+    paint();
+  }
 
   async function init() {
     try {
-      const idx = await PD.fetchJSON("data/dizigui/index.json");
-      const done = getDone();
-      let startNo = 1;
-      let totalBlocks = 0;
+      const shelf = await PD.fetchJSON("data/shelf.json");
+      books = shelf.filter((b) => b.status === "online");
+      const want = new URLSearchParams(location.search).get("book");
+      const cur = books.find((b) => b.id === want) || books[0];
+      if (!books.length) {
+        $("plan-list").innerHTML = `<div class="empty">还没有上线可以排计划的书。</div>`;
+        return;
+      }
 
-      const weeks = idx.chapters.map((ch, wi) => {
-        const days = split(startNo, ch.count);
-        startNo += ch.count;
-        totalBlocks += days.length;
-        return { ch, wi, days };
+      $("plan-books").innerHTML = books.map((b) => `
+        <button class="fchip${b.id === cur.id ? " on" : ""}" data-book="${PD.esc(b.id)}">${PD.esc(b.title)}</button>`).join("");
+
+      $("plan-books").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-book]");
+        if (!btn) return;
+        document.querySelectorAll(".plan-books .fchip").forEach((el) => el.classList.toggle("on", el === btn));
+        history.replaceState(null, "", `?book=${encodeURIComponent(btn.dataset.book)}`);
+        load(btn.dataset.book);
       });
-
-      $("plan-note").textContent =
-        `共 ${idx.chapters.length} 周、${totalBlocks} 段，每段 2–4 条，十来分钟读完；某天没读，第二天顺着往下就行。`;
-
-      $("plan-list").innerHTML = weeks.map(({ ch, wi, days }, i) => `
-        <section class="week" data-week="${i + 1}">
-          <div class="week-head">
-            <span class="w-no">第 ${i + 1} 周</span>
-            <span class="w-name">${PD.esc(ch.title)}</span>
-            <span class="w-count">${ch.count} 条 · ${days.length} 天</span>
-          </div>
-          <p class="w-sub">${PD.esc(ch.subtitle || "")}</p>
-          <ul class="day-list">
-            ${days.map((d) => {
-              const id = `w${i + 1}d${d.day + 1}`;
-              const on = done.has(id);
-              const label = d.n === 1 ? `第 ${d.from} 条` : `第 ${d.from}–${d.to} 条`;
-              return `<li class="day${on ? " on" : ""}">
-                <button class="day-check" data-day="${id}" aria-label="标记完成">${on ? "✓" : ""}</button>
-                <span class="day-name">${DAYS[d.day]}</span>
-                <span class="day-items">${label}</span>
-                <span class="day-n">${d.n} 条</span>
-                <a class="day-go" href="./read.html?book=dizigui&no=${d.from}">去读 →</a>
-              </li>`;
-            }).join("")}
-            <li class="day rest">
-              <span class="day-name">周末</span>
-              <span class="day-items">复盘：挑这周最没读顺的一条，再读一遍</span>
-            </li>
-          </ul>
-        </section>`).join("");
-
-      const paint = () => {
-        const d = getDone();
-        let doneCount = 0;
-        document.querySelectorAll("[data-day]").forEach((btn) => {
-          const on = d.has(btn.dataset.day);
-          btn.textContent = on ? "✓" : "";
-          btn.closest(".day").classList.toggle("on", on);
-        });
-        document.querySelectorAll(".day[data-day], li.day").forEach(() => {});
-        d.forEach((id) => { if (/^w\d+d\d$/.test(id)) doneCount++; });
-        $("plan-sum").textContent = `已勾 ${doneCount} / ${totalBlocks} 段`;
-        $("plan-bar").style.width = `${totalBlocks ? (doneCount / totalBlocks) * 100 : 0}%`;
-      };
 
       $("plan-list").addEventListener("click", (e) => {
         const btn = e.target.closest("[data-day]");
         if (!btn) return;
-        const d = getDone();
+        const done = getDone(plan.book);
         const id = btn.dataset.day;
-        if (d.has(id)) d.delete(id); else d.add(id);
-        saveDone(d);
+        if (done.has(id)) done.delete(id); else done.add(id);
+        saveDone(plan.book, done);
         paint();
-        PD.refreshHeaderStat && PD.refreshHeaderStat();
       });
 
       $("plan-print").addEventListener("click", () => window.print());
-      paint();
+      await load(cur.id);
     } catch (e) {
       $("plan-list").innerHTML = `<div class="empty">计划没加载出来。<div class="err-note">${PD.esc(e.message)}</div></div>`;
     }

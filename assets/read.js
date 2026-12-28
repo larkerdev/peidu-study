@@ -190,11 +190,14 @@
 
       // 拼音开关（与设置面板里的「原文拼音」同一份偏好）
       const pyBtn = $("py-toggle");
+      // 默认就是开：开着时按钮不强调，只有关掉才提示（并给一键恢复）
       const paintPy = () => {
         const on = !!(PD.getPrefs && PD.getPrefs().pinyin);
-        pyBtn.textContent = on ? "拼音 · 开" : "拼音 · 关";
+        pyBtn.textContent = on ? "拼音" : "拼音已关 · 点开";
         pyBtn.setAttribute("aria-pressed", on ? "true" : "false");
         pyBtn.classList.toggle("off", !on);
+        const hint = document.getElementById("py-hint");
+        if (hint) hint.textContent = on ? "点一下关掉（全站生效）" : "点一下打开（全站生效）";
       };
       pyBtn.addEventListener("click", () => {
         const on = !!(PD.getPrefs && PD.getPrefs().pinyin);

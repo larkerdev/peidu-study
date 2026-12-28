@@ -1,0 +1,298 @@
+{
+ "book": "dizigui",
+ "title": "弟子规",
+ "total": 90,
+ "weeks": 8,
+ "blocks": 36,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "zongxu",
+   "chapterTitle": "总叙",
+   "chapterSubtitle": "整部书的开头，讲清楚这本书到底在教什么",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "ruzeixiao",
+   "chapterTitle": "入则孝",
+   "chapterSubtitle": "在家怎样对待父母：从一声应答开始",
+   "count": 14,
+   "days": [
+    {
+     "day": 1,
+     "from": 3,
+     "to": 5,
+     "n": 3
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 8,
+     "n": 3
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 11,
+     "n": 3
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 14,
+     "n": 3
+    },
+    {
+     "day": 5,
+     "from": 15,
+     "to": 16,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "chuzej",
+   "chapterTitle": "出则悌",
+   "chapterSubtitle": "出门在外怎样对待兄长、长辈和别人的家人",
+   "count": 11,
+   "days": [
+    {
+     "day": 1,
+     "from": 17,
+     "to": 19,
+     "n": 3
+    },
+    {
+     "day": 2,
+     "from": 20,
+     "to": 21,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 22,
+     "to": 23,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 24,
+     "to": 25,
+     "n": 2
+    },
+    {
+     "day": 5,
+     "from": 26,
+     "to": 27,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "chapterId": "jin",
+   "chapterTitle": "谨",
+   "chapterSubtitle": "生活里的分寸：起居、衣着、吃住、举止",
+   "count": 17,
+   "days": [
+    {
+     "day": 1,
+     "from": 28,
+     "to": 31,
+     "n": 4
+    },
+    {
+     "day": 2,
+     "from": 32,
+     "to": 35,
+     "n": 4
+    },
+    {
+     "day": 3,
+     "from": 36,
+     "to": 38,
+     "n": 3
+    },
+    {
+     "day": 4,
+     "from": 39,
+     "to": 41,
+     "n": 3
+    },
+    {
+     "day": 5,
+     "from": 42,
+     "to": 44,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "chapterId": "xin",
+   "chapterTitle": "信",
+   "chapterSubtitle": "说话算数、该说不该说，都在这一节",
+   "count": 15,
+   "days": [
+    {
+     "day": 1,
+     "from": 45,
+     "to": 47,
+     "n": 3
+    },
+    {
+     "day": 2,
+     "from": 48,
+     "to": 50,
+     "n": 3
+    },
+    {
+     "day": 3,
+     "from": 51,
+     "to": 53,
+     "n": 3
+    },
+    {
+     "day": 4,
+     "from": 54,
+     "to": 56,
+     "n": 3
+    },
+    {
+     "day": 5,
+     "from": 57,
+     "to": 59,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "chapterId": "fan'aizhong",
+   "chapterTitle": "泛爱众",
+   "chapterSubtitle": "对身边所有人：同学、邻居、陌生人和比你弱的人",
+   "count": 15,
+   "days": [
+    {
+     "day": 1,
+     "from": 60,
+     "to": 62,
+     "n": 3
+    },
+    {
+     "day": 2,
+     "from": 63,
+     "to": 65,
+     "n": 3
+    },
+    {
+     "day": 3,
+     "from": 66,
+     "to": 68,
+     "n": 3
+    },
+    {
+     "day": 4,
+     "from": 69,
+     "to": 71,
+     "n": 3
+    },
+    {
+     "day": 5,
+     "from": 72,
+     "to": 74,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "chapterId": "qinren",
+   "chapterTitle": "亲仁",
+   "chapterSubtitle": "跟什么人走在一起，慢慢就会变成什么人",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 75,
+     "to": 75,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 76,
+     "to": 76,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 77,
+     "to": 77,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 78,
+     "to": 78,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "chapterId": "yulixuewen",
+   "chapterTitle": "余力学文",
+   "chapterSubtitle": "做人的根本站稳了，再谈读书方法",
+   "count": 12,
+   "days": [
+    {
+     "day": 1,
+     "from": 79,
+     "to": 81,
+     "n": 3
+    },
+    {
+     "day": 2,
+     "from": 82,
+     "to": 84,
+     "n": 3
+    },
+    {
+     "day": 3,
+     "from": 85,
+     "to": 86,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 87,
+     "to": 88,
+     "n": 2
+    },
+    {
+     "day": 5,
+     "from": 89,
+     "to": 90,
+     "n": 2
+    }
+   ]
+  }
+ ]
+}

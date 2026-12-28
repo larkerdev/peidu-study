@@ -4,8 +4,9 @@
 
 线上地址：https://larkerdev.github.io/peidu-study/
 
-- 第一期《弟子规》：8 节 90 条，原文 + 疑难字注音 + 白话 + 「今晚可以聊」
-- 后面排队：三字经、百家姓、千字文、声律启蒙、论语选读、诗经选读、唐诗选读
+- 第一期《弟子规》：8 节 90 条，原文（可开拼音）+ 白话 + 「今晚可以聊」
+- 第二期《三字经》：上篇 3 节 18 条已上线，中篇（经史）与下篇（历史）待补
+- 后面排队：百家姓、千字文、声律启蒙、论语选读、诗经选读、唐诗选读
 - 再往后：四大名著选读（西游记 / 三国演义 / 水浒传 / 红楼梦，一段一个完整故事）
 
 ## 目录
@@ -14,18 +15,24 @@
 
 ```
 陪读网站/
-├── index.html / book.html / read.html / about.html    站点页面
+├── index.html / shelf.html / reading.html / plan.html / guide.html / about.html   站点页面
+├── book.html / read.html            清单页 / 正文页（?book=&no=）
 ├── assets/          style.css + app.js（数据层）+ home/book/read.js
 ├── data/            站点唯一内容源（构建产物，不手改）
 │   ├── meta.json                     站名、简介、统计（首页）
 │   ├── shelf.json                    书架总览，只有概要（首页）
-│   └── <book>/                       一本书一个子目录
+│   └── <book>/                       一本书一个子目录，三个平面各自独立成文件
 │       ├── meta.json                 这本书的详情
 │       ├── index.json                章节目录（章名 + 条数）
-│       ├── chapters/<ch>.json        单章节条目摘要，滚到才加载
-│       └── items/<no>.json           单条完整内容
+│       ├── chapters/<ch>.json        正文平面：单章节条目摘要，滚到才加载
+│       ├── items/<no>.json           正文平面：单条完整内容（含 py 拼音数组）
+│       ├── plan.json                 计划平面：周次 / 每天读哪几条（构建期排好）
+│       └── guide.json                精讲平面：成书背景 + 逐节要点与家长提示
 ├── build/
-│   ├── source/      内容原稿（人写的地方）：books.json + 每节一个 JSON
+│   ├── source/      内容原稿（人写的地方）
+│   │   ├── books.json               书目清单与分类
+│   │   ├── <book>/<nn>-<ch>.json    正文原稿：一本书一个目录，一节一个文件
+│   │   └── guides/<book>.json       精讲原稿（与正文分开写、分开改）
 │   └── make_data.py 原稿 → data/
 └── docs/            使用说明 / 需求文档 / 架构设计 / 创作记录
 ```

@@ -7,6 +7,10 @@
 
   /* 清单页：目录先渲染，章节条目滚到哪儿加载哪儿（每章一个 JSON，一本书再大也不卡首屏） */
   function renderChapters(index) {
+    const pid = document.getElementById("act-plan");
+    const gid = document.getElementById("act-guide");
+    if (pid) pid.href = `./plan.html?book=${encodeURIComponent(index.id)}`;
+    if (gid) gid.href = `./guide.html?book=${encodeURIComponent(index.id)}`;
     PD.setHeaderBook && PD.setHeaderBook(index.id, index.total);
     const readSet = new Set(PD.getRead(book));
 

@@ -166,6 +166,47 @@ def build_book(spec, books_meta):
     }
     dump(os.path.join(book_out, "index.json"), index)
 
+    # 精讲资料：与正文、计划分开存放（build/source/guides/<book>.json → data/<book>/guide.json）
+    guide_src = os.path.join(SRC, "guides", f"{spec['id']}.json")
+    if os.path.isfile(guide_src):
+        dump(os.path.join(book_out, "guide.json"), load(guide_src))
+
+    # 读计划（构建期就排好：一周一节，周一到周五分段，前两天多一条）
+    def split_days(start, count):
+        n = min(5, count)
+        base, rem = divmod(count, n)
+        days, cur = [], start
+        for i in range(n):
+            take = base + (1 if i < rem else 0)
+            days.append({"day": i + 1, "from": cur, "to": cur + take - 1, "n": take})
+            cur += take
+        return days
+
+    start_no = 1
+    weeks = []
+    blocks = 0
+    for idx_ch, ch in enumerate(chapters, start=1):
+        days = split_days(start_no, ch["count"])
+        start_no += ch["count"]
+        blocks += len(days)
+        weeks.append({
+            "week": idx_ch,
+            "chapterId": ch["id"],
+            "chapterTitle": ch["title"],
+            "chapterSubtitle": ch["subtitle"],
+            "count": ch["count"],
+            "days": days,
+        })
+    dump(os.path.join(book_out, "plan.json"), {
+        "book": spec["id"],
+        "title": spec["title"],
+        "total": len(items),
+        "weeks": len(weeks),
+        "blocks": blocks,
+        "perDay": "2–4 条，十来分钟",
+        "list": weeks,
+    })
+
     # 这本书的 meta
     meta = next((b for b in books_meta if b["id"] == spec["id"]), None)
     if meta is None:
