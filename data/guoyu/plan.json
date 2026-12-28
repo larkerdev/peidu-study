@@ -1,0 +1,37 @@
+{
+ "book": "guoyu",
+ "title": "国语 · 故事",
+ "total": 3,
+ "weeks": 1,
+ "blocks": 3,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "zhaogong",
+   "chapterTitle": "召公谏弭谤",
+   "chapterSubtitle": "三条：堵民口如堵川，应让百姓敢说话",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "book": "hanshu",
+ "title": "汉书 · 选读",
+ "total": 3,
+ "weeks": 1,
+ "blocks": 3,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "suwu",
+   "chapterTitle": "苏武牧羊",
+   "chapterSubtitle": "三条：被扣匈奴十九年，持节不屈",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

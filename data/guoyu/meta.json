@@ -1,8 +1,8 @@
 {
  "id": "guoyu",
  "title": "国语 · 故事",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 3 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "春秋 · 佚名",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "当故事听",
  "track": "听",
  "level": 3,
- "seq": 61
+ "seq": 61,
+ "processedAt": "2026-12-29 02:00",
+ "total": 3,
+ "chapters": 1,
+ "chars": 23
 }

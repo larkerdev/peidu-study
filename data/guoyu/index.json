@@ -1,0 +1,14 @@
+{
+ "id": "guoyu",
+ "title": "国语 · 故事",
+ "total": 3,
+ "chars": 23,
+ "chapters": [
+  {
+   "id": "zhaogong",
+   "title": "召公谏弭谤",
+   "subtitle": "三条：堵民口如堵川，应让百姓敢说话",
+   "count": 3
+  }
+ ]
+}

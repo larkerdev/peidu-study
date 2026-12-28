@@ -1,8 +1,8 @@
 {
  "id": "sanguozhi",
  "title": "三国志 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 3 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "晋 · 陈寿",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "正史与演义对照",
  "track": "听",
  "level": 3,
- "seq": 59
+ "seq": 59,
+ "processedAt": "2026-12-29 02:00",
+ "total": 3,
+ "chapters": 1,
+ "chars": 30
 }

@@ -1,0 +1,14 @@
+{
+ "id": "sanguozhi",
+ "title": "三国志 · 选读",
+ "total": 3,
+ "chars": 30,
+ "chapters": [
+  {
+   "id": "yizhao",
+   "title": "先主遗诏",
+   "subtitle": "三条：刘备嘱刘禅，诸葛亮自述其志",
+   "count": 3
+  }
+ ]
+}

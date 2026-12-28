@@ -529,8 +529,8 @@
   {
    "id": "hanshu",
    "title": "汉书 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 3 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "汉 · 班固",
    "ageHint": "11–12 岁",
@@ -538,7 +538,8 @@
    "promise": "讲守与持",
    "track": "听",
    "level": 3,
-   "seq": 64
+   "seq": 64,
+   "processedAt": "2026-12-29 02:00"
   },
   {
    "id": "xiyouji",
@@ -847,8 +848,8 @@
   {
    "id": "sanguozhi",
    "title": "三国志 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 3 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "晋 · 陈寿",
    "ageHint": "11–12 岁",
@@ -856,13 +857,14 @@
    "promise": "正史与演义对照",
    "track": "听",
    "level": 3,
-   "seq": 59
+   "seq": 59,
+   "processedAt": "2026-12-29 02:00"
   },
   {
    "id": "guoyu",
    "title": "国语 · 故事",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 3 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "春秋 · 佚名",
    "ageHint": "10–12 岁",
@@ -870,7 +872,8 @@
    "promise": "当故事听",
    "track": "听",
    "level": 3,
-   "seq": 61
+   "seq": 61,
+   "processedAt": "2026-12-29 02:00"
   },
   {
    "id": "houhanshu",
@@ -1407,8 +1410,8 @@
   {
    "id": "zhenguanzhengyao",
    "title": "贞观政要 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 3 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "唐 · 吴兢",
    "ageHint": "11–12 岁",
@@ -1416,7 +1419,8 @@
    "promise": "讲怎么听意见",
    "track": "听",
    "level": 3,
-   "seq": 65
+   "seq": 65,
+   "processedAt": "2026-12-29 02:00"
   },
   {
    "id": "shuoyue",

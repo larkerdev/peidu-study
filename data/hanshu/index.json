@@ -1,0 +1,14 @@
+{
+ "id": "hanshu",
+ "title": "汉书 · 选读",
+ "total": 3,
+ "chars": 35,
+ "chapters": [
+  {
+   "id": "suwu",
+   "title": "苏武牧羊",
+   "subtitle": "三条：被扣匈奴十九年，持节不屈",
+   "count": 3
+  }
+ ]
+}

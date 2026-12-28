@@ -1,8 +1,8 @@
 {
  "id": "hanshu",
  "title": "汉书 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 3 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "汉 · 班固",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "讲守与持",
  "track": "听",
  "level": 3,
- "seq": 64
+ "seq": 64,
+ "processedAt": "2026-12-29 02:00",
+ "total": 3,
+ "chapters": 1,
+ "chars": 35
 }
