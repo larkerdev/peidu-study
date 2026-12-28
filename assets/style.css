@@ -1159,3 +1159,60 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 380px) {
   .mainnav a { font-size: 12px; }
 }
+
+/* ================= 书架：难度签条 + 每层首推 ================= */
+.shelf-filter {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0 14px;
+  border-bottom: 1px solid var(--line-2);
+  margin-bottom: 16px;
+}
+.shelf-filter::-webkit-scrollbar { display: none; }
+.fchip {
+  flex: 0 0 auto;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 251, 240, .6);
+  border-radius: 2px;
+  padding: 6px 10px;
+  font-family: var(--font-kai);
+  font-size: 13.5px;
+  letter-spacing: .08em;
+  color: var(--ink-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.fchip b { font-family: var(--font-song); font-size: 10.5px; color: var(--ink-3); font-weight: 400; }
+.fchip.on { border-color: var(--red); color: var(--red); background: rgba(143, 58, 43, .07); }
+.fchip.on b { color: var(--red); }
+
+.s-first {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-family: var(--font-kai);
+  font-size: 11.5px;
+  letter-spacing: .04em;
+  color: var(--red);
+  border-bottom: 1px dotted rgba(143, 58, 43, .5);
+  line-height: 1.5;
+}
+
+.spine.first .sp-tip {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8.5px;
+  line-height: 1;
+  color: #fff8ea;
+  background: var(--gold);
+  padding: 2px 2px 2px;
+  border-radius: 1px;
+  letter-spacing: 0;
+  writing-mode: horizontal-tb;
+}
+.spine.first { box-shadow: inset 0 0 0 1px rgba(176, 141, 76, .55); }

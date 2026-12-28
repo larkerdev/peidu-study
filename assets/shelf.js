@@ -4,6 +4,19 @@
   PD.mountHeader("shelf");
 
   const SHELF_H = { 1: 124, 2: 148, 3: 170 };
+  // 每类先读哪本（家长第一次翻到这一类时给个落点）
+  const FIRST = {
+    mengxue: "sanzijing",
+    jingdian: "lunyu",
+    zhuzi: "laozi",
+    shiwen: "tangshi",
+    shishi: "shiji",
+    mingzhu: "xiyouji",
+    mingwu: "shanhaijing",
+    jiaxun: "zhuzijiaxun",
+  };
+  const LV = { 1: "易", 2: "中", 3: "难" };
+  let levelFilter = 0;
 
   async function init() {
     try {
@@ -18,30 +31,63 @@
         if (byGroup.has(b.group)) byGroup.get(b.group).push(b);
       });
 
-      $("shelf-list").innerHTML = groups.map((g) => {
-        const list = byGroup.get(g.id) || [];
-        if (!list.length) return "";
-        return `
+      const renderShelves = () => {
+        const shown = (b) => !levelFilter || b.level === levelFilter;
+        $("shelf-list").innerHTML = groups.map((g) => {
+          const all = byGroup.get(g.id) || [];
+          const list = all.filter(shown);
+          if (!list.length) return "";
+          const firstId = FIRST[g.id];
+          const firstBook = all.find((b) => b.id === firstId);
+          return `
           <section class="shelf-block" id="g-${PD.esc(g.id)}">
             <div class="shelf-head">
               <span class="s-name">${PD.esc(g.title)}</span>
               <span class="s-note">${PD.esc(g.note || "")}</span>
-              <span class="s-count">${list.length}</span>
+              ${firstBook ? `<button class="s-first" data-book="${PD.esc(firstBook.id)}">先读《${PD.esc(firstBook.title.replace(/·选读$/, ""))}》</button>` : ""}
+              <span class="s-count">${levelFilter ? list.length + "/" + all.length : all.length}</span>
             </div>
             <div class="shelf g-${PD.esc(g.id)}">
               ${list.map((b) => {
-                const h = SHELF_H[b.level] || SHELF_H[2];
-                // 书脊上不写「·选读」，改在底下压一个小「选」字，避免竖排折行
                 const sel = /·选读$/.test(b.title);
                 const name = b.title.replace(/·选读$/, "");
                 const long = name.length > 6;
-                return `<button class="spine${long ? " long" : ""}${b.status === "online" ? " live" : ""}" data-book="${PD.esc(b.id)}" style="height:${h}px" title="${PD.esc(b.title)}">
+                const isFirst = b.id === firstId;
+                return `<button class="spine${long ? " long" : ""}${b.status === "online" ? " live" : ""}${isFirst ? " first" : ""}" data-book="${PD.esc(b.id)}" data-level="${b.level}" style="height:${SHELF_H[b.level] || SHELF_H[2]}px" title="${PD.esc(b.title)}（难度${LV[b.level] || "中"}）">
+                  ${isFirst ? '<span class="sp-tip">首</span>' : ""}
                   <span class="sp-txt">${PD.esc(name)}</span>${sel ? '<span class="sp-sel">选</span>' : ""}
                 </button>`;
               }).join("")}
             </div>
           </section>`;
+        }).join("") || `<div class="empty">这个难度暂时没有书。</div>`;
+      };
+
+      // 难度签条
+      const LVBTN = [
+        { v: 0, t: "全部" },
+        { v: 1, t: "易上手" },
+        { v: 2, t: "进阶" },
+        { v: 3, t: "偏难" },
+      ];
+      $("shelf-filter").innerHTML = LVBTN.map((x) => {
+        const n = x.v ? books.filter((b) => b.level === x.v).length : books.length;
+        return `<button class="fchip${x.v === levelFilter ? " on" : ""}" data-lv="${x.v}">${x.t}<b>${n}</b></button>`;
       }).join("");
+      $("shelf-filter").addEventListener("click", (e) => {
+        const c = e.target.closest("[data-lv]");
+        if (!c) return;
+        levelFilter = parseInt(c.dataset.lv, 10);
+        document.querySelectorAll(".fchip").forEach((el) => el.classList.toggle("on", parseInt(el.dataset.lv, 10) === levelFilter));
+        renderShelves();
+        history.replaceState(null, "", levelFilter ? "?level=" + levelFilter : location.pathname);
+      });
+
+      levelFilter = parseInt(new URLSearchParams(location.search).get("level") || 0, 10) || 0;
+      if (levelFilter) {
+        document.querySelectorAll(".fchip").forEach((el) => el.classList.toggle("on", parseInt(el.dataset.lv, 10) === levelFilter));
+      }
+      renderShelves();
 
       const byId = new Map(books.map((b) => [b.id, b]));
       $("shelf-list").addEventListener("click", (e) => {
