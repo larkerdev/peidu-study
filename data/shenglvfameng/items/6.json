@@ -1,0 +1,24 @@
+{
+ "no": 6,
+ "book": "shenglvfameng",
+ "chapterId": "dongzhong",
+ "chapterTitle": "东钟 · 天对日",
+ "text": "星拱北　斗柄东　探虎穴　步蟾宫",
+ "plain": "众星拱卫北斗，斗柄指向东方；探入虎穴，登上月宫蟾宫。三言成对，一句写星象，一句写豪壮的举动。",
+ "talk": "「蟾宫」指的是哪里？",
+ "notes": "蟾：chán，蟾宫指月宫",
+ "py": [
+  "xīng",
+  "gǒng",
+  "běi",
+  "dòu",
+  "bǐng",
+  "dōng",
+  "tàn",
+  "hǔ",
+  "xué",
+  "bù",
+  "chán",
+  "gōng"
+ ]
+}

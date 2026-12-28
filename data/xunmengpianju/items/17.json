@@ -1,0 +1,26 @@
+{
+ "no": 17,
+ "book": "xunmengpianju",
+ "chapterId": "sanjiang",
+ "chapterTitle": "三江 · 花盈槛",
+ "text": "山路芳尘飞黯黯　石桥流水响淙淙",
+ "plain": "山路上芳尘飞扬暗暗，石桥下流水淙淙作响。黯黯写尘土的样子，淙淙写流水的声音，一色一声相对。",
+ "talk": "「淙淙」是泉水还是瀑布的声音？",
+ "notes": "",
+ "py": [
+  "shān",
+  "lù",
+  "fāng",
+  "chén",
+  "fēi",
+  "àn",
+  "àn",
+  "shí",
+  "qiáo",
+  "liú",
+  "shuǐ",
+  "xiǎng",
+  "cóng",
+  "cóng"
+ ]
+}

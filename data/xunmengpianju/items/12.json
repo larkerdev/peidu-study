@@ -1,0 +1,26 @@
+{
+ "no": 12,
+ "book": "xunmengpianju",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 君子竹",
+ "text": "天成阆苑三千界　云锁巫山十二峰",
+ "plain": "天然化成的仙境有三千重，云雾锁住巫山的十二座山峰。一句写天上仙境，一句写山中云雾，都是宏大的对句。",
+ "talk": "巫山十二峰在哪里？",
+ "notes": "阆：láng，阆苑指仙境",
+ "py": [
+  "tiān",
+  "chéng",
+  "láng",
+  "yuàn",
+  "sān",
+  "qiān",
+  "jiè",
+  "yún",
+  "suǒ",
+  "wū",
+  "shān",
+  "shí",
+  "èr",
+  "fēng"
+ ]
+}

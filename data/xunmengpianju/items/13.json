@@ -1,0 +1,18 @@
+{
+ "no": 13,
+ "book": "xunmengpianju",
+ "chapterId": "erdong",
+ "chapterTitle": "二冬 · 君子竹",
+ "text": "催春鸟　噪秋蛩",
+ "plain": "催春的鸟，鸣叫的秋虫。蛩是蟋蟀一类的秋虫。春鸟对秋虫，一个报春、一个报秋。",
+ "talk": "秋虫为什么叫蛩？",
+ "notes": "蛩：qióng，蟋蟀一类",
+ "py": [
+  "cuī",
+  "chūn",
+  "niǎo",
+  "zào",
+  "qiū",
+  "qióng"
+ ]
+}

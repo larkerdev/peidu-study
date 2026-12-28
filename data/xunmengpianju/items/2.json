@@ -1,0 +1,22 @@
+{
+ "no": 2,
+ "book": "xunmengpianju",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 天转北",
+ "text": "野桥霜正滑　江路雪初融",
+ "plain": "野外桥上霜色正滑，江边路上积雪刚刚融化。一霜一雪，一滑一融，都是冬末初春的光景。",
+ "talk": "霜滑和雪融，哪个更冷？",
+ "notes": "",
+ "py": [
+  "yě",
+  "qiáo",
+  "shuāng",
+  "zhèng",
+  "huá",
+  "jiāng",
+  "lù",
+  "xuě",
+  "chū",
+  "róng"
+ ]
+}

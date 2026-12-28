@@ -1,0 +1,76 @@
+{
+ "book": "shiqishimengqiu",
+ "title": "十七史蒙求",
+ "total": 8,
+ "weeks": 2,
+ "blocks": 8,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "juan1",
+   "chapterTitle": "卷一 · 第一无双",
+   "chapterSubtitle": "四联：宋璟李广、李杜文章、泰山北斗、五柳处士",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "juan2",
+   "chapterTitle": "卷二 · 一诺片言",
+   "chapterSubtitle": "四联：季布片言、沧海昆山、裴楷卫玠、八龙三虎",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

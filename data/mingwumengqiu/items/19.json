@@ -1,0 +1,28 @@
+{
+ "no": 19,
+ "book": "mingwumengqiu",
+ "chapterId": "niaoshou",
+ "chapterTitle": "鸟兽虫豸",
+ "text": "鸣为蝉蛩　网为蛛蟢　飞为蜂蝶　螫为蚊蝇",
+ "plain": "鸣叫的是蝉和秋蛩，结网的是蜘蛛；飞的是蜂蝶，螫人的是蚊蝇。把常见小虫按叫声、结网、飞、螫分开。",
+ "talk": "哪种小虫会结网？",
+ "notes": "蛩：qióng，蟋蟀一类；蟢：xǐ，蟢蛛",
+ "py": [
+  "míng",
+  "wèi",
+  "chán",
+  "qióng",
+  "wǎng",
+  "wèi",
+  "zhū",
+  "xǐ",
+  "fēi",
+  "wèi",
+  "fēng",
+  "dié",
+  "shì",
+  "wèi",
+  "wén",
+  "yíng"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "shiqishimengqiu",
+ "title": "十七史蒙求",
+ "total": 8,
+ "chars": 64,
+ "chapters": [
+  {
+   "id": "juan1",
+   "title": "卷一 · 第一无双",
+   "subtitle": "四联：宋璟李广、李杜文章、泰山北斗、五柳处士",
+   "count": 4
+  },
+  {
+   "id": "juan2",
+   "title": "卷二 · 一诺片言",
+   "subtitle": "四联：季布片言、沧海昆山、裴楷卫玠、八龙三虎",
+   "count": 4
+  }
+ ]
+}

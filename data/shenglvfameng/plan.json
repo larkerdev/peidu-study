@@ -1,0 +1,121 @@
+{
+ "book": "shenglvfameng",
+ "title": "声律发蒙",
+ "total": 16,
+ "weeks": 3,
+ "blocks": 14,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "dongzhong",
+   "chapterTitle": "东钟 · 天对日",
+   "chapterSubtitle": "七组：日风三冬、祥云垂虹、风淡月溶、山重霜浓、琴棋雪月、拱北蟾宫、乌兔云龙",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "zhisi",
+   "chapterTitle": "支思 · 经对史",
+   "chapterSubtitle": "四联：史诗文辞、睿智仁慈、心铁鬓丝、游蜂戏蝶",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "youhou",
+   "chapterTitle": "尤侯 · 哀对喜",
+   "chapterSubtitle": "五联：喜忧沉浮、眺望遨游、渔翁骅骝、鸡报雁鸣、星子月钩",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 14,
+     "to": 14,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 15,
+     "to": 15,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

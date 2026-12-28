@@ -1,0 +1,26 @@
+{
+ "id": "mingwumengqiu",
+ "title": "名物蒙求",
+ "total": 19,
+ "chars": 304,
+ "chapters": [
+  {
+   "id": "tianwen",
+   "title": "天文地理",
+   "subtitle": "七组：天地清浊、日月雨露、云雨寒暑、日昃月亏、山谷冈麓、泉潭滩濑、径衢市井",
+   "count": 7
+  },
+  {
+   "id": "caomu",
+   "title": "草木五谷",
+   "subtitle": "六组：良材名木、后凋先零、桑柘麻枲、五谷万民、稼穑颖粒、葵蓉向日拒霜",
+   "count": 6
+  },
+  {
+   "id": "niaoshou",
+   "title": "鸟兽虫豸",
+   "subtitle": "五组：慈乌羔羊、麒麟凤凰、骐骥猿猴、虎豹熊罴、介鳞鱼龙、蝉蛩蜂蝶",
+   "count": 6
+  }
+ ]
+}

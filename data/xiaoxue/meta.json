@@ -1,14 +1,18 @@
 {
  "id": "xiaoxue",
  "title": "小学",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 段 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 朱熹 编",
  "ageHint": "10–12 岁",
- "intro": "选「立教」「明伦」里的短段，是《弟子规》的前身之一。",
- "promise": "弟子规的前身",
+ "intro": "朱熹辑录的做人规矩读本：洒扫应对、五伦次序、敬身修己，是《弟子规》的前身之一。",
+ "promise": "精选 12 段，一晚一段",
  "track": "讲",
  "level": 3,
- "seq": 19
+ "seq": 19,
+ "processedAt": "2026-12-28 23:26",
+ "total": 12,
+ "chapters": 3,
+ "chars": 168
 }

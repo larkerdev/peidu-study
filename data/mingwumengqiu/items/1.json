@@ -1,0 +1,28 @@
+{
+ "no": 1,
+ "book": "mingwumengqiu",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文地理",
+ "text": "天尊地卑　乾坤定住　轻清为天　重浊为地",
+ "plain": "天在上、地在下，乾坤的位置由此定下；轻清之气上升为天，重浊之气下沉为地。开篇先讲天地从何分出。",
+ "talk": "轻清和重浊，分别变成了什么？",
+ "notes": "",
+ "py": [
+  "tiān",
+  "zūn",
+  "dì",
+  "bēi",
+  "qián",
+  "kūn",
+  "dìng",
+  "zhù",
+  "qīng",
+  "qīng",
+  "wèi",
+  "tiān",
+  "zhòng",
+  "zhuó",
+  "wèi",
+  "dì"
+ ]
+}

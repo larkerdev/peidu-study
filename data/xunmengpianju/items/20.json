@@ -1,0 +1,26 @@
+{
+ "no": 20,
+ "book": "xunmengpianju",
+ "chapterId": "sanjiang",
+ "chapterTitle": "三江 · 花盈槛",
+ "text": "酒力能将愁阵破　茶香可使睡魔降",
+ "plain": "酒力能冲破愁闷的阵势，茶香可以压下犯困的念头。破愁对降睡，酒对茶，都是把烦闷倦意赶跑。",
+ "talk": "你觉得茶和酒，哪个更解乏？",
+ "notes": "",
+ "py": [
+  "jiǔ",
+  "lì",
+  "néng",
+  "jiāng",
+  "chóu",
+  "zhèn",
+  "pò",
+  "chá",
+  "xiāng",
+  "kě",
+  "shǐ",
+  "shuì",
+  "mó",
+  "jiàng"
+ ]
+}

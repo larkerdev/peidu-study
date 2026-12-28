@@ -1,0 +1,26 @@
+{
+ "id": "xiaoxue",
+ "title": "小学",
+ "total": 12,
+ "chars": 168,
+ "chapters": [
+  {
+   "id": "lijiao",
+   "title": "立教",
+   "subtitle": "四组：洒扫应对、入孝出恭、温恭受教、见善闻义",
+   "count": 4
+  },
+  {
+   "id": "minglun",
+   "title": "明伦",
+   "subtitle": "四组：五伦次序、冬温夏清、出告反面、父召唯起",
+   "count": 4
+  },
+  {
+   "id": "jingshen",
+   "title": "敬身",
+   "subtitle": "四组：敬身为大、居恭执事、颜色夙兴、正容齐色",
+   "count": 4
+  }
+ ]
+}

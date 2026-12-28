@@ -1,0 +1,28 @@
+{
+ "no": 6,
+ "book": "mingwumengqiu",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文地理",
+ "text": "滔滔者水　涓涓者泉　激为滩濑　深为潭渊",
+ "plain": "奔涌的是河水，细流的是泉水；水急处成滩濑，水深处成潭渊。从大小、深浅、缓急分辨水的名称。",
+ "talk": "滩濑和潭渊，一个急一个怎么？",
+ "notes": "濑：lài，急流",
+ "py": [
+  "tāo",
+  "tāo",
+  "zhě",
+  "shuǐ",
+  "juān",
+  "juān",
+  "zhě",
+  "quán",
+  "jī",
+  "wèi",
+  "tān",
+  "lài",
+  "shēn",
+  "wéi",
+  "tán",
+  "yuān"
+ ]
+}

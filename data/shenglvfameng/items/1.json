@@ -1,0 +1,23 @@
+{
+ "no": 1,
+ "book": "shenglvfameng",
+ "chapterId": "dongzhong",
+ "chapterTitle": "东钟 · 天对日",
+ "text": "天对日　雨对风　九夏对三冬",
+ "plain": "天对日，雨对风，长夏对严冬。起句先把天气、时令两两相对，三言成对，节奏朗朗上口。",
+ "talk": "九夏和三冬，分别指一年里的什么时候？",
+ "notes": "",
+ "py": [
+  "tiān",
+  "duì",
+  "rì",
+  "yǔ",
+  "duì",
+  "fēng",
+  "jiǔ",
+  "xià",
+  "duì",
+  "sān",
+  "dōng"
+ ]
+}

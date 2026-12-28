@@ -1,0 +1,22 @@
+{
+ "no": 15,
+ "book": "shenglvfameng",
+ "chapterId": "youhou",
+ "chapterTitle": "尤侯 · 哀对喜",
+ "text": "红窗鸡报晓　紫塞雁鸣秋",
+ "plain": "红窗下雄鸡报晓，边塞上大雁鸣秋。一句写晨晓，一句写秋塞，时辰与边地成对。",
+ "talk": "「紫塞」指什么地方？",
+ "notes": "塞：sài，边塞",
+ "py": [
+  "hóng",
+  "chuāng",
+  "jī",
+  "bào",
+  "xiǎo",
+  "zǐ",
+  "sāi",
+  "yàn",
+  "míng",
+  "qiū"
+ ]
+}

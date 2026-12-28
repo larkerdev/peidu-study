@@ -1,14 +1,18 @@
 {
  "id": "mingwumengqiu",
  "title": "名物蒙求",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 19 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 方逢辰",
  "ageHint": "9–12 岁",
- "intro": "四字一句讲天地、器物、草木，是「认世界」的蒙学。",
- "promise": "认世界的蒙学",
+ "intro": "四言韵语认世界：天地山川、草木五谷、鸟兽虫鱼，一类一组对下来。",
+ "promise": "精选 19 组，一晚一组",
  "track": "诵",
  "level": 3,
- "seq": 17
+ "seq": 17,
+ "processedAt": "2026-12-28 23:22",
+ "total": 19,
+ "chapters": 3,
+ "chars": 304
 }

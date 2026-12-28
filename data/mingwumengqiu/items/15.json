@@ -1,0 +1,28 @@
+{
+ "no": 15,
+ "book": "mingwumengqiu",
+ "chapterId": "niaoshou",
+ "chapterTitle": "鸟兽虫豸",
+ "text": "兽有麒麟　禽有凤凰　世治则出　世乱则藏",
+ "plain": "走兽里有麒麟，飞禽里有凤凰；它们在太平世道出现，乱世就隐藏。麟凤被看作祥瑞的象征。",
+ "talk": "麒麟和凤凰分别属于走兽还是飞禽？",
+ "notes": "",
+ "py": [
+  "shòu",
+  "yǒu",
+  "qí",
+  "lín",
+  "qín",
+  "yǒu",
+  "fèng",
+  "huáng",
+  "shì",
+  "zhì",
+  "zé",
+  "chū",
+  "shì",
+  "luàn",
+  "zé",
+  "cáng"
+ ]
+}

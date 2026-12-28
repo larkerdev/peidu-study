@@ -1,0 +1,22 @@
+{
+ "no": 2,
+ "book": "shenglvfameng",
+ "chapterId": "dongzhong",
+ "chapterTitle": "东钟 · 天对日",
+ "text": "祥云对瑞雪　滴露对垂虹",
+ "plain": "吉祥的云对应时的瑞雪，滴落的露水对横跨的彩虹。天象对天象，颜色和景致成对。",
+ "talk": "垂虹是说天上的什么？",
+ "notes": "",
+ "py": [
+  "xiáng",
+  "yún",
+  "duì",
+  "ruì",
+  "xuě",
+  "dī",
+  "lù",
+  "duì",
+  "chuí",
+  "hóng"
+ ]
+}

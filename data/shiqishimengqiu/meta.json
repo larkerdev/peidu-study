@@ -1,14 +1,18 @@
 {
  "id": "shiqishimengqiu",
  "title": "十七史蒙求",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 8 联 · 选录",
+ "status": "online",
  "group": "mengxue",
  "era": "宋 · 王令",
  "ageHint": "10–12 岁",
- "intro": "把十七部史书里的故事编成四言韵语，一句一个典故。",
- "promise": "一句一个典故",
+ "intro": "四言一句、一联一人，把史书典故编成韵语；本站先选录常见人物。",
+ "promise": "精选 8 联，一晚一联",
  "track": "诵",
  "level": 3,
- "seq": 16
+ "seq": 16,
+ "processedAt": "2026-12-28 23:20",
+ "total": 8,
+ "chapters": 2,
+ "chars": 64
 }

@@ -1,0 +1,28 @@
+{
+ "no": 3,
+ "book": "mingwumengqiu",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文地理",
+ "text": "云维何兴　以水之升　雨维何降　以云之烝",
+ "plain": "云是怎么起来的？是水汽上升；雨为什么落下？是云气蒸腾而成。两句用自问自答讲云雨的来由。",
+ "talk": "云其实是从哪里来的水？",
+ "notes": "烝：zhēng，水汽上升",
+ "py": [
+  "yún",
+  "wéi",
+  "hé",
+  "xīng",
+  "yǐ",
+  "shuǐ",
+  "zhī",
+  "shēng",
+  "yǔ",
+  "wéi",
+  "hé",
+  "jiàng",
+  "yǐ",
+  "yún",
+  "zhī",
+  "zhēng"
+ ]
+}

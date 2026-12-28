@@ -1,0 +1,28 @@
+{
+ "no": 17,
+ "book": "mingwumengqiu",
+ "chapterId": "niaoshou",
+ "chapterTitle": "鸟兽虫豸",
+ "text": "犬属为狮　狮子曰猊　孰为猛兽　虎豹熊罴",
+ "plain": "犬类里有狮，狮子又叫猊；什么是猛兽？是虎、豹、熊、罴。先列狮属，再点出一类猛兽。",
+ "talk": "罴是一种什么样的熊？",
+ "notes": "罴：pí，棕熊",
+ "py": [
+  "quǎn",
+  "shǔ",
+  "wèi",
+  "shī",
+  "shī",
+  "zi",
+  "yuē",
+  "ní",
+  "shú",
+  "wèi",
+  "měng",
+  "shòu",
+  "hǔ",
+  "bào",
+  "xióng",
+  "pí"
+ ]
+}

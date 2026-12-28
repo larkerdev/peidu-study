@@ -1,0 +1,109 @@
+{
+ "book": "xiaoxue",
+ "title": "小学",
+ "total": 12,
+ "weeks": 3,
+ "blocks": 12,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "lijiao",
+   "chapterTitle": "立教",
+   "chapterSubtitle": "四组：洒扫应对、入孝出恭、温恭受教、见善闻义",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "minglun",
+   "chapterTitle": "明伦",
+   "chapterSubtitle": "四组：五伦次序、冬温夏清、出告反面、父召唯起",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "jingshen",
+   "chapterTitle": "敬身",
+   "chapterSubtitle": "四组：敬身为大、居恭执事、颜色夙兴、正容齐色",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

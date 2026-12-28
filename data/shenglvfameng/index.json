@@ -1,0 +1,26 @@
+{
+ "id": "shenglvfameng",
+ "title": "声律发蒙",
+ "total": 16,
+ "chars": 197,
+ "chapters": [
+  {
+   "id": "dongzhong",
+   "title": "东钟 · 天对日",
+   "subtitle": "七组：日风三冬、祥云垂虹、风淡月溶、山重霜浓、琴棋雪月、拱北蟾宫、乌兔云龙",
+   "count": 7
+  },
+  {
+   "id": "zhisi",
+   "title": "支思 · 经对史",
+   "subtitle": "四联：史诗文辞、睿智仁慈、心铁鬓丝、游蜂戏蝶",
+   "count": 4
+  },
+  {
+   "id": "youhou",
+   "title": "尤侯 · 哀对喜",
+   "subtitle": "五联：喜忧沉浮、眺望遨游、渔翁骅骝、鸡报雁鸣、星子月钩",
+   "count": 5
+  }
+ ]
+}

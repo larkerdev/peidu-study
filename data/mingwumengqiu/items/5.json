@@ -1,0 +1,28 @@
+{
+ "no": 5,
+ "book": "mingwumengqiu",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文地理",
+ "text": "高平为原　窈深为谷　山脊曰冈　山足曰麓",
+ "plain": "平坦高处叫原，幽深低洼叫谷；山脊叫冈，山脚叫麓。一句辨平与深，一句辨山的部位。",
+ "talk": "山的脚下为什么叫麓？",
+ "notes": "",
+ "py": [
+  "gāo",
+  "píng",
+  "wèi",
+  "yuán",
+  "yǎo",
+  "shēn",
+  "wéi",
+  "gǔ",
+  "shān",
+  "jí",
+  "yuē",
+  "gāng",
+  "shān",
+  "zú",
+  "yuē",
+  "lù"
+ ]
+}

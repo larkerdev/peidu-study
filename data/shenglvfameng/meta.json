@@ -1,14 +1,18 @@
 {
  "id": "shenglvfameng",
  "title": "声律发蒙",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 16 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "明 · 兰茂",
  "ageHint": "8–12 岁",
- "intro": "《声律启蒙》之前的对韵本子，可当同题材的另一种读法。",
- "promise": "对韵的另一种读法",
+ "intro": "「天对日，雨对风」，比《声律启蒙》更早的对韵读本，同题材另一种读法。",
+ "promise": "精选 16 组，一晚一组",
  "track": "诵",
  "level": 3,
- "seq": 18
+ "seq": 18,
+ "processedAt": "2026-12-28 23:24",
+ "total": 16,
+ "chapters": 3,
+ "chars": 197
 }

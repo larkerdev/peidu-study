@@ -1,0 +1,127 @@
+{
+ "book": "xunmengpianju",
+ "title": "训蒙骈句",
+ "total": 21,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yidong",
+   "chapterTitle": "一东 · 天转北",
+   "chapterSubtitle": "七组：北斗东升、霜桥雪江、忠臣红妆、孟轲曾参、殿宫诗赋、冷暖世态、苔径杏泥",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "erdong",
+   "chapterTitle": "二冬 · 君子竹",
+   "chapterSubtitle": "七组：竹松蜂蝶、荷香花影、冯妇叶公、河畔涧松、阆苑巫山、催春噪秋、红杏白云",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 9,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 11,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 14,
+     "to": 14,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "sanjiang",
+   "chapterTitle": "三江 · 花盈槛",
+   "chapterSubtitle": "七组：花槛酒缸、兰枫吴江、芳尘淙淙、玉斝山尨、千柳万顷、破愁降魔、北塞南窗",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 15,
+     "to": 16,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 17,
+     "to": 18,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 20,
+     "to": 20,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 21,
+     "to": 21,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

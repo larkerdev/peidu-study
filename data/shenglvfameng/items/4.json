@@ -1,0 +1,28 @@
+{
+ "no": 4,
+ "book": "shenglvfameng",
+ "chapterId": "dongzhong",
+ "chapterTitle": "东钟 · 天对日",
+ "text": "天高地迥　水阔山重　云深雾暝　露重霜浓",
+ "plain": "天高地远，水阔山重；云深雾暗，露重霜浓。四言两两成对，把天地的开阔与深秋的寒凉都写出来。",
+ "talk": "「暝」在这里指天色怎么样？",
+ "notes": "暝：míng，昏暗",
+ "py": [
+  "tiān",
+  "gāo",
+  "dì",
+  "jiǒng",
+  "shuǐ",
+  "kuò",
+  "shān",
+  "zhòng",
+  "yún",
+  "shēn",
+  "wù",
+  "míng",
+  "lù",
+  "zhòng",
+  "shuāng",
+  "nóng"
+ ]
+}

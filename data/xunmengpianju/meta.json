@@ -1,14 +1,18 @@
 {
  "id": "xunmengpianju",
  "title": "训蒙骈句",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 21 组 · 已上线",
+ "status": "online",
  "group": "mengxue",
  "era": "明 · 司守谦",
  "ageHint": "7–11 岁",
- "intro": "四字对句写成的小百科，可当《声律启蒙》的加练。",
- "promise": "对句加练",
+ "intro": "「君子竹，大夫松」，四六骈偶写成的对句加练，接在《笠翁对韵》后面读正好。",
+ "promise": "精选 21 组，一晚一组",
  "track": "诵",
  "level": 2,
- "seq": 15
+ "seq": 15,
+ "processedAt": "2026-12-28 23:17",
+ "total": 21,
+ "chapters": 3,
+ "chars": 294
 }

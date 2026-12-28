@@ -1,0 +1,22 @@
+{
+ "no": 16,
+ "book": "xunmengpianju",
+ "chapterId": "sanjiang",
+ "chapterTitle": "三江 · 花盈槛",
+ "text": "兰开香九畹　枫落冷吴江",
+ "plain": "兰花开放，香气漫满九畹之地；枫叶飘落，凉意铺满吴江。畹是古代面积单位，十二亩为一畹。一花一江，一香一冷成对。",
+ "talk": "吴江指的是哪条江？",
+ "notes": "畹：wǎn，十二亩为一畹",
+ "py": [
+  "lán",
+  "kāi",
+  "xiāng",
+  "jiǔ",
+  "wǎn",
+  "fēng",
+  "luò",
+  "lěng",
+  "wú",
+  "jiāng"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "no": 7,
+ "book": "mingwumengqiu",
+ "chapterId": "tianwen",
+ "chapterTitle": "天文地理",
+ "text": "小路为径　通道为衢　闹则市井　静则郊墟",
+ "plain": "窄路叫径，四通的大路叫衢；热闹处是市集，僻静处是村墟。一句辨路，一句辨人居的闹与静。",
+ "talk": "「衢」和「径」哪个更宽？",
+ "notes": "",
+ "py": [
+  "xiǎo",
+  "lù",
+  "wèi",
+  "jìng",
+  "tōng",
+  "dào",
+  "wèi",
+  "qú",
+  "nào",
+  "zé",
+  "shì",
+  "jǐng",
+  "jìng",
+  "zé",
+  "jiāo",
+  "xū"
+ ]
+}

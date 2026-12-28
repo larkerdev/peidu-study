@@ -1,0 +1,26 @@
+{
+ "no": 1,
+ "book": "xunmengpianju",
+ "chapterId": "yidong",
+ "chapterTitle": "一东 · 天转北",
+ "text": "天转北　日升东　东风淡淡　晓日蒙蒙",
+ "plain": "北斗转向，太阳从东方升起，春风和淡，晨雾蒙蒙。起句先写方位与天色，三言接四言，都是两两相对的景象。",
+ "talk": "「淡淡」「蒙蒙」写出的是早晨还是傍晚？",
+ "notes": "",
+ "py": [
+  "tiān",
+  "zhuǎn",
+  "běi",
+  "rì",
+  "shēng",
+  "dōng",
+  "dōng",
+  "fēng",
+  "dàn",
+  "dàn",
+  "xiǎo",
+  "rì",
+  "méng",
+  "méng"
+ ]
+}

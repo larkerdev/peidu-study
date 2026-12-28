@@ -1,0 +1,127 @@
+{
+ "book": "mingwumengqiu",
+ "title": "名物蒙求",
+ "total": 19,
+ "weeks": 3,
+ "blocks": 15,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "tianwen",
+   "chapterTitle": "天文地理",
+   "chapterSubtitle": "七组：天地清浊、日月雨露、云雨寒暑、日昃月亏、山谷冈麓、泉潭滩濑、径衢市井",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "caomu",
+   "chapterTitle": "草木五谷",
+   "chapterSubtitle": "六组：良材名木、后凋先零、桑柘麻枲、五谷万民、稼穑颖粒、葵蓉向日拒霜",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 9,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 13,
+     "to": 13,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "niaoshou",
+   "chapterTitle": "鸟兽虫豸",
+   "chapterSubtitle": "五组：慈乌羔羊、麒麟凤凰、骐骥猿猴、虎豹熊罴、介鳞鱼龙、蝉蛩蜂蝶",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 14,
+     "to": 15,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 16,
+     "to": 16,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 17,
+     "to": 17,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 18,
+     "to": 18,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 19,
+     "to": 19,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}
