@@ -1,8 +1,8 @@
 {
  "id": "zhanguoce",
  "title": "战国策 · 故事",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 6 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "汉 · 刘向 编",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "学怎么说话",
  "track": "听",
  "level": 3,
- "seq": 63
+ "seq": 63,
+ "processedAt": "2026-12-29 01:55",
+ "total": 6,
+ "chapters": 1,
+ "chars": 73
 }

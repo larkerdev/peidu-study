@@ -1,8 +1,8 @@
 {
  "id": "houhanshu",
  "title": "后汉书 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 4 条 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "南朝 · 范晔",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "讲一点分寸",
  "track": "听",
  "level": 3,
- "seq": 60
+ "seq": 60,
+ "processedAt": "2026-12-29 01:55",
+ "total": 4,
+ "chapters": 1,
+ "chars": 44
 }

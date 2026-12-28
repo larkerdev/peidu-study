@@ -1,0 +1,14 @@
+{
+ "id": "zhanguoce",
+ "title": "战国策 · 故事",
+ "total": 6,
+ "chars": 73,
+ "chapters": [
+  {
+   "id": "ceshi",
+   "title": "策士说辞",
+   "subtitle": "六条：冯谖三窟、补牢、前事为师、唐雎、爱子、安步",
+   "count": 6
+  }
+ ]
+}

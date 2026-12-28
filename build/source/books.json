@@ -484,8 +484,8 @@
   {
    "id": "zhanguoce",
    "title": "战国策 · 故事",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 6 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "汉 · 刘向 编",
    "ageHint": "10–12 岁",
@@ -493,13 +493,14 @@
    "promise": "学怎么说话",
    "track": "听",
    "level": 3,
-   "seq": 63
+   "seq": 63,
+   "processedAt": "2026-12-29 01:55"
   },
   {
    "id": "tongjian",
    "title": "资治通鉴 · 故事",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 4 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "宋 · 司马光",
    "ageHint": "10–12 岁",
@@ -507,7 +508,8 @@
    "promise": "当故事听",
    "track": "听",
    "level": 3,
-   "seq": 66
+   "seq": 66,
+   "processedAt": "2026-12-29 01:55"
   },
   {
    "id": "shishuoxinyu",
@@ -873,8 +875,8 @@
   {
    "id": "houhanshu",
    "title": "后汉书 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 4 条 · 已上线",
+   "status": "online",
    "group": "shishi",
    "era": "南朝 · 范晔",
    "ageHint": "11–12 岁",
@@ -882,7 +884,8 @@
    "promise": "讲一点分寸",
    "track": "听",
    "level": 3,
-   "seq": 60
+   "seq": 60,
+   "processedAt": "2026-12-29 01:55"
   },
   {
    "id": "jinghuayuan",

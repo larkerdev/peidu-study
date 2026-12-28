@@ -1,0 +1,14 @@
+{
+ "id": "tongjian",
+ "title": "资治通鉴 · 故事",
+ "total": 4,
+ "chars": 46,
+ "chapters": [
+  {
+   "id": "tangji",
+   "title": "贞观鉴戒",
+   "subtitle": "四条：兼听、至公、谨慎、下情上通",
+   "count": 4
+  }
+ ]
+}
