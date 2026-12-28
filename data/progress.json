@@ -781,23 +781,23 @@
    "seq": 71,
    "id": "liaozhai",
    "title": "聊斋志异 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 02:25",
+   "planAt": ""
   },
   {
    "seq": 72,
    "id": "shuoyue",
    "title": "说岳全传 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 4,
+   "chapters": 1,
+   "processedAt": "2026-12-29 02:25",
+   "planAt": ""
   },
   {
    "seq": 73,
@@ -841,7 +841,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 77,
@@ -852,7 +852,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 78,
@@ -896,7 +896,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 82,
@@ -907,7 +907,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 83,
@@ -951,7 +951,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 87,

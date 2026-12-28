@@ -1,0 +1,14 @@
+{
+ "id": "liaozhai",
+ "title": "聊斋志异 · 选读",
+ "total": 5,
+ "chars": 53,
+ "chapters": [
+  {
+   "id": "duanpian",
+   "title": "聊斋短文",
+   "subtitle": "五条：《狼》四则节选、《山市》一则",
+   "count": 5
+  }
+ ]
+}

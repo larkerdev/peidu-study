@@ -1,8 +1,8 @@
 {
  "id": "shuoyue",
  "title": "说岳全传 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 4 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "清 · 钱彩",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "读完可以聊值不值",
  "track": "听",
  "level": 2,
- "seq": 72
+ "seq": 72,
+ "processedAt": "2026-12-29 02:25",
+ "total": 4,
+ "chapters": 1,
+ "chars": 25
 }
