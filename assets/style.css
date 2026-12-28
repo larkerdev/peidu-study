@@ -1153,6 +1153,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shelf-entry .se-s { font-size: 11.5px; color: var(--ink-3); letter-spacing: .06em; }
 .shelf-entry .se-arrow { color: var(--red); font-size: 15px; }
 
+/* 书架页：排队中的书脊在顶上留一枚小墨圈（很淡，只是区别已上线） */
+.spine .sp-q {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border: 1px solid rgba(120, 98, 62, .5);
+  border-radius: 50%;
+  background: rgba(255, 251, 240, .45);
+  opacity: .75;
+}
+.spine.first .sp-q { top: 16px; }
+
 /* 书架页：已上线的书脊加一道朱线 */
 .spine.live { background-image: linear-gradient(180deg, rgba(143, 58, 43, .85) 0 12px, transparent 12px); }
 

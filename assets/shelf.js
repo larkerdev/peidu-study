@@ -62,8 +62,9 @@
                 const need = Math.ceil(name.length * fs * 1.16) + 46;
                 const h = Math.max(SHELF_H[b.level] || SHELF_H[2], need);
                 const isFirst = b.id === firstId;
-                return `<button class="spine${b.status === "online" ? " live" : ""}${isFirst ? " first" : ""}" data-book="${PD.esc(b.id)}" data-level="${b.level}" style="height:${h}px;font-size:${fs}px" title="${PD.esc(b.title)}（难度${LV[b.level] || "中"}）">
+                return `<button class="spine${b.status === "online" ? " live" : ""}${isFirst ? " first" : ""}" data-book="${PD.esc(b.id)}" data-level="${b.level}" style="height:${h}px;font-size:${fs}px" title="${PD.esc(b.title)}（难度${LV[b.level] || "中"}${b.status === "online" ? "・已上线" : "・排队中，还没采集完"}）">
                   ${isFirst ? '<span class="sp-tip">首</span>' : ""}
+                  ${b.status === "online" ? "" : '<span class="sp-q" aria-hidden="true"></span>'}
                   <span class="sp-txt">${PD.esc(name)}</span>${tag ? `<span class="sp-sel">${PD.esc(tag)}</span>` : ""}
                 </button>`;
               }).join("")}
@@ -123,7 +124,7 @@
             .filter(Boolean).join(" ").toLowerCase().includes(keyword.trim().toLowerCase()))).length;
         $("shelf-stat").textContent = keyword.trim()
           ? `「${keyword.trim()}」找到 ${shown} 本 / 共 ${books.length} 本。`
-          : `共 ${books.length} 本，分 ${groups.length} 类；已上线 ${meta.stats.online} 本，排队 ${meta.stats.planned} 本。`;
+          : `共 ${books.length} 本，分 ${groups.length} 类；已上线 ${meta.stats.online} 本，排队 ${meta.stats.planned} 本。书脊顶上有朱线＝已上线，顶上一个小圈＝排队中。`;
       };
       paintStat();
       $("shelf-list").addEventListener("click", (e) => {
