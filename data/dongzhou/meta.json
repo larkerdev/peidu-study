@@ -1,8 +1,8 @@
 {
  "id": "dongzhou",
  "title": "东周列国志 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 冯梦龙 编",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一条线串起春秋战国",
  "track": "听",
  "level": 3,
- "seq": 74
+ "seq": 74,
+ "processedAt": "2026-12-29 02:33",
+ "total": 5,
+ "chapters": 1,
+ "chars": 21
 }

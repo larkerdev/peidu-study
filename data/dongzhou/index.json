@@ -1,0 +1,14 @@
+{
+ "id": "dongzhou",
+ "title": "东周列国志 · 选读",
+ "total": 5,
+ "chars": 21,
+ "chapters": [
+  {
+   "id": "gushi",
+   "title": "列国故事",
+   "subtitle": "五条：烽火戏诸侯、退避三舍、完璧归赵、毛遂自荐、围魏救赵",
+   "count": 5
+  }
+ ]
+}

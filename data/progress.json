@@ -814,12 +814,12 @@
    "seq": 74,
    "id": "dongzhou",
    "title": "东周列国志 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 02:33",
+   "planAt": ""
   },
   {
    "seq": 75,
@@ -874,7 +874,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 80,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 85,
@@ -1061,7 +1061,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 97,
