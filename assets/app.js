@@ -253,16 +253,26 @@
 
 
   /* ---------- 全站共用头部（吸顶，左印章+站名，中站内导航，右进度与设置） ---------- */
+  // 站点级导航：只放四页：书房 / 书架 / 计划 / 怎么用。
+  // 单本经典（弟子规等）属于书架下的内容页，不再占导航位，进入后高亮「书架」。
   const NAV = [
-    { key: "home", text: "书房", href: "./index.html" },
-    { key: "shelf", text: "书架", href: "./shelf.html" },
-    { key: "book", text: "弟子规", href: "./book.html?book=dizigui" },
-    { key: "guide", text: "怎么用", href: "./about.html" },
+    { key: "home", text: "书房", href: "./index.html", page: "index.html" },
+    { key: "shelf", text: "书架", href: "./shelf.html", page: "shelf.html" },
+    { key: "plan", text: "计划", href: "./plan.html", page: "plan.html" },
+    { key: "guide", text: "怎么用", href: "./about.html", page: "about.html" },
   ];
+
+  function guessActive() {
+    const file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    if (file === "book.html" || file === "read.html") return "shelf";
+    const hit = NAV.find((n) => n.page === file);
+    return hit ? hit.key : "home";
+  }
 
   function mountHeader(active) {
     const host = document.getElementById("hdr");
     if (!host) return;
+    active = active || guessActive();
     applyPrefs();
     host.innerHTML = `
       <header class="top" id="site-top">

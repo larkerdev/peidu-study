@@ -17,6 +17,7 @@
   };
   const LV = { 1: "易", 2: "中", 3: "难" };
   let levelFilter = 0;
+  let keyword = "";
 
   async function init() {
     try {
@@ -32,7 +33,10 @@
       });
 
       const renderShelves = () => {
-        const shown = (b) => !levelFilter || b.level === levelFilter;
+        const q = keyword.trim().toLowerCase();
+        const hit = (b) => !q || [b.title, b.era, b.subtitle, b.promise, b.ageHint, b.src]
+          .filter(Boolean).join(" ").toLowerCase().includes(q);
+        const shown = (b) => (!levelFilter || b.level === levelFilter) && hit(b);
         $("shelf-list").innerHTML = groups.map((g) => {
           const all = byGroup.get(g.id) || [];
           const list = all.filter(shown);
@@ -79,12 +83,30 @@
         const n = x.v ? books.filter((b) => b.level === x.v).length : books.length;
         return `<button class="fchip${x.v === levelFilter ? " on" : ""}" data-lv="${x.v}">${x.t}<b>${n}</b></button>`;
       }).join("");
+      const qBox = $("shelf-q");
+      let qTimer = 0;
+      qBox.addEventListener("input", () => {
+        clearTimeout(qTimer);
+        qTimer = setTimeout(() => {
+          keyword = qBox.value;
+          renderShelves();
+          paintStat();
+        }, 120);
+      });
+      $("shelf-q-clear").addEventListener("click", () => {
+        qBox.value = "";
+        keyword = "";
+        renderShelves();
+        paintStat();
+      });
+
       $("shelf-filter").addEventListener("click", (e) => {
         const c = e.target.closest("[data-lv]");
         if (!c) return;
         levelFilter = parseInt(c.dataset.lv, 10);
         document.querySelectorAll(".fchip").forEach((el) => el.classList.toggle("on", parseInt(el.dataset.lv, 10) === levelFilter));
         renderShelves();
+        paintStat();
         history.replaceState(null, "", levelFilter ? "?level=" + levelFilter : location.pathname);
       });
 
@@ -95,6 +117,15 @@
       renderShelves();
 
       const byId = new Map(books.map((b) => [b.id, b]));
+      const paintStat = () => {
+        const shown = books.filter((b) => (!levelFilter || b.level === levelFilter) &&
+          (!keyword.trim() || [b.title, b.era, b.subtitle, b.promise, b.ageHint, b.src]
+            .filter(Boolean).join(" ").toLowerCase().includes(keyword.trim().toLowerCase()))).length;
+        $("shelf-stat").textContent = keyword.trim()
+          ? `「${keyword.trim()}」找到 ${shown} 本 / 共 ${books.length} 本。`
+          : `共 ${books.length} 本，分 ${groups.length} 类；已上线 ${meta.stats.online} 本，排队 ${meta.stats.planned} 本。`;
+      };
+      paintStat();
       $("shelf-list").addEventListener("click", (e) => {
         const sp = e.target.closest("[data-book]");
         if (!sp) return;
@@ -102,8 +133,7 @@
         if (b) PD.openBookCard(b);
       });
 
-      $("shelf-stat").textContent =
-        `共 ${books.length} 本，分 ${groups.length} 类；已上线 ${meta.stats.online} 本，排队 ${meta.stats.planned} 本。`;
+
     } catch (e) {
       $("shelf-list").innerHTML = `<div class="empty">书架没加载出来。<div class="err-note">${PD.esc(e.message)}</div></div>`;
     }

@@ -2,7 +2,7 @@
 (function () {
   const $ = (id) => document.getElementById(id);
   const { book } = PD.query();
-  PD.mountHeader("book");
+  PD.mountHeader("shelf");
 
   /* 清单页：目录先渲染，章节条目滚到哪儿加载哪儿（每章一个 JSON，一本书再大也不卡首屏） */
   function renderChapters(index) {
