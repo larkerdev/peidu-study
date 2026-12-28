@@ -1,0 +1,14 @@
+{
+ "id": "caigentan",
+ "title": "菜根谭",
+ "total": 8,
+ "chars": 196,
+ "chapters": [
+  {
+   "id": "chushi",
+   "title": "处世养心",
+   "subtitle": "八条：闲忙、进退、让人、宽厚、脱俗、少事、恩怨、应物",
+   "count": 8
+  }
+ ]
+}

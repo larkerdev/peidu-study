@@ -1,8 +1,8 @@
 {
  "id": "yanshijiaxun",
  "title": "颜氏家训",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 7 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "北齐 · 颜之推",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "讲家教与读书",
  "track": "讲",
  "level": 3,
- "seq": 93
+ "seq": 93,
+ "processedAt": "2026-12-29 01:22",
+ "total": 7,
+ "chapters": 1,
+ "chars": 100
 }

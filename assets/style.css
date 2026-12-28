@@ -784,6 +784,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .item-row { gap: 10px; }
   .read-original { padding-left: 14px; }
   .tts-dock { right: 16px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); }
+
+  /* 分类标题：分类名独占一行，副标题与先读按钮各占一行，不与名字挤在一排 */
+  .shelf-head { gap: 5px; }
+  .s-h-line { gap: 8px; }
+  .shelf-head .s-name { font-size: 15px; letter-spacing: .1em; }
+  .s-h-sub { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .s-note { line-height: 1.5; }
 }
 
 @media (max-width: 380px) {
@@ -926,14 +933,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shelf-block { margin-bottom: 20px; }
 .shelf-head {
   display: flex;
-  align-items: baseline;
-  gap: 10px;
+  flex-direction: column;
+  gap: 4px;
   margin-bottom: 8px;
 }
+.s-h-line { display: flex; align-items: baseline; gap: 10px; }
+.s-h-sub { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .shelf-head .s-name {
   font-family: var(--font-kai);
   font-size: 16px;
   letter-spacing: .16em;
+  white-space: nowrap;
 }
 .shelf-head .s-name::before {
   content: "◆";
@@ -943,7 +953,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   vertical-align: 2px;
 }
 .shelf-head .s-note { font-size: 11px; color: var(--ink-3); }
-.shelf-head .s-count { margin-left: auto; font-size: 10.5px; color: var(--gold); letter-spacing: .08em; }
+.shelf-head .s-count { margin-left: auto; font-size: 10.5px; color: var(--gold); letter-spacing: .08em; white-space: nowrap; }
 
 /* 一层书架：书脊站成一排，底下一条木板 */
 .shelf {
@@ -1226,6 +1236,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--red);
   border-bottom: 1px dotted rgba(143, 58, 43, .5);
   line-height: 1.5;
+  white-space: nowrap;
 }
 
 .spine.first .sp-tip {

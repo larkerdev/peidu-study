@@ -1,0 +1,14 @@
+{
+ "id": "geyanlianbi",
+ "title": "格言联璧",
+ "total": 7,
+ "chars": 201,
+ "chapters": [
+  {
+   "id": "xueshi",
+   "title": "读书持躬",
+   "subtitle": "七条：人品读书、修德、聪明所向、行为为本、守谦、不争、自重",
+   "count": 7
+  }
+ ]
+}

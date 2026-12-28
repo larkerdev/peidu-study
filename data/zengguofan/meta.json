@@ -1,8 +1,8 @@
 {
  "id": "zengguofan",
  "title": "曾国藩家书 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 7 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "清 · 曾国藩",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "最像家里人说话",
  "track": "讲",
  "level": 2,
- "seq": 88
+ "seq": 88,
+ "processedAt": "2026-12-29 01:22",
+ "total": 7,
+ "chapters": 1,
+ "chars": 142
 }

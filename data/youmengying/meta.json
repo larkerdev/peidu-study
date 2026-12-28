@@ -1,8 +1,8 @@
 {
  "id": "youmengying",
  "title": "幽梦影",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 7 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "清 · 张潮",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "句子最漂亮",
  "track": "讲",
  "level": 3,
- "seq": 91
+ "seq": 91,
+ "processedAt": "2026-12-29 01:22",
+ "total": 7,
+ "chapters": 1,
+ "chars": 227
 }

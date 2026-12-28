@@ -1,8 +1,8 @@
 {
  "id": "caigentan",
  "title": "菜根谭",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 8 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "明 · 洪应明",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一句一条，挑着抄",
  "track": "讲",
  "level": 3,
- "seq": 92
+ "seq": 92,
+ "processedAt": "2026-12-29 01:22",
+ "total": 8,
+ "chapters": 1,
+ "chars": 196
 }

@@ -1,0 +1,49 @@
+{
+ "book": "weiluyehua",
+ "title": "围炉夜话",
+ "total": 8,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "xiushen",
+   "chapterTitle": "修身立志",
+   "chapterSubtitle": "八条：收放心、干本领、看高下、荣辱、勤俭、心境、廉耻、立志",
+   "count": 8,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 6,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

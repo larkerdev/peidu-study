@@ -46,10 +46,14 @@
           return `
           <section class="shelf-block" id="g-${PD.esc(g.id)}">
             <div class="shelf-head">
-              <span class="s-name">${PD.esc(g.title)}</span>
-              <span class="s-note">${PD.esc(g.note || "")}</span>
-              ${firstBook ? `<button class="s-first" data-book="${PD.esc(firstBook.id)}">先读《${PD.esc(firstBook.title.replace(/·选读$/, ""))}》</button>` : ""}
-              <span class="s-count">${levelFilter ? list.length + "/" + all.length : all.length}</span>
+              <div class="s-h-line">
+                <span class="s-name">${PD.esc(g.title)}</span>
+                <span class="s-count">${levelFilter ? list.length + "/" + all.length : all.length}</span>
+              </div>
+              <div class="s-h-sub">
+                <span class="s-note">${PD.esc(g.note || "")}</span>
+                ${firstBook ? `<button class="s-first" data-book="${PD.esc(firstBook.id)}">先读《${PD.esc(firstBook.title.replace(/·选读$/, ""))}》</button>` : ""}
+              </div>
             </div>
             <div class="shelf g-${PD.esc(g.id)}">
               ${list.map((b) => {

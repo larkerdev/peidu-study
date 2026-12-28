@@ -957,78 +957,78 @@
    "seq": 87,
    "id": "weiluyehua",
    "title": "围炉夜话",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "total": 8,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 88,
    "id": "zengguofan",
    "title": "曾国藩家书 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-05 21:40"
+   "total": 7,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 89,
    "id": "geyanlianbi",
    "title": "格言联璧",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "total": 7,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 90,
    "id": "xiaochuangyouji",
    "title": "小窗幽记",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "total": 8,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 91,
    "id": "youmengying",
    "title": "幽梦影",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "total": 7,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 92,
    "id": "caigentan",
    "title": "菜根谭",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "total": 8,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   },
   {
    "seq": 93,
    "id": "yanshijiaxun",
    "title": "颜氏家训",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-06 21:40"
+   "total": 7,
+   "chapters": 1,
+   "processedAt": "2026-12-29 01:22",
+   "planAt": ""
   }
  ]
 }

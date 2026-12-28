@@ -1,8 +1,8 @@
 {
  "id": "geyanlianbi",
  "title": "格言联璧",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 7 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "清 · 金缨 编",
  "ageHint": "9–12 岁",
@@ -13,5 +13,9 @@
  "src": [
   "zhonghua"
  ],
- "seq": 89
+ "seq": 89,
+ "processedAt": "2026-12-29 01:22",
+ "total": 7,
+ "chapters": 1,
+ "chars": 201
 }

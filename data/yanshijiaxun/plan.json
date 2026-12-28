@@ -1,0 +1,49 @@
+{
+ "book": "yanshijiaxun",
+ "title": "颜氏家训",
+ "total": 7,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jiaoxue",
+   "chapterTitle": "教子勉学",
+   "chapterSubtitle": "七条：早教、严慈、习惯、薄技在身、技艺自安、光阴、中庸可教",
+   "count": 7,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

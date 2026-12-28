@@ -1,0 +1,49 @@
+{
+ "book": "caigentan",
+ "title": "菜根谭",
+ "total": 8,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "chushi",
+   "chapterTitle": "处世养心",
+   "chapterSubtitle": "八条：闲忙、进退、让人、宽厚、脱俗、少事、恩怨、应物",
+   "count": 8,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 4,
+     "n": 2
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 6,
+     "n": 2
+    },
+    {
+     "day": 4,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

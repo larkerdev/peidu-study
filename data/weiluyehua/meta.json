@@ -1,8 +1,8 @@
 {
  "id": "weiluyehua",
  "title": "围炉夜话",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 8 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "清 · 王永彬",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "睡前读正合适",
  "track": "讲",
  "level": 2,
- "seq": 87
+ "seq": 87,
+ "processedAt": "2026-12-29 01:22",
+ "total": 8,
+ "chapters": 1,
+ "chars": 162
 }

@@ -1202,8 +1202,8 @@
   {
    "id": "yanshijiaxun",
    "title": "颜氏家训",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 7 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "北齐 · 颜之推",
    "ageHint": "9–12 岁",
@@ -1211,13 +1211,14 @@
    "promise": "讲家教与读书",
    "track": "讲",
    "level": 3,
-   "seq": 93
+   "seq": 93,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "zengguofan",
    "title": "曾国藩家书 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 7 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "清 · 曾国藩",
    "ageHint": "10–12 岁",
@@ -1225,13 +1226,14 @@
    "promise": "最像家里人说话",
    "track": "讲",
    "level": 2,
-   "seq": 88
+   "seq": 88,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "caigentan",
    "title": "菜根谭",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 8 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "明 · 洪应明",
    "ageHint": "11–12 岁",
@@ -1239,13 +1241,14 @@
    "promise": "一句一条，挑着抄",
    "track": "讲",
    "level": 3,
-   "seq": 92
+   "seq": 92,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "weiluyehua",
    "title": "围炉夜话",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 8 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "清 · 王永彬",
    "ageHint": "10–12 岁",
@@ -1253,13 +1256,14 @@
    "promise": "睡前读正合适",
    "track": "讲",
    "level": 2,
-   "seq": 87
+   "seq": 87,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "youmengying",
    "title": "幽梦影",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 7 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "清 · 张潮",
    "ageHint": "11–12 岁",
@@ -1267,13 +1271,14 @@
    "promise": "句子最漂亮",
    "track": "讲",
    "level": 3,
-   "seq": 91
+   "seq": 91,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "geyanlianbi",
    "title": "格言联璧",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 7 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "清 · 金缨 编",
    "ageHint": "9–12 岁",
@@ -1284,13 +1289,14 @@
    "src": [
     "zhonghua"
    ],
-   "seq": 89
+   "seq": 89,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "xiaochuangyouji",
    "title": "小窗幽记",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 8 条 · 已上线",
+   "status": "online",
    "group": "jiaxun",
    "era": "明 · 陈继儒",
    "ageHint": "11–12 岁",
@@ -1298,7 +1304,8 @@
    "promise": "句子最轻的一本",
    "track": "诵",
    "level": 3,
-   "seq": 90
+   "seq": 90,
+   "processedAt": "2026-12-29 01:22"
   },
   {
    "id": "xuxiaoeryu",
