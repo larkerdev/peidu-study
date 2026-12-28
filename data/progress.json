@@ -759,23 +759,23 @@
    "seq": 69,
    "id": "fengshen",
    "title": "封神演义 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 4,
+   "chapters": 1,
+   "processedAt": "2026-12-29 02:08",
+   "planAt": ""
   },
   {
    "seq": 70,
    "id": "shuihu",
    "title": "水浒传 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 02:08",
+   "planAt": ""
   },
   {
    "seq": 71,
@@ -819,7 +819,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 75,
@@ -830,7 +830,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 76,
@@ -874,7 +874,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 80,
@@ -885,7 +885,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 81,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 85,
@@ -940,7 +940,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 86,

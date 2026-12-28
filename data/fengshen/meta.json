@@ -1,8 +1,8 @@
 {
  "id": "fengshen",
  "title": "封神演义 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 4 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 许仲琳（传）",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "神话多，文言浅",
  "track": "听",
  "level": 2,
- "seq": 69
+ "seq": 69,
+ "processedAt": "2026-12-29 02:08",
+ "total": 4,
+ "chapters": 1,
+ "chars": 22
 }

@@ -1,0 +1,14 @@
+{
+ "id": "shuihu",
+ "title": "水浒传 · 选读",
+ "total": 5,
+ "chars": 32,
+ "chapters": [
+  {
+   "id": "haohan",
+   "title": "梁山名段",
+   "subtitle": "五条：拳打镇关西、打虎、智取生辰纲等",
+   "count": 5
+  }
+ ]
+}

@@ -664,8 +664,8 @@
  {
   "id": "shuihu",
   "title": "水浒传 · 选读",
-  "subtitle": "第六期 · 筹备中",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 施耐庵",
   "ageHint": "10–12 岁",
@@ -676,10 +676,10 @@
   "src": [
    "kebiao"
   ],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 70,
-  "processedAt": ""
+  "processedAt": "2026-12-29 02:08"
  },
  {
   "id": "honglou",
@@ -1064,8 +1064,8 @@
  {
   "id": "fengshen",
   "title": "封神演义 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 4 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 许仲琳（传）",
   "ageHint": "9–12 岁",
@@ -1074,10 +1074,10 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 4,
+  "chapters": 1,
   "seq": 69,
-  "processedAt": ""
+  "processedAt": "2026-12-29 02:08"
  },
  {
   "id": "dongzhou",

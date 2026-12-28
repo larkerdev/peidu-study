@@ -1,8 +1,8 @@
 {
  "id": "shuihu",
  "title": "水浒传 · 选读",
- "subtitle": "第六期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 施耐庵",
  "ageHint": "10–12 岁",
@@ -13,5 +13,9 @@
  "src": [
   "kebiao"
  ],
- "seq": 70
+ "seq": 70,
+ "processedAt": "2026-12-29 02:08",
+ "total": 5,
+ "chapters": 1,
+ "chars": 32
 }
