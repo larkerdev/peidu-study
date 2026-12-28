@@ -115,7 +115,7 @@
           </div>
         </div>
         <div class="set-row">
-          <div class="set-label">原文拼音<small>原文上方标读音，关掉就只看大字</small></div>
+          <div class="set-label">原文拼音<small>全站正文都生效：开着每则原文上方标读音，关掉只看大字</small></div>
           <label class="switch"><input type="checkbox" id="set-py"><i></i></label>
         </div>
         <div class="set-row">
