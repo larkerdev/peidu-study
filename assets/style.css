@@ -1087,6 +1087,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
   letter-spacing: .12em;
 }
 .bk-wait { flex: 1 1 auto; font-size: 12px; color: var(--ink-3); letter-spacing: .04em; }
+.bk-plan {
+  flex: 1 1 auto;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid var(--red);
+  color: var(--red);
+  background: transparent;
+  border-radius: 2px;
+  font-family: var(--font-kai);
+  font-size: 15px;
+  letter-spacing: .12em;
+}
 .bk-close {
   flex: 0 0 auto;
   padding: 12px 14px;

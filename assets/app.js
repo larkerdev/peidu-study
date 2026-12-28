@@ -249,7 +249,8 @@
       </div>
       <div class="bk-foot">
         ${online
-          ? `<a class="bk-go" href="./book.html?book=${encodeURIComponent(b.id)}">开始读 →</a>`
+          ? `<a class="bk-go" href="./book.html?book=${encodeURIComponent(b.id)}">开始读 →</a>
+             <a class="bk-plan" href="./plan.html?book=${encodeURIComponent(b.id)}">阅读计划 →</a>`
           : `<span class="bk-wait">这本还在排队，先读《弟子规》</span>`}
         <button class="bk-close" data-close>收起</button>
       </div>`;
