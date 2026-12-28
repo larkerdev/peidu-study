@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ec">
+<title>陪读 · 陪读小书房</title>
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="back" id="back-link" href="./book.html">← 清单</a>
+    <div class="title" id="chapter-title">陪读</div>
+    <div class="aside" id="pos"></div>
+  </div>
+</div>
+
+<div class="wrap read-body">
+  <div class="read-kicker" id="kicker"></div>
+
+  <p class="read-original" id="original"></p>
+  <div class="read-notes" id="notes"></div>
+
+  <div class="block plain" id="plain-block">
+    <div class="label soft">白话</div>
+    <p id="plain"></p>
+  </div>
+
+  <div class="block talk" id="talk-block">
+    <div class="label">今晚可以聊</div>
+    <p id="talk"></p>
+  </div>
+
+  <div class="pager">
+    <a id="prev" href="#">← 上一则</a>
+    <a class="next" id="next" href="#">下一则 →</a>
+  </div>
+
+  <button class="done-btn" id="done-btn">这一则读完了</button>
+
+  <div class="footer">
+    读完自动往下走；右下角圆按钮可以从头听一遍。
+  </div>
+</div>
+
+<div class="tts-tip" id="tts-tip">正在读…</div>
+<div class="tts-dock" id="tts-dock" hidden>
+  <button class="tts-rate" id="tts-rate" title="朗读速度">1.0×</button>
+  <button class="tts-play" id="tts-play" aria-label="朗读">▶</button>
+</div>
+
+<script src="./assets/app.js"></script>
+<script src="./assets/read.js"></script>
+</body>
+</html>
