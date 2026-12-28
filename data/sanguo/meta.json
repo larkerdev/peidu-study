@@ -1,8 +1,8 @@
 {
  "id": "sanguo",
  "title": "三国演义 · 选读",
- "subtitle": "第六期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 罗贯中",
  "ageHint": "9–12 岁",
@@ -13,5 +13,9 @@
  "src": [
   "kebiao"
  ],
- "seq": 68
+ "seq": 68,
+ "processedAt": "2026-12-29 02:05",
+ "total": 5,
+ "chapters": 1,
+ "chars": 21
 }

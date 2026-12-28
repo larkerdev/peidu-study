@@ -624,8 +624,8 @@
  {
   "id": "xiyouji",
   "title": "西游记 · 选读",
-  "subtitle": "第六期 · 筹备中",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 吴承恩",
   "ageHint": "7–12 岁，能听长故事以后",
@@ -636,16 +636,16 @@
   "src": [
    "kebiao"
   ],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 67,
-  "processedAt": ""
+  "processedAt": "2026-12-29 02:05"
  },
  {
   "id": "sanguo",
   "title": "三国演义 · 选读",
-  "subtitle": "第六期 · 筹备中",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 罗贯中",
   "ageHint": "9–12 岁",
@@ -656,10 +656,10 @@
   "src": [
    "kebiao"
   ],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 68,
-  "processedAt": ""
+  "processedAt": "2026-12-29 02:05"
  },
  {
   "id": "shuihu",

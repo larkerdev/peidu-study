@@ -1,0 +1,14 @@
+{
+ "id": "sanguo",
+ "title": "三国演义 · 选读",
+ "total": 5,
+ "chars": 21,
+ "chapters": [
+  {
+   "id": "renwu",
+   "title": "三国名段",
+   "subtitle": "五条：结义、求贤、借箭、空城、论英雄",
+   "count": 5
+  }
+ ]
+}

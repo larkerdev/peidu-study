@@ -1,8 +1,8 @@
 {
  "id": "xiyouji",
  "title": "西游记 · 选读",
- "subtitle": "第六期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 吴承恩",
  "ageHint": "7–12 岁，能听长故事以后",
@@ -13,5 +13,9 @@
  "src": [
   "kebiao"
  ],
- "seq": 67
+ "seq": 67,
+ "processedAt": "2026-12-29 02:05",
+ "total": 5,
+ "chapters": 1,
+ "chars": 26
 }
