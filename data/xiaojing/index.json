@@ -1,0 +1,26 @@
+{
+ "id": "xiaojing",
+ "title": "孝经",
+ "total": 12,
+ "chars": 208,
+ "chapters": [
+  {
+   "id": "kaizong",
+   "title": "开宗明义",
+   "subtitle": "四组：孝为德本、不敢毁伤、扬名显亲、事亲立身",
+   "count": 4
+  },
+  {
+   "id": "aijing",
+   "title": "爱敬推及",
+   "subtitle": "四组：不敢恶慢、在上不骄、谨身节用、孝可移忠",
+   "count": 4
+  },
+  {
+   "id": "changdao",
+   "title": "孝为常道",
+   "subtitle": "四组：天地民之行、五者备事亲、悖德悖礼、修身慎行",
+   "count": 4
+  }
+ ]
+}

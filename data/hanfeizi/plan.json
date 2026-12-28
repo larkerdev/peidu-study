@@ -1,0 +1,97 @@
+{
+ "book": "hanfeizi",
+ "title": "韩非子 · 选读",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yuyan",
+   "chapterTitle": "寓言成语",
+   "chapterSubtitle": "五则：守株待兔、买椟还珠、郑人买履、自相矛盾、滥竽充数",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "fangwei",
+   "chapterTitle": "防微杜渐",
+   "chapterSubtitle": "两则：蚁穴溃堤、扁鹊见桓公",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "shifa",
+   "chapterTitle": "法治与时变",
+   "chapterSubtitle": "三则：法不阿贵、世异事异、老马识途",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

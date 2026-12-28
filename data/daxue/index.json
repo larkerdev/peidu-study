@@ -1,0 +1,26 @@
+{
+ "id": "daxue",
+ "title": "大学",
+ "total": 13,
+ "chars": 260,
+ "chapters": [
+  {
+   "id": "sangangling",
+   "title": "三纲领",
+   "subtitle": "三组：明明德、知止有定、物有本末",
+   "count": 3
+  },
+  {
+   "id": "batiaomu",
+   "title": "八条目",
+   "subtitle": "五组：格物致知、诚意正心、修身齐家、治国平天下、修身为本",
+   "count": 5
+  },
+  {
+   "id": "chengyi",
+   "title": "诚意慎独",
+   "subtitle": "五组：毋自欺、诚于中形于外、十目所视、德润身、苟日新",
+   "count": 5
+  }
+ ]
+}

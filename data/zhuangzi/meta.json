@@ -1,14 +1,18 @@
 {
  "id": "zhuangzi",
  "title": "庄子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "战国 · 庄周",
  "ageHint": "10–12 岁",
- "intro": "选「庖丁解牛」「濠梁之辩」，故事好玩，道理要慢慢想。",
- "promise": "故事好玩，道理要慢想",
+ "intro": "庄子选读：鲲鹏、梦蝶、庖丁解牛、井蛙、濠梁之辩，借寓言体会开阔与通达。",
+ "promise": "精选 12 条，一晚一则",
  "track": "讲",
  "level": 3,
- "seq": 37
+ "seq": 37,
+ "processedAt": "2026-12-29 00:09",
+ "total": 12,
+ "chapters": 3,
+ "chars": 145
 }

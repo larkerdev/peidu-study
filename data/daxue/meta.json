@@ -1,17 +1,21 @@
 {
  "id": "daxue",
  "title": "大学",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 13 段 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "战国 · 曾子（传）",
  "ageHint": "9–12 岁",
- "intro": "「大学之道，在明明德」，全篇很短，讲的是次序：先做什么，后做什么。",
- "promise": "讲次序的一篇",
+ "intro": "「大学之道，在明明德」，全篇讲次序：格物、致知、诚意、正心、修身、齐家、治国、平天下。",
+ "promise": "精选 13 段，一晚一段",
  "track": "讲",
  "level": 2,
  "src": [
   "fandeng"
  ],
- "seq": 25
+ "seq": 25,
+ "processedAt": "2026-12-29 00:00",
+ "total": 13,
+ "chapters": 3,
+ "chars": 260
 }

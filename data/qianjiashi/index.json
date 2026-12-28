@@ -1,0 +1,26 @@
+{
+ "id": "qianjiashi",
+ "title": "千家诗",
+ "total": 12,
+ "chars": 288,
+ "chapters": [
+  {
+   "id": "chuncao",
+   "title": "春晨草木",
+   "subtitle": "四首：春晓、咏柳、小池、相思",
+   "count": 4
+  },
+  {
+   "id": "shanshui",
+   "title": "山水登高",
+   "subtitle": "四首：登鹳雀楼、绝句、凉州词、饮湖上初晴后雨",
+   "count": 4
+  },
+  {
+   "id": "xinglv",
+   "title": "行旅悯农",
+   "subtitle": "四首：静夜思、悯农、清明、乐游原",
+   "count": 4
+  }
+ ]
+}

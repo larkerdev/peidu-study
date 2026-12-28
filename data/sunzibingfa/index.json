@@ -1,0 +1,26 @@
+{
+ "id": "sunzibingfa",
+ "title": "孙子兵法 · 选读",
+ "total": 10,
+ "chars": 96,
+ "chapters": [
+  {
+   "id": "shenzhan",
+   "title": "慎战与先算",
+   "subtitle": "四组：兵国大事、庙算、知彼知己、可战不可战",
+   "count": 4
+  },
+  {
+   "id": "shanzhan",
+   "title": "善战取胜",
+   "subtitle": "四组：不战屈人、上兵伐谋、出其不意、先求不败",
+   "count": 4
+  },
+  {
+   "id": "yindi",
+   "title": "因时进退",
+   "subtitle": "两组：避锐击惰、兵贵神速",
+   "count": 2
+  }
+ ]
+}

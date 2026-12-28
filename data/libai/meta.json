@@ -1,14 +1,18 @@
 {
  "id": "libai",
  "title": "李白诗选",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 李白",
  "ageHint": "7–12 岁",
- "intro": "从「静夜思」「望庐山瀑布」读到「将进酒」，一路看诗仙的气。",
- "promise": "一路看诗仙的气",
+ "intro": "李白诗选：夜宿山寺、望天门山、闻王昌龄、行路难等十首，读诗仙的想象与气概。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 1,
- "seq": 46
+ "seq": 46,
+ "processedAt": "2026-12-29 00:16",
+ "total": 10,
+ "chapters": 3,
+ "chars": 226
 }

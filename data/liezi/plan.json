@@ -1,0 +1,97 @@
+{
+ "book": "liezi",
+ "title": "列子 · 选读",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "lizhi",
+   "chapterTitle": "立志功夫",
+   "chapterSubtitle": "三则：愚公移山、纪昌学射、关尹子教射",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "zhiren",
+   "chapterTitle": "知己与待人",
+   "chapterSubtitle": "四则：伯牙知音、疑邻窃斧、杨布打狗、多歧亡羊",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "sibian",
+   "chapterTitle": "思辨与得失",
+   "chapterSubtitle": "三则：杞人忧天、两小儿辩日、齐人攫金",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

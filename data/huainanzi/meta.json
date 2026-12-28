@@ -1,14 +1,18 @@
 {
  "id": "huainanzi",
  "title": "淮南子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "汉 · 刘安 编",
  "ageHint": "11–12 岁",
- "intro": "「塞翁失马」出自这里，讲的是事情的两面。",
- "promise": "事情的两面",
+ "intro": "淮南子选读：塞翁失马、专注不顾小利、言而有信，讲得失两面与守信专注。",
+ "promise": "精选 5 条，一晚一则",
  "track": "讲",
  "level": 3,
- "seq": 38
+ "seq": 38,
+ "processedAt": "2026-12-29 00:10",
+ "total": 5,
+ "chapters": 2,
+ "chars": 60
 }

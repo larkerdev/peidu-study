@@ -1,0 +1,20 @@
+{
+ "id": "huainanzi",
+ "title": "淮南子 · 选读",
+ "total": 5,
+ "chars": 60,
+ "chapters": [
+  {
+   "id": "huofu",
+   "title": "祸福相倚",
+   "subtitle": "三则：失马得马、堕折其髆、父子相保",
+   "count": 3
+  },
+  {
+   "id": "zhuanshou",
+   "title": "专注守信",
+   "subtitle": "两组：不顾小兔、言而有信",
+   "count": 2
+  }
+ ]
+}

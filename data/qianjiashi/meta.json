@@ -1,17 +1,21 @@
 {
  "id": "qianjiashi",
  "title": "千家诗",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "宋 · 刘克庄（传）",
  "ageHint": "6–10 岁",
- "intro": "旧时蒙学的诗选，四句一首，好背好念，是唐诗之前的热身。",
- "promise": "四句一首，好背",
+ "intro": "千家诗选读：春晓、咏柳、登鹳雀楼、静夜思、悯农等十二首，四句一首好背诵。",
+ "promise": "精选 12 首，一晚一首",
  "track": "诵",
  "level": 1,
  "src": [
   "zhonghua"
  ],
- "seq": 43
+ "seq": 43,
+ "processedAt": "2026-12-29 00:14",
+ "total": 12,
+ "chapters": 3,
+ "chars": 288
 }

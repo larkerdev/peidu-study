@@ -1,14 +1,18 @@
 {
  "id": "shangshu",
  "title": "尚书 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 11 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "上古 · 佚名",
  "ageHint": "10–12 岁",
- "intro": "只挑「满招损，谦受益」这类好念的名句，不当历史课读。",
- "promise": "只挑好念的句子",
+ "intro": "尚书训诫选读：谦受益、功亏一篑、民惟邦本、知易行难，只挑好念的名句。",
+ "promise": "精选 11 条，一晚一条",
  "track": "讲",
  "level": 3,
- "seq": 32
+ "seq": 32,
+ "processedAt": "2026-12-29 00:05",
+ "total": 11,
+ "chapters": 3,
+ "chars": 98
 }

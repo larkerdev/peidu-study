@@ -1,0 +1,109 @@
+{
+ "book": "liji",
+ "title": "礼记 · 选读",
+ "total": 12,
+ "weeks": 3,
+ "blocks": 12,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "xueji",
+   "chapterTitle": "为学学记",
+   "chapterSubtitle": "四组：玉琢成器、教学相长、孤陋寡闻、知不足知困",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "liwanglai",
+   "chapterTitle": "礼尚往来",
+   "chapterSubtitle": "四组：毋不敬、礼尚往来、临财毋苟、柔教? 取恭俭",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "datong",
+   "chapterTitle": "礼运大同",
+   "chapterSubtitle": "四组：天下为公、选贤修睦、老有所终、不独亲其亲",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

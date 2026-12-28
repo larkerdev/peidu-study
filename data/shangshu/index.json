@@ -1,0 +1,26 @@
+{
+ "id": "shangshu",
+ "title": "尚书 · 选读",
+ "total": 11,
+ "chars": 98,
+ "chapters": [
+  {
+   "id": "qianqin",
+   "title": "谦俭勤戒",
+   "subtitle": "四组：谦受益、克勤克俭、玩物丧志、功亏一篑",
+   "count": 4
+  },
+  {
+   "id": "benxin",
+   "title": "民本与自戒",
+   "subtitle": "四组：民惟邦本、自作孽、十六字心传、知易行难",
+   "count": 4
+  },
+  {
+   "id": "weiwen",
+   "title": "好问养民",
+   "subtitle": "三组：好问则裕、政在养民、民欲天从",
+   "count": 3
+  }
+ ]
+}

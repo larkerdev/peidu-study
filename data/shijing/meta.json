@@ -1,14 +1,18 @@
 {
  "id": "shijing",
  "title": "诗经 · 选读",
- "subtitle": "第四期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "西周至春秋 · 佚名",
  "ageHint": "7–12 岁",
- "intro": "「关关雎鸠」「蒹葭苍苍」，先读声音与画面，不急着讲背景。",
- "promise": "先读声音与画面",
+ "intro": "最早的诗歌总集选读：水边春意、怀人风霜、农事劝诫，先跟读声音与画面。",
+ "promise": "精选 12 条，一晚一首",
  "track": "诵",
  "level": 2,
- "seq": 28
+ "seq": 28,
+ "processedAt": "2026-12-29 00:02",
+ "total": 12,
+ "chapters": 3,
+ "chars": 122
 }

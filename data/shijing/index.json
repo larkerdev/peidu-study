@@ -1,0 +1,26 @@
+{
+ "id": "shijing",
+ "title": "诗经 · 选读",
+ "total": 12,
+ "chars": 122,
+ "chapters": [
+  {
+   "id": "guofeng",
+   "title": "国风 · 春意人情",
+   "subtitle": "四组：关雎、桃夭、芣苢、木瓜",
+   "count": 4
+  },
+  {
+   "id": "huairen",
+   "title": "怀人 · 草木风霜",
+   "subtitle": "四组：蒹葭、采薇、鹿鸣、他山之石",
+   "count": 4
+  },
+  {
+   "id": "nongshi",
+   "title": "农事与劝诫",
+   "subtitle": "四组：七月流火、硕鼠、风雨、鲜克有终",
+   "count": 4
+  }
+ ]
+}

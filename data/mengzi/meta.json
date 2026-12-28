@@ -1,17 +1,21 @@
 {
  "id": "mengzi",
  "title": "孟子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "战国 · 孟轲",
  "ageHint": "9–12 岁",
- "intro": "选「鱼我所欲也」「生于忧患，死于安乐」这类段落，讲的是心气与取舍。",
- "promise": "讲心气与取舍",
+ "intro": "孟子名句选读：浩然正气、大丈夫、忧患磨炼、推己及人，讲骨气与胸怀。",
+ "promise": "精选 12 条，一晚一条",
  "track": "讲",
  "level": 3,
  "src": [
   "fandeng"
  ],
- "seq": 31
+ "seq": 31,
+ "processedAt": "2026-12-29 00:04",
+ "total": 12,
+ "chapters": 3,
+ "chars": 140
 }

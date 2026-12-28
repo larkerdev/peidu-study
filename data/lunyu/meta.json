@@ -1,17 +1,21 @@
 {
  "id": "lunyu",
  "title": "论语 · 选读",
- "subtitle": "第四期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 17 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "春秋 · 孔门弟子辑",
  "ageHint": "8–12 岁",
- "intro": "选「学而时习之」「己所不欲，勿施于人」这类最常用的句子，一句一讲，不作经学。",
- "promise": "一句一句，慢慢来",
+ "intro": "孔子语录选读：为学方法、修身自省、仁孝待人，都是今天仍常被引用的格言。",
+ "promise": "精选 17 条，一晚一条",
  "track": "讲",
  "level": 2,
  "src": [
   "fandeng"
  ],
- "seq": 27
+ "seq": 27,
+ "processedAt": "2026-12-29 00:02",
+ "total": 17,
+ "chapters": 3,
+ "chars": 155
 }

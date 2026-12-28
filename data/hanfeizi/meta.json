@@ -1,14 +1,18 @@
 {
  "id": "hanfeizi",
  "title": "韩非子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "战国 · 韩非",
  "ageHint": "11–12 岁",
- "intro": "选「守株待兔」「自相矛盾」的原文，成语的老家在这里。",
- "promise": "成语的老家",
+ "intro": "韩非子选读：守株待兔、自相矛盾、买椟还珠、滥竽充数等成语寓言，兼取防微杜渐与时变之理。",
+ "promise": "精选 10 条，一晚一则",
  "track": "讲",
  "level": 3,
- "seq": 41
+ "seq": 41,
+ "processedAt": "2026-12-29 00:12",
+ "total": 10,
+ "chapters": 3,
+ "chars": 225
 }

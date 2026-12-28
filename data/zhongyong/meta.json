@@ -1,17 +1,21 @@
 {
  "id": "zhongyong",
  "title": "中庸",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 段 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "战国 · 子思（传）",
  "ageHint": "10–12 岁",
- "intro": "讲「中和」与「诚」，句子短，适合慢慢念，不必一次读懂。",
- "promise": "句子短，慢慢念",
+ "intro": "讲情绪合度、行事恰到好处与真诚守本分；选修身最贴近的章句，义理从简。",
+ "promise": "精选 12 段，一晚一段",
  "track": "讲",
  "level": 3,
  "src": [
   "fandeng"
  ],
- "seq": 29
+ "seq": 29,
+ "processedAt": "2026-12-29 00:03",
+ "total": 12,
+ "chapters": 3,
+ "chars": 149
 }

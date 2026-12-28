@@ -1,14 +1,18 @@
 {
  "id": "sunzibingfa",
  "title": "孙子兵法 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 10 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "春秋 · 孙武",
  "ageHint": "10–12 岁",
- "intro": "只读「知己知彼」「不战而屈人之兵」这类名句，讲判断与分寸。",
- "promise": "只读名句",
+ "intro": "孙子兵法选读：知己知彼、不战屈人、先求不败、把握时机，讲判断与分寸。",
+ "promise": "精选 10 条，一晚一条",
  "track": "讲",
  "level": 2,
- "seq": 35
+ "seq": 35,
+ "processedAt": "2026-12-29 00:08",
+ "total": 10,
+ "chapters": 3,
+ "chars": 96
 }

@@ -1,0 +1,26 @@
+{
+ "id": "zhongyong",
+ "title": "中庸",
+ "total": 12,
+ "chars": 149,
+ "chapters": [
+  {
+   "id": "zhonghe",
+   "title": "中与和",
+   "subtitle": "四组：性命、未发中节、致中和、不可须臾离",
+   "count": 4
+  },
+  {
+   "id": "changdao",
+   "title": "中庸常道",
+   "subtitle": "四组：君子中庸、行远自迩、笃学、人一己百",
+   "count": 4
+  },
+  {
+   "id": "chengsuwei",
+   "title": "诚与素位",
+   "subtitle": "四组：天道人道、诚之为贵、豫则立、素位而行",
+   "count": 4
+  }
+ ]
+}

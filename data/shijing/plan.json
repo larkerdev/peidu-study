@@ -1,0 +1,109 @@
+{
+ "book": "shijing",
+ "title": "诗经 · 选读",
+ "total": 12,
+ "weeks": 3,
+ "blocks": 12,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "guofeng",
+   "chapterTitle": "国风 · 春意人情",
+   "chapterSubtitle": "四组：关雎、桃夭、芣苢、木瓜",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "huairen",
+   "chapterTitle": "怀人 · 草木风霜",
+   "chapterSubtitle": "四组：蒹葭、采薇、鹿鸣、他山之石",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "nongshi",
+   "chapterTitle": "农事与劝诫",
+   "chapterSubtitle": "四组：七月流火、硕鼠、风雨、鲜克有终",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

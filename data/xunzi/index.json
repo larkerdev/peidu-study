@@ -1,0 +1,26 @@
+{
+ "id": "xunzi",
+ "title": "荀子 · 选读",
+ "total": 12,
+ "chars": 125,
+ "chapters": [
+  {
+   "id": "xueji",
+   "title": "为学积渐",
+   "subtitle": "四组：青胜于蓝、跬步千里、小流江海、锲而不舍",
+   "count": 4
+  },
+  {
+   "id": "xiuxin",
+   "title": "修身省己",
+   "subtitle": "四组：博学省己、终日不如学、蓬生麻中、目不两视",
+   "count": 4
+  },
+  {
+   "id": "zhixing",
+   "title": "知行与常道",
+   "subtitle": "四组：积土成山、知行递进、天行有常、白沙在涅",
+   "count": 4
+  }
+ ]
+}

@@ -1,14 +1,18 @@
 {
  "id": "liji",
  "title": "礼记 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "汉 · 戴圣 编",
  "ageHint": "9–12 岁",
- "intro": "选「学记」「礼运」，讲怎么学、怎么与人相处，与《论语》对读很顺。",
- "promise": "讲怎么学",
+ "intro": "礼记选读：教学相长、玉琢成器、礼尚往来、天下为公，取为学与待人的格言。",
+ "promise": "精选 12 条，一晚一条",
  "track": "讲",
  "level": 3,
- "seq": 33
+ "seq": 33,
+ "processedAt": "2026-12-29 00:06",
+ "total": 12,
+ "chapters": 3,
+ "chars": 124
 }

@@ -1,0 +1,26 @@
+{
+ "id": "liji",
+ "title": "礼记 · 选读",
+ "total": 12,
+ "chars": 124,
+ "chapters": [
+  {
+   "id": "xueji",
+   "title": "为学学记",
+   "subtitle": "四组：玉琢成器、教学相长、孤陋寡闻、知不足知困",
+   "count": 4
+  },
+  {
+   "id": "liwanglai",
+   "title": "礼尚往来",
+   "subtitle": "四组：毋不敬、礼尚往来、临财毋苟、柔教? 取恭俭",
+   "count": 4
+  },
+  {
+   "id": "datong",
+   "title": "礼运大同",
+   "subtitle": "四组：天下为公、选贤修睦、老有所终、不独亲其亲",
+   "count": 4
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "libai",
+ "title": "李白诗选",
+ "total": 10,
+ "chars": 226,
+ "chapters": [
+  {
+   "id": "shanshui",
+   "title": "山水登高",
+   "subtitle": "四首：夜宿山寺、望天门山、独坐敬亭山、峨眉山月歌",
+   "count": 4
+  },
+  {
+   "id": "jiyue",
+   "title": "寄友寄月",
+   "subtitle": "三首：闻王昌龄左迁、月下独酌、春夜洛城闻笛",
+   "count": 3
+  },
+  {
+   "id": "yangzhi",
+   "title": "言志抒怀",
+   "subtitle": "三首：渡荆门送别、行路难、秋浦歌",
+   "count": 3
+  }
+ ]
+}

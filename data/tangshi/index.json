@@ -1,0 +1,26 @@
+{
+ "id": "tangshi",
+ "title": "唐诗 · 选读",
+ "total": 12,
+ "chars": 280,
+ "chapters": [
+  {
+   "id": "shanshui",
+   "title": "山水壮游",
+   "subtitle": "四首：望庐山瀑布、早发白帝城、山居秋暝、枫桥夜泊",
+   "count": 4
+  },
+  {
+   "id": "chunjian",
+   "title": "春雨山涧",
+   "subtitle": "四首：春夜喜雨、鸟鸣涧、宿建德江、鹿柴",
+   "count": 4
+  },
+  {
+   "id": "sihua",
+   "title": "秋思怀古",
+   "subtitle": "四首：山行、乌衣巷、题破山寺后禅院、望岳",
+   "count": 4
+  }
+ ]
+}

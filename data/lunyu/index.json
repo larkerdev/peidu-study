@@ -1,0 +1,26 @@
+{
+ "id": "lunyu",
+ "title": "论语 · 选读",
+ "total": 17,
+ "chars": 155,
+ "chapters": [
+  {
+   "id": "weixue",
+   "title": "为学",
+   "subtitle": "六组：时习、温故、学思、知不知、择师、下问",
+   "count": 6
+  },
+  {
+   "id": "xiuxin",
+   "title": "修身",
+   "subtitle": "六组：三省、思齐、坦荡、立信、恕道、松柏",
+   "count": 6
+  },
+  {
+   "id": "renxiao",
+   "title": "仁与孝",
+   "subtitle": "五组：入孝出弟、鲜矣仁、务本、和为贵、以德",
+   "count": 5
+  }
+ ]
+}

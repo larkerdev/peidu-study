@@ -1,14 +1,18 @@
 {
  "id": "tangshi300",
  "title": "唐诗三百首",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "清 · 蘅塘退士 编",
  "ageHint": "7–12 岁",
- "intro": "流通最广的唐诗选本，按体裁分组，挑五绝七绝先读。",
- "promise": "最通行的一本唐诗",
+ "intro": "唐诗三百首选读：送别寄情、边塞出塞、山野咏物十二首，最通行的唐诗读本。",
+ "promise": "精选 12 首，一晚一首",
  "track": "诵",
  "level": 1,
- "seq": 45
+ "seq": 45,
+ "processedAt": "2026-12-29 00:15",
+ "total": 12,
+ "chapters": 3,
+ "chars": 280
 }

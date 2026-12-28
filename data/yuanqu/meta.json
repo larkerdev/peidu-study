@@ -1,14 +1,18 @@
 {
  "id": "yuanqu",
  "title": "元曲 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 4 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "元 · 各家",
  "ageHint": "9–12 岁",
- "intro": "《天净沙 · 秋思》这类小令，短得像一幅画，读完可以让孩子画一张。",
- "promise": "短得像画",
+ "intro": "元曲选读：天净沙·秋思、山坡羊·潼关怀古、长亭送别，读像画一样的小令。",
+ "promise": "精选 4 首，一晚一首",
  "track": "诵",
  "level": 1,
- "seq": 42
+ "seq": 42,
+ "processedAt": "2026-12-29 00:13",
+ "total": 4,
+ "chapters": 2,
+ "chars": 125
 }

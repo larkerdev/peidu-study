@@ -1,0 +1,26 @@
+{
+ "id": "liezi",
+ "title": "列子 · 选读",
+ "total": 10,
+ "chars": 147,
+ "chapters": [
+  {
+   "id": "lizhi",
+   "title": "立志功夫",
+   "subtitle": "三则：愚公移山、纪昌学射、关尹子教射",
+   "count": 3
+  },
+  {
+   "id": "zhiren",
+   "title": "知己与待人",
+   "subtitle": "四则：伯牙知音、疑邻窃斧、杨布打狗、多歧亡羊",
+   "count": 4
+  },
+  {
+   "id": "sibian",
+   "title": "思辨与得失",
+   "subtitle": "三则：杞人忧天、两小儿辩日、齐人攫金",
+   "count": 3
+  }
+ ]
+}

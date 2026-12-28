@@ -1,0 +1,26 @@
+{
+ "id": "hanfeizi",
+ "title": "韩非子 · 选读",
+ "total": 10,
+ "chars": 225,
+ "chapters": [
+  {
+   "id": "yuyan",
+   "title": "寓言成语",
+   "subtitle": "五则：守株待兔、买椟还珠、郑人买履、自相矛盾、滥竽充数",
+   "count": 5
+  },
+  {
+   "id": "fangwei",
+   "title": "防微杜渐",
+   "subtitle": "两则：蚁穴溃堤、扁鹊见桓公",
+   "count": 2
+  },
+  {
+   "id": "shifa",
+   "title": "法治与时变",
+   "subtitle": "三则：法不阿贵、世异事异、老马识途",
+   "count": 3
+  }
+ ]
+}

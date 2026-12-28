@@ -1,14 +1,18 @@
 {
  "id": "xiaojing",
  "title": "孝经",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 段 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "春秋 · 曾子（传）",
  "ageHint": "8–12 岁",
- "intro": "一千八百字讲孝的层次，短，可与《弟子规》对读，看它把同一件事说得多细。",
- "promise": "可与弟子规对读",
+ "intro": "不足两千字讲孝的层次：始于事亲，中于事长，终于立身；爱敬先从亲人做起。",
+ "promise": "精选 12 段，一晚一段",
  "track": "讲",
  "level": 2,
- "seq": 26
+ "seq": 26,
+ "processedAt": "2026-12-29 00:01",
+ "total": 12,
+ "chapters": 3,
+ "chars": 208
 }

@@ -1,0 +1,109 @@
+{
+ "book": "tangshi300",
+ "title": "唐诗三百首",
+ "total": 12,
+ "weeks": 3,
+ "blocks": 12,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "songbie",
+   "chapterTitle": "送别寄情",
+   "chapterSubtitle": "五首：黄鹤楼送别、赠汪伦、芙蓉楼送辛渐、别董大、送杜少府",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "biansai",
+   "chapterTitle": "边塞出塞",
+   "chapterSubtitle": "三首：出塞、使至塞上、塞下曲",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "shanye",
+   "chapterTitle": "山野咏物",
+   "chapterSubtitle": "四首：江雪、寻隐者不遇、赋得古原草、春望",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

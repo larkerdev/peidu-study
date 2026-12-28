@@ -1,0 +1,20 @@
+{
+ "id": "yuanqu",
+ "title": "元曲 · 选读",
+ "total": 4,
+ "chars": 125,
+ "chapters": [
+  {
+   "id": "qiujing",
+   "title": "秋景小令",
+   "subtitle": "两首：天净沙·秋思、天净沙·秋",
+   "count": 2
+  },
+  {
+   "id": "huaigu",
+   "title": "怀古送别",
+   "subtitle": "两首：山坡羊·潼关怀古、西厢记·长亭送别",
+   "count": 2
+  }
+ ]
+}

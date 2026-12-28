@@ -1,0 +1,26 @@
+{
+ "id": "mozi",
+ "title": "墨子 · 选读",
+ "total": 9,
+ "chars": 82,
+ "chapters": [
+  {
+   "id": "jianai",
+   "title": "兼爱互利",
+   "subtitle": "三组：兼相爱、视人若己、兴利除害",
+   "count": 3
+  },
+  {
+   "id": "xiuzhi",
+   "title": "立志修身",
+   "subtitle": "三组：志不强者智不达、言信行果、所染",
+   "count": 3
+  },
+  {
+   "id": "jieyong",
+   "title": "节用务本",
+   "subtitle": "三组：俭节则昌、行为本、务本丰末",
+   "count": 3
+  }
+ ]
+}

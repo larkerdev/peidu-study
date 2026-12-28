@@ -1,14 +1,18 @@
 {
  "id": "xunzi",
  "title": "荀子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "战国 · 荀况",
  "ageHint": "11–12 岁",
- "intro": "选「劝学」开篇，讲学习为什么要坚持，句子整齐好背。",
- "promise": "讲为什么要学",
+ "intro": "荀子选读：青胜于蓝、跬步千里、锲而不舍、知行践行，讲学习为什么要坚持。",
+ "promise": "精选 12 条，一晚一条",
  "track": "讲",
  "level": 3,
- "seq": 40
+ "seq": 40,
+ "processedAt": "2026-12-29 00:11",
+ "total": 12,
+ "chapters": 3,
+ "chars": 125
 }

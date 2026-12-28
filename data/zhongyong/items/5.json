@@ -1,0 +1,21 @@
+{
+ "no": 5,
+ "book": "zhongyong",
+ "chapterId": "changdao",
+ "chapterTitle": "中庸常道",
+ "text": "君子中庸　小人反中庸",
+ "plain": "君子待人处事守中庸，随时合度；小人却违背中庸，动辄肆无忌惮。中庸不是和稀泥，而是处处恰到好处。",
+ "talk": "「中庸」为什么不等于折中、不得罪人？",
+ "notes": "",
+ "py": [
+  "jūn",
+  "zǐ",
+  "zhōng",
+  "yōng",
+  "xiǎo",
+  "rén",
+  "fǎn",
+  "zhōng",
+  "yōng"
+ ]
+}

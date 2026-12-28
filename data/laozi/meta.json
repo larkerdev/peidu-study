@@ -1,14 +1,18 @@
 {
  "id": "laozi",
  "title": "老子 · 道德经",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 12 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "春秋 · 李耳",
  "ageHint": "10–12 岁",
- "intro": "只选「上善若水」「千里之行，始于足下」这类句子，讲的是另一种看法。",
- "promise": "另一种看事情的方式",
+ "intro": "老子选读：上善若水、自知自胜、千里之行始于足下、祸福相倚，读另一种看事的角度。",
+ "promise": "精选 12 条，一晚一句",
  "track": "讲",
  "level": 3,
- "seq": 39
+ "seq": 39,
+ "processedAt": "2026-12-29 00:11",
+ "total": 12,
+ "chapters": 3,
+ "chars": 112
 }

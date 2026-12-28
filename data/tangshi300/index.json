@@ -1,0 +1,26 @@
+{
+ "id": "tangshi300",
+ "title": "唐诗三百首",
+ "total": 12,
+ "chars": 280,
+ "chapters": [
+  {
+   "id": "songbie",
+   "title": "送别寄情",
+   "subtitle": "五首：黄鹤楼送别、赠汪伦、芙蓉楼送辛渐、别董大、送杜少府",
+   "count": 5
+  },
+  {
+   "id": "biansai",
+   "title": "边塞出塞",
+   "subtitle": "三首：出塞、使至塞上、塞下曲",
+   "count": 3
+  },
+  {
+   "id": "shanye",
+   "title": "山野咏物",
+   "subtitle": "四首：江雪、寻隐者不遇、赋得古原草、春望",
+   "count": 4
+  }
+ ]
+}

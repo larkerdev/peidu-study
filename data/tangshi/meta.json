@@ -1,14 +1,18 @@
 {
  "id": "tangshi",
  "title": "唐诗 · 选读",
- "subtitle": "第五期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 12 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 各家",
  "ageHint": "6–12 岁",
- "intro": "按景、情、事分组，选五言七言的短诗，先读好懂的，再认识诗人。",
- "promise": "短诗先读，好懂的",
+ "intro": "唐诗选读：望庐山瀑布、山居秋暝、春夜喜雨、乌衣巷、望岳等十二首，按山水春雨秋思分组。",
+ "promise": "精选 12 首，一晚一首",
  "track": "诵",
  "level": 1,
- "seq": 44
+ "seq": 44,
+ "processedAt": "2026-12-29 00:15",
+ "total": 12,
+ "chapters": 3,
+ "chars": 280
 }

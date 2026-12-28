@@ -1,0 +1,91 @@
+{
+ "book": "mozi",
+ "title": "墨子 · 选读",
+ "total": 9,
+ "weeks": 3,
+ "blocks": 9,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jianai",
+   "chapterTitle": "兼爱互利",
+   "chapterSubtitle": "三组：兼相爱、视人若己、兴利除害",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "xiuzhi",
+   "chapterTitle": "立志修身",
+   "chapterSubtitle": "三组：志不强者智不达、言信行果、所染",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "jieyong",
+   "chapterTitle": "节用务本",
+   "chapterSubtitle": "三组：俭节则昌、行为本、务本丰末",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

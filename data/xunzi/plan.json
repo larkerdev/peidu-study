@@ -1,0 +1,109 @@
+{
+ "book": "xunzi",
+ "title": "荀子 · 选读",
+ "total": 12,
+ "weeks": 3,
+ "blocks": 12,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "xueji",
+   "chapterTitle": "为学积渐",
+   "chapterSubtitle": "四组：青胜于蓝、跬步千里、小流江海、锲而不舍",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "xiuxin",
+   "chapterTitle": "修身省己",
+   "chapterSubtitle": "四组：博学省己、终日不如学、蓬生麻中、目不两视",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "zhixing",
+   "chapterTitle": "知行与常道",
+   "chapterSubtitle": "四组：积土成山、知行递进、天行有常、白沙在涅",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 11,
+     "to": 11,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 12,
+     "to": 12,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

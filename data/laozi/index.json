@@ -1,0 +1,26 @@
+{
+ "id": "laozi",
+ "title": "老子 · 道德经",
+ "total": 12,
+ "chars": 112,
+ "chapters": [
+  {
+   "id": "xiuxin",
+   "title": "修身自知",
+   "subtitle": "四组：上善若水、知人自知、自胜为强、知足知止",
+   "count": 4
+  },
+  {
+   "id": "xingyu",
+   "title": "千里于始",
+   "subtitle": "四组：始于足下、生于毫末、起于累土、作于易细",
+   "count": 4
+  },
+  {
+   "id": "huofuyan",
+   "title": "祸福与言",
+   "subtitle": "四组：祸福相倚、信言不美者、大巧若拙、知足戒贪",
+   "count": 4
+  }
+ ]
+}

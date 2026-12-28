@@ -1,14 +1,18 @@
 {
  "id": "mozi",
  "title": "墨子 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 9 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "战国 · 墨翟",
  "ageHint": "11–12 岁",
- "intro": "选「兼爱」「非攻」的短段，讲的是另一种立场，可与孟子对照。",
- "promise": "另一种立场",
+ "intro": "墨子选读：兼爱互利、立志守信、所染慎友、俭节务本，讲务实的修身待人。",
+ "promise": "精选 9 条，一晚一条",
  "track": "讲",
  "level": 3,
- "seq": 36
+ "seq": 36,
+ "processedAt": "2026-12-29 00:09",
+ "total": 9,
+ "chapters": 3,
+ "chars": 82
 }

@@ -1,0 +1,26 @@
+{
+ "id": "mengzi",
+ "title": "孟子 · 选读",
+ "total": 12,
+ "chars": 140,
+ "chapters": [
+  {
+   "id": "haoqi",
+   "title": "浩然正气",
+   "subtitle": "四组：养气、大丈夫、苦其心志、忧患安乐",
+   "count": 4
+  },
+  {
+   "id": "renzheng",
+   "title": "推己及人",
+   "subtitle": "四组：人和、多助寡助、老老幼幼、穷达善身",
+   "count": 4
+  },
+  {
+   "id": "yangxin",
+   "title": "养心为学",
+   "subtitle": "四组：寡欲、舍生取义、一暴十寒、恭俭",
+   "count": 4
+  }
+ ]
+}

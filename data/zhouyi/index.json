@@ -1,0 +1,26 @@
+{
+ "id": "zhouyi",
+ "title": "周易 · 选读",
+ "total": 12,
+ "chars": 106,
+ "chapters": [
+  {
+   "id": "qiankun",
+   "title": "乾坤自强",
+   "subtitle": "四组：自强不息、厚德载物、终日乾乾、亢龙有悔",
+   "count": 4
+  },
+  {
+   "id": "bianqian",
+   "title": "谦德变通",
+   "subtitle": "四组：谦谦君子、穷则思变、否极泰来、余庆余殃",
+   "count": 4
+  },
+  {
+   "id": "tongxin",
+   "title": "同心相应",
+   "subtitle": "四组：其利断金、其臭如兰、见善则迁、同声同气",
+   "count": 4
+  }
+ ]
+}
