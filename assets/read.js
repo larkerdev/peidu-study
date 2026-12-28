@@ -5,6 +5,8 @@
   PD.mountHeader("shelf");
 
   let total = 0;
+  // 记下最近打开的书与条目，供导航「在读」页接续
+  try { localStorage.setItem("peidu.last", JSON.stringify({ book, no: parseInt(no, 10) || 1, ts: Date.now() })); } catch (e) {}
 
   const RATES = [0.8, 1.0, 1.2, 1.4];
   let rateIdx = parseInt(localStorage.getItem("peidu.rateIdx") || "1", 10);

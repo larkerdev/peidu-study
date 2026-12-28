@@ -1341,3 +1341,72 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .day { padding: 5px 0; }
   .page-head .desc, .plan-note { color: #444; }
 }
+
+/* ================= 「在读」页 ================= */
+.resume {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 3px double var(--line);
+  background: linear-gradient(180deg, rgba(255, 251, 240, .62), rgba(233, 220, 196, .5));
+  border-radius: 2px;
+}
+.resume .rs-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 9px; }
+.resume .rs-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.resume .rs-name {
+  font-family: var(--font-song);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--ink);
+}
+.resume .rs-tag { font-size: 11.5px; color: var(--red); letter-spacing: .04em; }
+.resume .rs-line {
+  display: block;
+  height: 3px;
+  background: rgba(143, 58, 43, .13);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.resume .rs-line i { display: block; height: 100%; background: var(--red); }
+.resume .rs-meta { font-size: 11px; color: var(--ink-3); letter-spacing: .04em; }
+.resume .rs-go {
+  flex: 0 0 auto;
+  font-family: var(--font-kai);
+  font-size: 14px;
+  color: #fdf4e6;
+  background: var(--red);
+  padding: 9px 12px;
+  border-radius: 2px;
+  letter-spacing: .08em;
+}
+.resume-alt {
+  display: flex;
+  gap: 16px;
+  margin: 10px 0 4px;
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+.resume-alt a { color: var(--ink-3); border-bottom: 1px dotted var(--line-2); }
+.resume-alt a:first-child { color: var(--red); border-bottom-color: rgba(143, 58, 43, .5); }
+
+.chap-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-top: 1px dashed rgba(120, 98, 62, .22);
+}
+.chap-row:first-child { border-top: none; }
+.cr-name { flex: 0 0 auto; width: 62px; font-family: var(--font-kai); font-size: 14px; letter-spacing: .08em; }
+.cr-bar {
+  flex: 1 1 auto;
+  height: 2px;
+  background: rgba(120, 98, 62, .18);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.cr-bar i { display: block; height: 100%; background: var(--gold); }
+.cr-count { flex: 0 0 auto; font-size: 10.5px; color: var(--ink-3); }
+.cr-go { flex: 0 0 auto; font-size: 11.5px; color: var(--red); letter-spacing: .02em; }

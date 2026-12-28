@@ -258,6 +258,7 @@
   const NAV = [
     { key: "home", text: "书房", href: "./index.html", page: "index.html" },
     { key: "shelf", text: "书架", href: "./shelf.html", page: "shelf.html" },
+    { key: "reading", text: "在读", href: "./reading.html", page: "reading.html" },
     { key: "plan", text: "计划", href: "./plan.html", page: "plan.html" },
     { key: "guide", text: "怎么用", href: "./about.html", page: "about.html" },
   ];
