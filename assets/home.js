@@ -46,54 +46,45 @@
         </a>`;
       }).join("");
 
-      // 后续书目按大类分组；每组默认露 4 本，可展开
+      // 书目以「书架」呈现：一类一层，一本一根书脊（竖排书名），点开看详情
       const groups = (meta.groups || []).slice();
       const byGroup = new Map(groups.map((g) => [g.id, []]));
-      planned.forEach((b, i) => {
+      planned.forEach((b) => {
         const key = byGroup.has(b.group) ? b.group : (groups[0] && groups[0].id);
-        if (key && byGroup.has(key)) byGroup.get(key).push({ b, i });
+        if (key && byGroup.has(key)) byGroup.get(key).push(b);
       });
 
-      const TRAIL = { "诵": "诵", "讲": "讲", "听": "听" };
-      const LEVEL = { 1: "易", 2: "中", 3: "难" };
+      const SHELF_H = { 1: 124, 2: 148, 3: 170 };
 
-      $("planned-list").innerHTML = groups.map((g) => {
+      $("shelf-list").innerHTML = groups.map((g) => {
         const list = byGroup.get(g.id) || [];
         if (!list.length) return "";
-        const cards = list.map(({ b, i }, j) => `
-          <div class="book-card planned" ${j >= 4 ? 'data-more="1"' : ""}>
-            <span class="idx-no">${String(i + 2).padStart(2, "0")}</span>
-            <div class="row1"><span class="name">${PD.esc(b.title)}</span></div>
-            <div class="meta">${PD.esc(b.subtitle)}</div>
-            <div class="promise">${PD.esc(b.promise || "")}</div>
-            <div class="chips">
-              ${b.track ? `<span class="c">${TRAIL[b.track] || PD.esc(b.track)}</span>` : ""}
-              ${b.level ? `<span class="c lv">${LEVEL[b.level] || ""}</span>` : ""}
-              ${(b.src || []).map((k) => `<span class="c src">${SRC_NAME[k] || ""}</span>`).join("")}
-            </div>
-          </div>`).join("");
         return `
-          <div class="group" data-group="${g.id}">
-            <div class="group-title">
-              <span class="g-name">${PD.esc(g.title)}</span>
-              <span class="g-note">${PD.esc(g.note || "")}</span>
-              <span class="g-count">${list.length} 本</span>
+          <section class="shelf-block">
+            <div class="shelf-head">
+              <span class="s-name">${PD.esc(g.title)}</span>
+              <span class="s-note">${PD.esc(g.note || "")}</span>
+              <span class="s-count">${list.length}</span>
             </div>
-            <div class="grid-planned">${cards}</div>
-            ${list.length > 4 ? `<button class="more-btn" data-more-btn="${g.id}">展开这 ${list.length} 本 ▾</button>` : ""}
-          </div>`;
+            <div class="shelf g-${g.id}">
+              ${list.map((b) => {
+                const h = SHELF_H[b.level] || SHELF_H[2];
+                const long = b.title.length > 7;
+                return `<button class="spine${long ? " long" : ""}" data-book="${PD.esc(b.id)}" style="height:${h}px">
+                  <span class="sp-txt">${PD.esc(b.title)}</span>
+                </button>`;
+              }).join("")}
+            </div>
+          </section>`;
       }).join("");
 
-      $("planned-list").querySelectorAll("[data-more]").forEach((el) => el.classList.add("hidden"));
-
-      $("planned-list").addEventListener("click", (e) => {
-        const btn = e.target.closest("[data-more-btn]");
-        if (!btn) return;
-        const box = btn.closest(".group");
-        const open = box.dataset.open === "1";
-        box.dataset.open = open ? "0" : "1";
-        box.querySelectorAll("[data-more]").forEach((el) => el.classList.toggle("hidden", open));
-        btn.textContent = open ? `展开这 ${box.querySelectorAll(".book-card").length} 本 ▾` : "收起 ▴";
+      // 书脊详情
+      const byId = new Map(books.map((b) => [b.id, b]));
+      $("shelf-list").addEventListener("click", (e) => {
+        const sp = e.target.closest("[data-book]");
+        if (!sp) return;
+        const b = byId.get(sp.dataset.book);
+        if (b) openBookCard(b);
       });
 
       $("stat-line").textContent =
@@ -101,6 +92,60 @@
     } catch (e) {
       $("live-list").innerHTML = `<div class="empty">内容加载失败。<div class="err-note">${PD.esc(e.message)}<br>如果是双击打开的本地文件，浏览器会拦截读取 JSON，请用本地静态服务（python3 -m http.server）预览，或直接访问线上地址。</div></div>`;
     }
+  }
+
+  /* 书脊点开：一页小卡，说明它讲什么、怎么读 */
+  function openBookCard(b) {
+    let box = document.getElementById("bk-sheet");
+    if (!box) {
+      box = document.createElement("div");
+      box.innerHTML = `<div class="bk-scrim" id="bk-scrim"></div>
+        <div class="bk-sheet" id="bk-sheet" role="dialog" aria-modal="true">
+          <div class="bk-grab"></div>
+          <button class="bk-x" id="bk-x">关闭</button>
+          <div class="bk-body" id="bk-body"></div>
+        </div>`;
+      document.body.appendChild(box);
+      box = document.getElementById("bk-sheet");
+      const close = () => {
+        document.getElementById("bk-scrim").classList.remove("in");
+        box.classList.remove("in");
+        setTimeout(() => {
+          document.getElementById("bk-scrim").hidden = true;
+          box.hidden = true;
+        }, 200);
+        document.body.style.overflow = "";
+      };
+      document.getElementById("bk-scrim").addEventListener("click", close);
+      document.getElementById("bk-x").addEventListener("click", close);
+      box.addEventListener("click", (ev) => { if (ev.target.closest("[data-close]")) close(); });
+    }
+    const LN = { 1: "易", 2: "中", 3: "难" };
+    const TR = { "诵": "出声诵读", "讲": "家长讲", "听": "当故事听" };
+    const online = b.status === "online";
+    document.getElementById("bk-body").innerHTML = `
+      <div class="bk-kicker">${PD.esc(b.subtitle || "")}</div>
+      <h2 class="bk-title">${PD.esc(b.title)}</h2>
+      <div class="bk-meta">${PD.esc(b.era)} · ${PD.esc(b.ageHint)}</div>
+      <p class="bk-intro">${PD.esc(b.intro || "")}</p>
+      <div class="bk-chips">
+        ${b.track ? `<span class="c">${TR[b.track] || b.track}</span>` : ""}
+        ${b.level ? `<span class="c lv">难度 ${LN[b.level] || ""}</span>` : ""}
+        <span class="c">${online ? "已上线" : "待排期"}</span>
+      </div>
+      <div class="bk-foot">
+        ${online
+          ? `<a class="bk-go" href="./book.html?book=${encodeURIComponent(b.id)}">开始读 →</a>`
+          : `<span class="bk-wait">这本还在排队，先读《弟子规》</span>`}
+        <button class="bk-close" data-close>收起</button>
+      </div>`;
+    document.getElementById("bk-scrim").hidden = false;
+    box.hidden = false;
+    document.body.style.overflow = "hidden";
+    requestAnimationFrame(() => {
+      document.getElementById("bk-scrim").classList.add("in");
+      box.classList.add("in");
+    });
   }
 
   init();
