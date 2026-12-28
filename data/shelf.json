@@ -1046,8 +1046,8 @@
  {
   "id": "jinghuayuan",
   "title": "镜花缘 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "清 · 李汝珍",
   "ageHint": "10–12 岁",
@@ -1056,10 +1056,10 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 73,
-  "processedAt": ""
+  "processedAt": "2026-12-29 02:30"
  },
  {
   "id": "fengshen",
