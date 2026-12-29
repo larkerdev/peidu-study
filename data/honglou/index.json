@@ -1,0 +1,14 @@
+{
+ "id": "honglou",
+ "title": "红楼梦 · 选读",
+ "total": 5,
+ "chars": 24,
+ "chapters": [
+  {
+   "id": "rengqing",
+   "title": "荣国府日常",
+   "subtitle": "五条：黛玉进府、宝玉摔玉、刘姥姥进大观园、葬花、学诗",
+   "count": 5
+  }
+ ]
+}

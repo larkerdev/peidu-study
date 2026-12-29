@@ -825,23 +825,23 @@
    "seq": 75,
    "id": "rulinwaishi",
    "title": "儒林外史 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 4,
+   "chapters": 1,
+   "processedAt": "2026-12-29 19:45",
+   "planAt": ""
   },
   {
    "seq": 76,
    "id": "honglou",
    "title": "红楼梦 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 19:47",
+   "planAt": ""
   },
   {
    "seq": 77,
@@ -885,7 +885,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 81,
@@ -896,7 +896,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 82,
@@ -940,7 +940,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 86,
@@ -951,7 +951,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 87,
@@ -1072,7 +1072,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   },
   {
    "seq": 98,
@@ -1083,7 +1083,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "planAt": "2027-01-01 21:40"
   }
  ]
 }

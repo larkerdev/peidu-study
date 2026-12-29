@@ -1,0 +1,43 @@
+{
+ "book": "rulinwaishi",
+ "title": "儒林外史 · 选读",
+ "total": 4,
+ "weeks": 1,
+ "blocks": 4,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "fengren",
+   "chapterTitle": "儒林百态",
+   "chapterSubtitle": "四条：王冕画荷、范进中举、严监临终、功名主线",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

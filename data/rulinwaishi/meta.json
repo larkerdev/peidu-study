@@ -1,8 +1,8 @@
 {
  "id": "rulinwaishi",
  "title": "儒林外史 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 4 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "清 · 吴敬梓",
  "ageHint": "11–12 岁",
@@ -10,5 +10,9 @@
  "promise": "读讽刺与人情",
  "track": "听",
  "level": 3,
- "seq": 75
+ "seq": 75,
+ "processedAt": "2026-12-29 19:45",
+ "total": 4,
+ "chapters": 1,
+ "chars": 22
 }

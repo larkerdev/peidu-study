@@ -1,8 +1,8 @@
 {
  "id": "honglou",
  "title": "红楼梦 · 选读",
- "subtitle": "第六期 · 筹备中",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "清 · 曹雪芹",
  "ageHint": "10–12 岁",
@@ -13,5 +13,9 @@
  "src": [
   "kebiao"
  ],
- "seq": 76
+ "seq": 76,
+ "processedAt": "2026-12-29 19:47",
+ "total": 5,
+ "chapters": 1,
+ "chars": 24
 }

@@ -684,8 +684,8 @@
  {
   "id": "honglou",
   "title": "红楼梦 · 选读",
-  "subtitle": "第六期 · 筹备中",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "清 · 曹雪芹",
   "ageHint": "10–12 岁",
@@ -696,16 +696,16 @@
   "src": [
    "kebiao"
   ],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 76,
-  "processedAt": ""
+  "processedAt": "2026-12-29 19:47"
  },
  {
   "id": "rulinwaishi",
   "title": "儒林外史 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 4 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "清 · 吴敬梓",
   "ageHint": "11–12 岁",
@@ -714,10 +714,10 @@
   "track": "听",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 4,
+  "chapters": 1,
   "seq": 75,
-  "processedAt": ""
+  "processedAt": "2026-12-29 19:45"
  },
  {
   "id": "liaozhai",
