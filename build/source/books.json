@@ -958,8 +958,8 @@
   {
    "id": "shuowen",
    "title": "说文解字 · 部首",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "汉 · 许慎",
    "ageHint": "8–12 岁",
@@ -967,7 +967,8 @@
    "promise": "看字形怎么来的",
    "track": "讲",
    "level": 2,
-   "seq": 80
+   "seq": 80,
+   "processedAt": "2026-12-29 19:58"
   },
   {
    "id": "mengxibitan",
@@ -986,8 +987,8 @@
   {
    "id": "tiangong",
    "title": "天工开物 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "明 · 宋应星",
    "ageHint": "10–12 岁",
@@ -995,13 +996,14 @@
    "promise": "东西是怎么造出来的",
    "track": "听",
    "level": 3,
-   "seq": 81
+   "seq": 81,
+   "processedAt": "2026-12-29 20:00"
   },
   {
    "id": "chajing",
    "title": "茶经 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "唐 · 陆羽",
    "ageHint": "9–12 岁",
@@ -1009,7 +1011,8 @@
    "promise": "一盏茶有多费事",
    "track": "听",
    "level": 2,
-   "seq": 79
+   "seq": 79,
+   "processedAt": "2026-12-29 19:56"
   },
   {
    "id": "xuxiake",

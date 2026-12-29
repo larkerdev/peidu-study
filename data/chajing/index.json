@@ -1,0 +1,14 @@
+{
+ "id": "chajing",
+ "title": "茶经 · 选读",
+ "total": 5,
+ "chars": 51,
+ "chapters": [
+  {
+   "id": "yuan",
+   "title": "茶之本源",
+   "subtitle": "五条：茶为嘉木、生长之地、宜俭德之人、采茶时机、茶性之寒",
+   "count": 5
+  }
+ ]
+}

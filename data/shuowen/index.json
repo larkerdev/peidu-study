@@ -1,0 +1,14 @@
+{
+ "id": "shuowen",
+ "title": "说文解字 · 部首",
+ "total": 5,
+ "chars": 58,
+ "chapters": [
+  {
+   "id": "shizi",
+   "title": "字的起源与六书",
+   "subtitle": "五条：文与字、象形、指事、形声、六书总览",
+   "count": 5
+  }
+ ]
+}

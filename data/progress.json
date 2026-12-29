@@ -869,34 +869,34 @@
    "seq": 79,
    "id": "chajing",
    "title": "茶经 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 19:56",
+   "planAt": ""
   },
   {
    "seq": 80,
    "id": "shuowen",
    "title": "说文解字 · 部首",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 19:58",
+   "planAt": ""
   },
   {
    "seq": 81,
    "id": "tiangong",
    "title": "天工开物 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 20:00",
+   "planAt": ""
   },
   {
    "seq": 82,
@@ -929,7 +929,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 85,
@@ -940,7 +940,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 86,
@@ -951,7 +951,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 87,
@@ -1061,7 +1061,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 97,
@@ -1072,7 +1072,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   },
   {
    "seq": 98,
@@ -1083,7 +1083,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "planAt": "2026-12-31 21:40"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "id": "chajing",
  "title": "茶经 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingwu",
  "era": "唐 · 陆羽",
  "ageHint": "9–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一盏茶有多费事",
  "track": "听",
  "level": 2,
- "seq": 79
+ "seq": 79,
+ "processedAt": "2026-12-29 19:56",
+ "total": 5,
+ "chapters": 1,
+ "chars": 51
 }

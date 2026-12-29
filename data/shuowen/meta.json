@@ -1,8 +1,8 @@
 {
  "id": "shuowen",
  "title": "说文解字 · 部首",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingwu",
  "era": "汉 · 许慎",
  "ageHint": "8–12 岁",
@@ -10,5 +10,9 @@
  "promise": "看字形怎么来的",
  "track": "讲",
  "level": 2,
- "seq": 80
+ "seq": 80,
+ "processedAt": "2026-12-29 19:58",
+ "total": 5,
+ "chapters": 1,
+ "chars": 58
 }
