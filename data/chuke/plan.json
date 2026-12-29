@@ -1,0 +1,49 @@
+{
+ "book": "chuke",
+ "title": "初刻拍案惊奇 · 选读",
+ "total": 5,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shijian",
+   "chapterTitle": "拍案市井",
+   "chapterSubtitle": "五条：转运汉遇巧洞庭红、刘东山夸技顺城门、程元玉店肆代偿钱、乌将军一饭必酬、谢小娥智擒船上盗",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

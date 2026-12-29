@@ -1,0 +1,49 @@
+{
+ "book": "yushi",
+ "title": "喻世明言 · 选读",
+ "total": 5,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shijian",
+   "chapterTitle": "喻世交友",
+   "chapterSubtitle": "五条：羊角哀舍命全交、吴保安弃家赎友、范巨卿鸡黍死生交、陈御史巧勘金钗钿、蒋兴哥重会珍珠衫",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

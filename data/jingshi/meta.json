@@ -1,8 +1,8 @@
 {
  "id": "jingshi",
  "title": "警世通言 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 冯梦龙",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "一段一个劝善故事",
  "track": "听",
  "level": 2,
- "seq": 97
+ "seq": 97,
+ "processedAt": "2026-12-29 21:40",
+ "total": 5,
+ "chapters": 1,
+ "chars": 39
 }

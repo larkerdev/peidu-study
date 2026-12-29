@@ -1459,8 +1459,8 @@
   {
    "id": "chuke",
    "title": "初刻拍案惊奇 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingzhu",
    "era": "明 · 凌濛初",
    "ageHint": "10–12 岁",
@@ -1468,13 +1468,14 @@
    "promise": "一段一个市井故事",
    "track": "听",
    "level": 2,
-   "seq": 94
+   "seq": 94,
+   "processedAt": "2026-12-29 21:40"
   },
   {
    "id": "erke",
    "title": "二刻拍案惊奇 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingzhu",
    "era": "明 · 凌濛初",
    "ageHint": "10–12 岁",
@@ -1482,13 +1483,14 @@
    "promise": "一段一个市井故事",
    "track": "听",
    "level": 2,
-   "seq": 95
+   "seq": 95,
+   "processedAt": "2026-12-29 21:40"
   },
   {
    "id": "yushi",
    "title": "喻世明言 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingzhu",
    "era": "明 · 冯梦龙",
    "ageHint": "10–12 岁",
@@ -1496,13 +1498,14 @@
    "promise": "一段一个劝善故事",
    "track": "听",
    "level": 2,
-   "seq": 96
+   "seq": 96,
+   "processedAt": "2026-12-29 21:40"
   },
   {
    "id": "jingshi",
    "title": "警世通言 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingzhu",
    "era": "明 · 冯梦龙",
    "ageHint": "10–12 岁",
@@ -1510,13 +1513,14 @@
    "promise": "一段一个劝善故事",
    "track": "听",
    "level": 2,
-   "seq": 97
+   "seq": 97,
+   "processedAt": "2026-12-29 21:40"
   },
   {
    "id": "xingshi",
    "title": "醒世恒言 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingzhu",
    "era": "明 · 冯梦龙",
    "ageHint": "10–12 岁",
@@ -1524,7 +1528,8 @@
    "promise": "一段一个劝善故事",
    "track": "听",
    "level": 2,
-   "seq": 98
+   "seq": 98,
+   "processedAt": "2026-12-29 21:40"
   }
  ],
  "groups": [

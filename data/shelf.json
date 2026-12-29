@@ -1718,8 +1718,8 @@
  {
   "id": "chuke",
   "title": "初刻拍案惊奇 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 凌濛初",
   "ageHint": "10–12 岁",
@@ -1728,16 +1728,16 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 94,
-  "processedAt": ""
+  "processedAt": "2026-12-29 21:40"
  },
  {
   "id": "erke",
   "title": "二刻拍案惊奇 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 凌濛初",
   "ageHint": "10–12 岁",
@@ -1746,16 +1746,16 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 95,
-  "processedAt": ""
+  "processedAt": "2026-12-29 21:40"
  },
  {
   "id": "yushi",
   "title": "喻世明言 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 冯梦龙",
   "ageHint": "10–12 岁",
@@ -1764,16 +1764,16 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 96,
-  "processedAt": ""
+  "processedAt": "2026-12-29 21:40"
  },
  {
   "id": "jingshi",
   "title": "警世通言 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 冯梦龙",
   "ageHint": "10–12 岁",
@@ -1782,16 +1782,16 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 97,
-  "processedAt": ""
+  "processedAt": "2026-12-29 21:40"
  },
  {
   "id": "xingshi",
   "title": "醒世恒言 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingzhu",
   "era": "明 · 冯梦龙",
   "ageHint": "10–12 岁",
@@ -1800,9 +1800,9 @@
   "track": "听",
   "level": 2,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 98,
-  "processedAt": ""
+  "processedAt": "2026-12-29 21:40"
  }
 ]
