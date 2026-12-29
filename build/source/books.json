@@ -974,8 +974,8 @@
   {
    "id": "mengxibitan",
    "title": "梦溪笔谈 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "宋 · 沈括",
    "ageHint": "10–12 岁",
@@ -983,7 +983,8 @@
    "promise": "古人怎么想问题",
    "track": "听",
    "level": 3,
-   "seq": 85
+   "seq": 85,
+   "processedAt": "2026-12-29 20:34"
   },
   {
    "id": "tiangong",
@@ -1202,8 +1203,8 @@
   {
    "id": "bencao",
    "title": "本草纲目 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "明 · 李时珍",
    "ageHint": "10–12 岁",
@@ -1211,13 +1212,14 @@
    "promise": "古人怎么记草木",
    "track": "听",
    "level": 3,
-   "seq": 84
+   "seq": 84,
+   "processedAt": "2026-12-29 20:31"
   },
   {
    "id": "qiminyaoshu",
    "title": "齐民要术 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 5 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "北魏 · 贾思勰",
    "ageHint": "11–12 岁",
@@ -1225,7 +1227,8 @@
    "promise": "古代生活百科",
    "track": "听",
    "level": 3,
-   "seq": 86
+   "seq": 86,
+   "processedAt": "2026-12-29 21:34"
   },
   {
    "id": "yanshijiaxun",

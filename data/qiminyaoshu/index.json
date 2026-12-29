@@ -1,0 +1,14 @@
+{
+ "id": "qiminyaoshu",
+ "title": "齐民要术 · 选读",
+ "total": 5,
+ "chars": 64,
+ "chapters": [
+  {
+   "id": "nongshi",
+   "title": "耕农与资生",
+   "subtitle": "五条：食为政首、农书体例、耕田燥湿、美田绿肥、种谷时节",
+   "count": 5
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "bencao",
+ "title": "本草纲目 · 选读",
+ "total": 5,
+ "chars": 60,
+ "chapters": [
+  {
+   "id": "yaowu",
+   "title": "本草与名物",
+   "subtitle": "五条：纲目体例、十六部分类、水为万化之源、草木谷菜果、稿凡三易",
+   "count": 5
+  }
+ ]
+}

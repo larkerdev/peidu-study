@@ -924,34 +924,34 @@
    "seq": 84,
    "id": "bencao",
    "title": "本草纲目 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 20:31",
+   "planAt": ""
   },
   {
    "seq": 85,
    "id": "mengxibitan",
    "title": "梦溪笔谈 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 20:34",
+   "planAt": ""
   },
   {
    "seq": 86,
    "id": "qiminyaoshu",
    "title": "齐民要术 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 21:34",
+   "planAt": ""
   },
   {
    "seq": 87,
@@ -1061,7 +1061,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 97,
@@ -1072,7 +1072,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 98,
@@ -1083,7 +1083,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "id": "mengxibitan",
  "title": "梦溪笔谈 · 选读",
- "subtitle": "待排期",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingwu",
  "era": "宋 · 沈括",
  "ageHint": "10–12 岁",
@@ -10,5 +10,9 @@
  "promise": "古人怎么想问题",
  "track": "听",
  "level": 3,
- "seq": 85
+ "seq": 85,
+ "processedAt": "2026-12-29 20:34",
+ "total": 5,
+ "chapters": 1,
+ "chars": 52
 }

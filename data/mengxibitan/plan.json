@@ -1,0 +1,49 @@
+{
+ "book": "mengxibitan",
+ "title": "梦溪笔谈 · 选读",
+ "total": 5,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "keji",
+   "chapterTitle": "笔谈与技艺",
+   "chapterSubtitle": "五条：笔记体例、活字印刷、指南针磁偏角、石油命名、技艺器用诸门",
+   "count": 5,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}
