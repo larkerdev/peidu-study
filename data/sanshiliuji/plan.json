@@ -1,0 +1,49 @@
+{
+ "book": "sanshiliuji",
+ "title": "三十六计",
+ "total": 6,
+ "weeks": 1,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jice",
+   "chapterTitle": "常用计策",
+   "chapterSubtitle": "六条：瞒天过海、借刀杀人、以逸待劳、声东击西、隔岸观火、走为上计",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

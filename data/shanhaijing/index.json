@@ -1,0 +1,14 @@
+{
+ "id": "shanhaijing",
+ "title": "山海经 · 选读",
+ "total": 4,
+ "chars": 36,
+ "chapters": [
+  {
+   "id": "shenhua",
+   "title": "山海神话",
+   "subtitle": "四条：精卫填海、夸父逐日、刑天舞干戚、博物概说",
+   "count": 4
+  }
+ ]
+}

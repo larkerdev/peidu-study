@@ -1,0 +1,14 @@
+{
+ "id": "sanshiliuji",
+ "title": "三十六计",
+ "total": 6,
+ "chars": 24,
+ "chapters": [
+  {
+   "id": "jice",
+   "title": "常用计策",
+   "subtitle": "六条：瞒天过海、借刀杀人、以逸待劳、声东击西、隔岸观火、走为上计",
+   "count": 6
+  }
+ ]
+}

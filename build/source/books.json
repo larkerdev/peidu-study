@@ -1167,8 +1167,8 @@
   {
    "id": "shanhaijing",
    "title": "山海经 · 选读",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 4 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "先秦 · 佚名",
    "ageHint": "8–12 岁",
@@ -1176,13 +1176,14 @@
    "promise": "读的是想象力",
    "track": "听",
    "level": 2,
-   "seq": 78
+   "seq": 78,
+   "processedAt": "2026-12-29 19:53"
   },
   {
    "id": "sanshiliuji",
    "title": "三十六计",
-   "subtitle": "待排期",
-   "status": "planned",
+   "subtitle": "精选 6 条 · 已上线",
+   "status": "online",
    "group": "mingwu",
    "era": "明清 · 佚名",
    "ageHint": "10–12 岁",
@@ -1190,7 +1191,8 @@
    "promise": "讲怎么想对策",
    "track": "讲",
    "level": 2,
-   "seq": 77
+   "seq": 77,
+   "processedAt": "2026-12-29 19:53"
   },
   {
    "id": "bencao",
