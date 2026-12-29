@@ -1,0 +1,14 @@
+{
+ "id": "erya",
+ "title": "尔雅 · 选读",
+ "total": 5,
+ "chars": 34,
+ "chapters": [
+  {
+   "id": "xungu",
+   "title": "训诂与名物",
+   "subtitle": "五条：书名释义、释诂体例、往也、名物诸篇、鸟兽草木",
+   "count": 5
+  }
+ ]
+}

@@ -1100,8 +1100,8 @@
  {
   "id": "erya",
   "title": "尔雅 · 选读",
-  "subtitle": "待排期",
-  "status": "planned",
+  "subtitle": "精选 5 条 · 已上线",
+  "status": "online",
   "group": "mingwu",
   "era": "战国至汉 · 佚名",
   "ageHint": "10–12 岁",
@@ -1110,10 +1110,10 @@
   "track": "讲",
   "level": 3,
   "src": [],
-  "total": 0,
-  "chapters": 0,
+  "total": 5,
+  "chapters": 1,
   "seq": 82,
-  "processedAt": ""
+  "processedAt": "2026-12-29 20:05"
  },
  {
   "id": "shuowen",

@@ -902,12 +902,12 @@
    "seq": 82,
    "id": "erya",
    "title": "尔雅 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 5,
+   "chapters": 1,
+   "processedAt": "2026-12-29 20:05",
+   "planAt": ""
   },
   {
    "seq": 83,
@@ -1039,7 +1039,7 @@
    "total": 0,
    "chapters": 0,
    "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "planAt": "2026-12-30 21:40"
   },
   {
    "seq": 95,
