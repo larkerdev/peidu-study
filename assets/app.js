@@ -50,7 +50,7 @@
 
   /* ---------- 阅读设置（字体 / 字号 / 自动连播 / 定时停止） ---------- */
   const PREFS_KEY = "peidu.prefs";
-  const DEFAULT_PREFS = { font: "kai", size: "m", autoNext: true, sleepMin: 0, pinyin: true };
+  const DEFAULT_PREFS = { font: "kai", size: "m", autoNext: true, sleepMin: 0, pinyin: true, theme: "paper" };
 
   function getPrefs() {
     let saved = {};
@@ -71,6 +71,7 @@
     document.documentElement.dataset.font = p.font;
     document.documentElement.dataset.size = p.size;
     document.documentElement.dataset.py = p.pinyin ? "on" : "off";
+    document.documentElement.dataset.theme = p.theme || "paper";
   }
 
   const FONT_OPTIONS = [
@@ -89,6 +90,11 @@
     { val: "3", text: "3 分钟" },
     { val: "5", text: "5 分钟" },
     { val: "10", text: "10 分钟" },
+  ];
+  const THEME_OPTIONS = [
+    { val: "paper", text: "宣纸" },
+    { val: "soft", text: "米白" },
+    { val: "dark", text: "墨色" },
   ];
 
   function mountSettings() {
@@ -112,6 +118,12 @@
           <div class="set-label">字号<small>原文与正文的大小</small></div>
           <div class="seg" data-group="size">
             ${SIZE_OPTIONS.map((o) => `<button data-val="${o.val}">${o.text}</button>`).join("")}
+          </div>
+        </div>
+        <div class="set-row">
+          <div class="set-label">主题<small>全站配色，只存在这台设备</small></div>
+          <div class="seg" data-group="theme">
+            ${THEME_OPTIONS.map((o) => `<button data-val="${o.val}">${o.text}</button>`).join("")}
           </div>
         </div>
         <div class="set-row">
@@ -164,6 +176,7 @@
         const val = btn.dataset.val;
         if (group === "font") savePrefs({ font: val });
         else if (group === "size") savePrefs({ size: val });
+        else if (group === "theme") savePrefs({ theme: val });
         else if (group === "sleep") savePrefs({ sleepMin: parseInt(val, 10) || 0 });
       });
     });
@@ -197,6 +210,9 @@
     });
     document.querySelectorAll('.seg[data-group="size"] button').forEach((b) => {
       b.classList.toggle("on", b.dataset.val === prefs.size);
+    });
+    document.querySelectorAll('.seg[data-group="theme"] button').forEach((b) => {
+      b.classList.toggle("on", b.dataset.val === (prefs.theme || "paper"));
     });
     document.querySelectorAll('.seg[data-group="sleep"] button').forEach((b) => {
       b.classList.toggle("on", parseInt(b.dataset.val, 10) === prefs.sleepMin);
