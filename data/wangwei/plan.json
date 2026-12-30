@@ -1,0 +1,97 @@
+{
+ "book": "wangwei",
+ "title": "王维诗选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "youshan",
+   "chapterTitle": "幽林独坐",
+   "chapterSubtitle": "四首：鹿柴、竹里馆、鸟鸣涧、辛夷坞",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "tianyuan",
+   "chapterTitle": "田园秋暝",
+   "chapterSubtitle": "三首：山居秋暝、终南别业、相思",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "songbie",
+   "chapterTitle": "送别忆亲",
+   "chapterSubtitle": "三首：送别、送元二使安西、九月九日忆山东兄弟",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

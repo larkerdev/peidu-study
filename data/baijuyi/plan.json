@@ -1,0 +1,97 @@
+{
+ "book": "baijuyi",
+ "title": "白居易诗选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "caomu",
+   "chapterTitle": "草木风物",
+   "chapterSubtitle": "三首：赋得古原草送别、大林寺桃花、遗爱寺",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "hujiang",
+   "chapterTitle": "湖江晚春",
+   "chapterSubtitle": "三首：暮江吟、忆江南、钱塘湖春行",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "tongqu",
+   "chapterTitle": "童趣家常",
+   "chapterSubtitle": "四首：池上、夜雪、问刘十九、鸟",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

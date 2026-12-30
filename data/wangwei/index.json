@@ -1,0 +1,26 @@
+{
+ "id": "wangwei",
+ "title": "王维诗选",
+ "total": 10,
+ "chars": 256,
+ "chapters": [
+  {
+   "id": "youshan",
+   "title": "幽林独坐",
+   "subtitle": "四首：鹿柴、竹里馆、鸟鸣涧、辛夷坞",
+   "count": 4
+  },
+  {
+   "id": "tianyuan",
+   "title": "田园秋暝",
+   "subtitle": "三首：山居秋暝、终南别业、相思",
+   "count": 3
+  },
+  {
+   "id": "songbie",
+   "title": "送别忆亲",
+   "subtitle": "三首：送别、送元二使安西、九月九日忆山东兄弟",
+   "count": 3
+  }
+ ]
+}

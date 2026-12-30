@@ -1,0 +1,26 @@
+{
+ "id": "shanshui",
+ "title": "山水田园诗选",
+ "total": 10,
+ "chars": 288,
+ "chapters": [
+  {
+   "id": "jiangjing",
+   "title": "春晨江景",
+   "subtitle": "三首：春晓、宿建德江、滁州西涧",
+   "count": 3
+  },
+  {
+   "id": "chanlin",
+   "title": "幽林禅院",
+   "subtitle": "三首：题破山寺后禅院、寻隐者不遇、秋夜寄邱员外",
+   "count": 3
+  },
+  {
+   "id": "tianzhuang",
+   "title": "田庄湖山",
+   "subtitle": "四首：过故人庄、野望、望洞庭湖赠张丞相、江雪",
+   "count": 4
+  }
+ ]
+}

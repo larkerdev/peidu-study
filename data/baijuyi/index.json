@@ -1,0 +1,26 @@
+{
+ "id": "baijuyi",
+ "title": "白居易诗选",
+ "total": 10,
+ "chars": 287,
+ "chapters": [
+  {
+   "id": "caomu",
+   "title": "草木风物",
+   "subtitle": "三首：赋得古原草送别、大林寺桃花、遗爱寺",
+   "count": 3
+  },
+  {
+   "id": "hujiang",
+   "title": "湖江晚春",
+   "subtitle": "三首：暮江吟、忆江南、钱塘湖春行",
+   "count": 3
+  },
+  {
+   "id": "tongqu",
+   "title": "童趣家常",
+   "subtitle": "四首：池上、夜雪、问刘十九、鸟",
+   "count": 4
+  }
+ ]
+}

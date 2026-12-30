@@ -1,17 +1,19 @@
 {
  "id": "baijuyi",
  "title": "白居易诗选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 白居易",
  "ageHint": "6–10 岁",
- "intro": "语言浅白，多是贴近生活与民间的诗篇，孩子容易跟得上。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "语言浅白，写草木湖山、童趣家常，孩子容易跟得上，也常带着爱惜生灵的心意。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 1,
  "src": [],
- "seq": 100
+ "seq": 100,
+ "processedAt": "2026-12-30 21:43",
+ "total": 10,
+ "chapters": 3,
+ "chars": 287
 }

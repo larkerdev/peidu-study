@@ -1,0 +1,14 @@
+{
+ "id": "minjian",
+ "title": "民间传说辑",
+ "total": 4,
+ "chars": 31,
+ "chapters": [
+  {
+   "id": "sida",
+   "title": "四大传说",
+   "subtitle": "四条：白蛇传、梁山伯与祝英台、孟姜女、牛郎织女",
+   "count": 4
+  }
+ ]
+}

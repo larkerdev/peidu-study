@@ -1,0 +1,97 @@
+{
+ "book": "shanshui",
+ "title": "山水田园诗选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jiangjing",
+   "chapterTitle": "春晨江景",
+   "chapterSubtitle": "三首：春晓、宿建德江、滁州西涧",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "chanlin",
+   "chapterTitle": "幽林禅院",
+   "chapterSubtitle": "三首：题破山寺后禅院、寻隐者不遇、秋夜寄邱员外",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "tianzhuang",
+   "chapterTitle": "田庄湖山",
+   "chapterSubtitle": "四首：过故人庄、野望、望洞庭湖赠张丞相、江雪",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

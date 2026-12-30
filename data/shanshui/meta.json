@@ -1,17 +1,19 @@
 {
  "id": "shanshui",
  "title": "山水田园诗选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 孟浩然等",
  "ageHint": "7–11 岁",
- "intro": "孟浩然、韦应物等山水田园名篇，与王维合看一组。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "孟浩然、韦应物等山水田园名篇，合读江村、幽林、禅院与田庄湖山。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 1,
  "src": [],
- "seq": 102
+ "seq": 102,
+ "processedAt": "2026-12-30 21:43",
+ "total": 10,
+ "chapters": 3,
+ "chars": 288
 }

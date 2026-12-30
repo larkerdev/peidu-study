@@ -1,17 +1,19 @@
 {
  "id": "wangwei",
  "title": "王维诗选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 王维",
  "ageHint": "7–12 岁",
- "intro": "山水田园诗，诗里有画，适合安静下来慢慢读、读出声。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "山水田园诗，诗里有画：幽林独坐、田园秋暝、送别忆亲，适合安静下来慢慢读、读出声。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 1,
  "src": [],
- "seq": 99
+ "seq": 99,
+ "processedAt": "2026-12-30 21:43",
+ "total": 10,
+ "chapters": 3,
+ "chars": 256
 }

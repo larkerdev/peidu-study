@@ -1,17 +1,19 @@
 {
  "id": "dumu",
  "title": "杜牧诗选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 10 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 杜牧",
  "ageHint": "8–12 岁",
- "intro": "七绝清新俊爽，咏史与写景都有名篇，适合短章吟诵。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "七绝清新俊爽：写景纪游、咏史怀古、寄怀送别，短章吟诵，认识借古喻今的写法。",
+ "promise": "精选 10 首，一晚一首",
  "track": "诵",
  "level": 1,
  "src": [],
- "seq": 101
+ "seq": 101,
+ "processedAt": "2026-12-30 21:43",
+ "total": 10,
+ "chapters": 3,
+ "chars": 280
 }

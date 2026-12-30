@@ -5,7 +5,7 @@
   "tz": "Asia/Shanghai",
   "note": "每天 21:40 处理一批，每批 5 本，按清单顺序；预计时间为估算，实际以上线为准。"
  },
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "seq": 1,
@@ -1089,56 +1089,56 @@
    "seq": 99,
    "id": "wangwei",
    "title": "王维诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-30 21:43",
+   "planAt": ""
   },
   {
    "seq": 100,
    "id": "baijuyi",
    "title": "白居易诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-30 21:43",
+   "planAt": ""
   },
   {
    "seq": 101,
    "id": "dumu",
    "title": "杜牧诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-30 21:43",
+   "planAt": ""
   },
   {
    "seq": 102,
    "id": "shanshui",
    "title": "山水田园诗选",
-   "status": "planned",
+   "status": "online",
    "group": "shiwen",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 10,
+   "chapters": 3,
+   "processedAt": "2026-12-30 21:43",
+   "planAt": ""
   },
   {
    "seq": 103,
    "id": "minjian",
    "title": "民间传说辑",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-30 21:40"
+   "total": 4,
+   "chapters": 1,
+   "processedAt": "2026-12-30 21:43",
+   "planAt": ""
   },
   {
    "seq": 104,

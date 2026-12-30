@@ -1,0 +1,97 @@
+{
+ "book": "dumu",
+ "title": "杜牧诗选",
+ "total": 10,
+ "weeks": 3,
+ "blocks": 10,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jiyou",
+   "chapterTitle": "写景纪游",
+   "chapterSubtitle": "四首：山行、清明、江南春、秋夕",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "yongshi",
+   "chapterTitle": "咏史怀古",
+   "chapterSubtitle": "三首：赤壁、泊秦淮、过华清宫",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "songbie",
+   "chapterTitle": "寄怀送别",
+   "chapterSubtitle": "三首：寄扬州韩绰判官、赠别（二首）",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 10,
+     "to": 10,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "dumu",
+ "title": "杜牧诗选",
+ "total": 10,
+ "chars": 280,
+ "chapters": [
+  {
+   "id": "jiyou",
+   "title": "写景纪游",
+   "subtitle": "四首：山行、清明、江南春、秋夕",
+   "count": 4
+  },
+  {
+   "id": "yongshi",
+   "title": "咏史怀古",
+   "subtitle": "三首：赤壁、泊秦淮、过华清宫",
+   "count": 3
+  },
+  {
+   "id": "songbie",
+   "title": "寄怀送别",
+   "subtitle": "三首：寄扬州韩绰判官、赠别（二首）",
+   "count": 3
+  }
+ ]
+}

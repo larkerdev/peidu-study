@@ -1,0 +1,43 @@
+{
+ "book": "minjian",
+ "title": "民间传说辑",
+ "total": 4,
+ "weeks": 1,
+ "blocks": 4,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "sida",
+   "chapterTitle": "四大传说",
+   "chapterSubtitle": "四条：白蛇传、梁山伯与祝英台、孟姜女、牛郎织女",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}
