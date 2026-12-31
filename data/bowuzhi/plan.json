@@ -1,0 +1,43 @@
+{
+ "book": "bowuzhi",
+ "title": "博物志",
+ "total": 4,
+ "weeks": 1,
+ "blocks": 4,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yichuan",
+   "chapterTitle": "异闻名物",
+   "chapterSubtitle": "张华《博物志》选录四则：天河浮槎、织女牵牛、琥珀拾芥、鲛人泣珠",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

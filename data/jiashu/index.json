@@ -1,0 +1,20 @@
+{
+ "id": "jiashu",
+ "title": "家书名篇辑",
+ "total": 9,
+ "chars": 121,
+ "chapters": [
+  {
+   "id": "jiezi",
+   "title": "诫子书",
+   "subtitle": "诸葛亮《诫子书》六条：修身、明志、为学、励志、惜时",
+   "count": 6
+  },
+  {
+   "id": "xunjian",
+   "title": "训俭示康",
+   "subtitle": "司马光《训俭示康》三条：节俭、寡欲、直道而行",
+   "count": 3
+  }
+ ]
+}

@@ -1,17 +1,18 @@
 {
  "id": "bowuzhi",
  "title": "博物志",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 4 条 · 已上线",
+ "status": "online",
  "group": "mingwu",
  "era": "晋 · 张华",
  "ageHint": "9–12 岁",
- "intro": "张华辑录的奇物异闻与博物知识，长见识，以短条为主。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "张华辑录的奇物异闻与博物短条：天河浮槎、鲛人泣珠、琥珀拾芥，长见识。",
+ "promise": "选录 4 条，一晚一条",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 106
+ "seq": 106,
+ "processedAt": "2026-12-31 12:50",
+ "total": 4,
+ "chapters": 1,
+ "chars": 96
 }

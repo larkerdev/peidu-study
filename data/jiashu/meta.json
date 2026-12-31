@@ -1,17 +1,18 @@
 {
  "id": "jiashu",
  "title": "家书名篇辑",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 9 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "三国蜀 · 诸葛亮 / 宋 · 司马光",
  "ageHint": "8–12 岁",
- "intro": "诸葛亮《诫子书》、司马光《训俭示康》等短篇家训，名句集中。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "诸葛亮《诫子书》与司马光《训俭示康》名篇：修身明志、节俭惜时，名句集中。",
+ "promise": "精选 9 条，一晚一则",
  "track": "讲",
  "level": 1,
- "src": [],
- "seq": 104
+ "seq": 104,
+ "processedAt": "2026-12-31 12:50",
+ "total": 9,
+ "chapters": 2,
+ "chars": 121
 }

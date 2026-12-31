@@ -1,0 +1,20 @@
+{
+ "id": "guanzi",
+ "title": "管子 · 选读",
+ "total": 6,
+ "chars": 137,
+ "chapters": [
+  {
+   "id": "minzhi",
+   "title": "牧民治国",
+   "subtitle": "《管子》四条：仓廪知礼、四维立国、顺民心、海不辞水",
+   "count": 4
+  },
+  {
+   "id": "shuren",
+   "title": "人才修身",
+   "subtitle": "两条：十年树木百年树人、毋忘在莒",
+   "count": 2
+  }
+ ]
+}

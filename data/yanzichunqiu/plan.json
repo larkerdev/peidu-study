@@ -1,0 +1,85 @@
+{
+ "book": "yanzichunqiu",
+ "title": "晏子春秋",
+ "total": 8,
+ "weeks": 3,
+ "blocks": 8,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shichu",
+   "chapterTitle": "使楚应对",
+   "chapterSubtitle": "三则：狗门不入、齐不乏人、橘生淮北",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "jianjing",
+   "chapterTitle": "进谏爱民",
+   "chapterSubtitle": "两则：踊贵屦贱、辞新居而不扰民",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "pinge",
+   "chapterTitle": "品格故事",
+   "chapterSubtitle": "三则：御者改过、二桃三士、食不重肉",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

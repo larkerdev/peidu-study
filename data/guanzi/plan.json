@@ -1,0 +1,64 @@
+{
+ "book": "guanzi",
+ "title": "管子 · 选读",
+ "total": 6,
+ "weeks": 2,
+ "blocks": 6,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "minzhi",
+   "chapterTitle": "牧民治国",
+   "chapterSubtitle": "《管子》四条：仓廪知礼、四维立国、顺民心、海不辞水",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "shuren",
+   "chapterTitle": "人才修身",
+   "chapterSubtitle": "两条：十年树木百年树人、毋忘在莒",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

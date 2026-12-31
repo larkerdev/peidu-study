@@ -5,7 +5,7 @@
   "tz": "Asia/Shanghai",
   "note": "每天 21:40 处理一批，每批 5 本，按清单顺序；预计时间为估算，实际以上线为准。"
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "seq": 1,
@@ -1144,56 +1144,56 @@
    "seq": 104,
    "id": "jiashu",
    "title": "家书名篇辑",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 9,
+   "chapters": 2,
+   "processedAt": "2026-12-31 12:50",
+   "planAt": ""
   },
   {
    "seq": 105,
    "id": "yanzichunqiu",
    "title": "晏子春秋",
-   "status": "planned",
+   "status": "online",
    "group": "zhuzi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 8,
+   "chapters": 3,
+   "processedAt": "2026-12-31 12:50",
+   "planAt": ""
   },
   {
    "seq": 106,
    "id": "bowuzhi",
    "title": "博物志",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 4,
+   "chapters": 1,
+   "processedAt": "2026-12-31 12:50",
+   "planAt": ""
   },
   {
    "seq": 107,
    "id": "lvshi",
    "title": "吕氏春秋",
-   "status": "planned",
+   "status": "online",
    "group": "zhuzi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 8,
+   "chapters": 3,
+   "processedAt": "2026-12-31 12:50",
+   "planAt": ""
   },
   {
    "seq": 108,
    "id": "guanzi",
    "title": "管子 · 选读",
-   "status": "planned",
+   "status": "online",
    "group": "zhuzi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2026-12-31 21:40"
+   "total": 6,
+   "chapters": 2,
+   "processedAt": "2026-12-31 12:50",
+   "planAt": ""
   },
   {
    "seq": 109,

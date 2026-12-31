@@ -1,0 +1,14 @@
+{
+ "id": "bowuzhi",
+ "title": "博物志",
+ "total": 4,
+ "chars": 96,
+ "chapters": [
+  {
+   "id": "yichuan",
+   "title": "异闻名物",
+   "subtitle": "张华《博物志》选录四则：天河浮槎、织女牵牛、琥珀拾芥、鲛人泣珠",
+   "count": 4
+  }
+ ]
+}

@@ -1,17 +1,18 @@
 {
  "id": "guanzi",
  "title": "管子 · 选读",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 6 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "春秋 · 管仲",
  "ageHint": "10–12 岁",
- "intro": "选治国、理财、修身相关名句，认识早期政治家的思路。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "管子治国、民生、人才与修身名句：仓廪知礼、四维立国、十年树木百年树人。",
+ "promise": "选录 6 条，一晚一条",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 108
+ "seq": 108,
+ "processedAt": "2026-12-31 12:50",
+ "total": 6,
+ "chapters": 2,
+ "chars": 137
 }

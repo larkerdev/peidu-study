@@ -1,0 +1,26 @@
+{
+ "id": "yanzichunqiu",
+ "title": "晏子春秋",
+ "total": 8,
+ "chars": 226,
+ "chapters": [
+  {
+   "id": "shichu",
+   "title": "使楚应对",
+   "subtitle": "三则：狗门不入、齐不乏人、橘生淮北",
+   "count": 3
+  },
+  {
+   "id": "jianjing",
+   "title": "进谏爱民",
+   "subtitle": "两则：踊贵屦贱、辞新居而不扰民",
+   "count": 2
+  },
+  {
+   "id": "pinge",
+   "title": "品格故事",
+   "subtitle": "三则：御者改过、二桃三士、食不重肉",
+   "count": 3
+  }
+ ]
+}

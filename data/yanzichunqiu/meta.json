@@ -1,17 +1,18 @@
 {
  "id": "yanzichunqiu",
  "title": "晏子春秋",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 8 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "春秋 · 晏婴",
  "ageHint": "9–12 岁",
- "intro": "晏子出使、进谏的小故事，人物机敏正直，适合当故事听。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "晏子出使、进谏与处世小故事，人物机敏正直，体恤百姓、为官俭朴，适合当故事听。",
+ "promise": "精选 8 条，一晚一则",
  "track": "听",
  "level": 2,
- "src": [],
- "seq": 105
+ "seq": 105,
+ "processedAt": "2026-12-31 12:50",
+ "total": 8,
+ "chapters": 3,
+ "chars": 226
 }

@@ -1,0 +1,76 @@
+{
+ "book": "jiashu",
+ "title": "家书名篇辑",
+ "total": 9,
+ "weeks": 2,
+ "blocks": 8,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jiezi",
+   "chapterTitle": "诫子书",
+   "chapterSubtitle": "诸葛亮《诫子书》六条：修身、明志、为学、励志、惜时",
+   "count": 6,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 2,
+     "n": 2
+    },
+    {
+     "day": 2,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 5,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "xunjian",
+   "chapterTitle": "训俭示康",
+   "chapterSubtitle": "司马光《训俭示康》三条：节俭、寡欲、直道而行",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 9,
+     "to": 9,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}
