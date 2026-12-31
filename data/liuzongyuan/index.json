@@ -1,0 +1,26 @@
+{
+ "id": "liuzongyuan",
+ "title": "柳宗元文选",
+ "total": 6,
+ "chars": 371,
+ "chapters": [
+  {
+   "id": "yuyan",
+   "title": "三戒寓言",
+   "subtitle": "四则：黔之驴、临江之麋、永某氏之鼠、蝜蝂传",
+   "count": 4
+  },
+  {
+   "id": "shan shui",
+   "title": "山水小记",
+   "subtitle": "一篇：小石潭记（节选）",
+   "count": 1
+  },
+  {
+   "id": "zawen",
+   "title": "杂文讽世",
+   "subtitle": "一篇：捕蛇者说（节选）",
+   "count": 1
+  }
+ ]
+}

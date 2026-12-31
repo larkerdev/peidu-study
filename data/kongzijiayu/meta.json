@@ -1,17 +1,18 @@
 {
  "id": "kongzijiayu",
  "title": "孔子家语",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 5 条 · 已上线",
+ "status": "online",
  "group": "jingdian",
  "era": "三国魏 · 王肃辑",
  "ageHint": "9–12 岁",
- "intro": "记孔子及弟子言行事迹，可与《论语》对照着读。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "记孔子及弟子言行轶事：欹器持满、三恕、良药苦口，可与《论语》对照读。",
+ "promise": "选录 5 条，一晚一则",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 110
+ "seq": 110,
+ "processedAt": "2026-12-31 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 183
 }

@@ -1,17 +1,18 @@
 {
  "id": "luyou",
  "title": "陆游诗选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 8 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "宋 · 陆游",
  "ageHint": "9–12 岁",
- "intro": "爱国与田园相间，《示儿》《游山西村》一类名篇，情感真挚。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "陆游爱国诗篇、村居即景与读书咏物：示儿、游山西村、冬夜读书示子聿、咏梅。",
+ "promise": "精选 8 首，一晚一首",
  "track": "诵",
  "level": 2,
- "src": [],
- "seq": 111
+ "seq": 111,
+ "processedAt": "2026-12-31 21:40",
+ "total": 8,
+ "chapters": 3,
+ "chars": 240
 }

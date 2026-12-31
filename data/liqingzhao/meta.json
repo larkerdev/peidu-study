@@ -1,17 +1,18 @@
 {
  "id": "liqingzhao",
  "title": "李清照词选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 6 首 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "宋 · 李清照",
  "ageHint": "10–12 岁",
- "intro": "婉约词代表，选浅近易懂的名篇读文辞与情致。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "李清照婉约词：郊游惜春、咏史抒怀与离愁秋思，文辞浅近、情致细腻。",
+ "promise": "精选 6 首，一晚一首",
  "track": "诵",
  "level": 2,
- "src": [],
- "seq": 112
+ "seq": 112,
+ "processedAt": "2026-12-31 21:40",
+ "total": 6,
+ "chapters": 3,
+ "chars": 232
 }

@@ -1,0 +1,20 @@
+{
+ "id": "kongzijiayu",
+ "title": "孔子家语",
+ "total": 5,
+ "chars": 183,
+ "chapters": [
+  {
+   "id": "guanqi",
+   "title": "观器持满",
+   "subtitle": "两则：欹器之戒、持满之道",
+   "count": 2
+  },
+  {
+   "id": "chushi",
+   "title": "处世为学",
+   "subtitle": "三则：君子三恕、良药苦口、陈蔡弦歌",
+   "count": 3
+  }
+ ]
+}

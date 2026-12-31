@@ -1,0 +1,20 @@
+{
+ "id": "shuoyuan",
+ "title": "说苑",
+ "total": 6,
+ "chars": 215,
+ "chapters": [
+  {
+   "id": "jinjian",
+   "title": "进谏与民本",
+   "subtitle": "三则：螳螂捕蝉、以百姓为天、祸福在己",
+   "count": 3
+  },
+  {
+   "id": "jiaoyou",
+   "title": "交友与为学",
+   "subtitle": "三则：芝兰之室、不羞学问、福生于微",
+   "count": 3
+  }
+ ]
+}

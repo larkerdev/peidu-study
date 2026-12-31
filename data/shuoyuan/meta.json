@@ -1,17 +1,18 @@
 {
  "id": "shuoyuan",
  "title": "说苑",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 6 条 · 已上线",
+ "status": "online",
  "group": "zhuzi",
  "era": "汉 · 刘向",
  "ageHint": "10–12 岁",
- "intro": "刘向辑录的古人言行与格言故事，劝诫意味强，可作读人处事的参照。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "刘向辑录古人言行与格言故事：螳螂捕蝉、芝兰之室、以百姓为天，讲待人处世与民本。",
+ "promise": "选录 6 条，一晚一则",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 109
+ "seq": 109,
+ "processedAt": "2026-12-31 21:40",
+ "total": 6,
+ "chapters": 2,
+ "chars": 215
 }

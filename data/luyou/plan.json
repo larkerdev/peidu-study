@@ -1,0 +1,85 @@
+{
+ "book": "luyou",
+ "title": "陆游诗选",
+ "total": 8,
+ "weeks": 3,
+ "blocks": 8,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "aiguo",
+   "chapterTitle": "爱国悲愤",
+   "chapterSubtitle": "四首：示儿、十一月四日风雨大作、秋夜将晓出篱门、书愤",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "cunju",
+   "chapterTitle": "村居即景",
+   "chapterSubtitle": "两首：游山西村、临安春雨初霁",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "dushu",
+   "chapterTitle": "读书咏物",
+   "chapterSubtitle": "两首：冬夜读书示子聿、卜算子 · 咏梅",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 7,
+     "to": 7,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 8,
+     "to": 8,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

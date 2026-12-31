@@ -1,0 +1,26 @@
+{
+ "id": "luyou",
+ "title": "陆游诗选",
+ "total": 8,
+ "chars": 240,
+ "chapters": [
+  {
+   "id": "aiguo",
+   "title": "爱国悲愤",
+   "subtitle": "四首：示儿、十一月四日风雨大作、秋夜将晓出篱门、书愤",
+   "count": 4
+  },
+  {
+   "id": "cunju",
+   "title": "村居即景",
+   "subtitle": "两首：游山西村、临安春雨初霁",
+   "count": 2
+  },
+  {
+   "id": "dushu",
+   "title": "读书咏物",
+   "subtitle": "两首：冬夜读书示子聿、卜算子 · 咏梅",
+   "count": 2
+  }
+ ]
+}

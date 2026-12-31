@@ -1,0 +1,73 @@
+{
+ "book": "liuzongyuan",
+ "title": "柳宗元文选",
+ "total": 6,
+ "weeks": 3,
+ "blocks": 6,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "yuyan",
+   "chapterTitle": "三戒寓言",
+   "chapterSubtitle": "四则：黔之驴、临江之麋、永某氏之鼠、蝜蝂传",
+   "count": 4,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 4,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "shan shui",
+   "chapterTitle": "山水小记",
+   "chapterSubtitle": "一篇：小石潭记（节选）",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "chapterId": "zawen",
+   "chapterTitle": "杂文讽世",
+   "chapterSubtitle": "一篇：捕蛇者说（节选）",
+   "count": 1,
+   "days": [
+    {
+     "day": 1,
+     "from": 6,
+     "to": 6,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

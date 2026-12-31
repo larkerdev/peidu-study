@@ -1,17 +1,18 @@
 {
  "id": "liuzongyuan",
  "title": "柳宗元文选",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 6 篇 · 已上线",
+ "status": "online",
  "group": "shiwen",
  "era": "唐 · 柳宗元",
  "ageHint": "10–12 岁",
- "intro": "寓言小品与山水记，文笔简练，古文入门可读。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "柳宗元寓言小品、山水记与杂文：黔之驴、三戒、小石潭记、捕蛇者说。",
+ "promise": "选录 6 篇，一晚一篇",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 113
+ "seq": 113,
+ "processedAt": "2026-12-31 21:40",
+ "total": 6,
+ "chapters": 3,
+ "chars": 371
 }

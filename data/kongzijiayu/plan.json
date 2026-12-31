@@ -1,0 +1,58 @@
+{
+ "book": "kongzijiayu",
+ "title": "孔子家语",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "guanqi",
+   "chapterTitle": "观器持满",
+   "chapterSubtitle": "两则：欹器之戒、持满之道",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "chushi",
+   "chapterTitle": "处世为学",
+   "chapterSubtitle": "三则：君子三恕、良药苦口、陈蔡弦歌",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}
