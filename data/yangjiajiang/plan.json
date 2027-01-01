@@ -1,0 +1,58 @@
+{
+ "book": "yangjiajiang",
+ "title": "杨家将演义",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "zhongjiangyimen",
+   "chapterTitle": "忠将一门",
+   "chapterSubtitle": "二则：杨业戍边、金沙滩一战",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "nüjiangchuancheng",
+   "chapterTitle": "女将与传承",
+   "chapterSubtitle": "三则：六郎守关、佘太君持家、穆桂英挂帅",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "tangcaizichuan",
+ "title": "唐才子传",
+ "total": 5,
+ "chars": 115,
+ "chapters": [
+  {
+   "id": "shengtang",
+   "title": "盛唐名家",
+   "subtitle": "三则：李白谪仙、杜甫诗史、王维诗中有画",
+   "count": 3
+  },
+  {
+   "id": "zhongwan",
+   "title": "中晚唐人",
+   "subtitle": "二则：白居易浅切、孟浩然清淡",
+   "count": 2
+  }
+ ]
+}

@@ -1,17 +1,18 @@
 {
  "id": "yuewei",
  "title": "阅微草堂笔记",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 4 则 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "清 · 纪昀",
  "ageHint": "10–12 岁",
- "intro": "纪晓岚的笔记短章，记事克制，可与《聊斋志异》对照。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "纪晓岚笔记短章：辨物、戒妄、慎言、厚道，借琐事讲立身处世。",
+ "promise": "选录 4 则，一晚一则",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 118
+ "seq": 118,
+ "processedAt": "2027-01-01 21:40",
+ "total": 4,
+ "chapters": 2,
+ "chars": 76
 }

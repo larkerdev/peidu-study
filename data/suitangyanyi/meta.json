@@ -1,17 +1,18 @@
 {
  "id": "suitangyanyi",
  "title": "隋唐演义",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 5 则 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "清 · 褚人获",
  "ageHint": "9–12 岁",
- "intro": "隋唐之际英雄故事，秦琼、程咬金等，听一段一段的传奇。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "隋唐易代讲史演义：瓦岗好汉秦琼、程咬金，群雄聚义到贞观之治。",
+ "promise": "选录 5 则，一晚一则",
  "track": "听",
  "level": 2,
- "src": [],
- "seq": 116
+ "seq": 116,
+ "processedAt": "2027-01-01 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 110
 }

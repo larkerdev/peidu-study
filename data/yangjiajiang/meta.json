@@ -1,17 +1,18 @@
 {
  "id": "yangjiajiang",
  "title": "杨家将演义",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 5 则 · 已上线",
+ "status": "online",
  "group": "mingzhu",
  "era": "明 · 熊大木",
  "ageHint": "8–12 岁",
- "intro": "杨家将忠勇故事，篇幅短、人物清楚，适合少年听读。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "杨家将忠勇戍边故事：杨业、六郎、佘太君、穆桂英，一门前赴后继。",
+ "promise": "选录 5 则，一晚一则",
  "track": "听",
  "level": 2,
- "src": [],
- "seq": 117
+ "seq": 117,
+ "processedAt": "2027-01-01 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 114
 }

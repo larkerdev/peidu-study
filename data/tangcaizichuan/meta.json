@@ -1,17 +1,18 @@
 {
  "id": "tangcaizichuan",
  "title": "唐才子传",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 5 则 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "元 · 辛文房",
  "ageHint": "10–12 岁",
- "intro": "唐代诗人小传，可与读过的唐诗互相印证。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "唐代诗人评传小传：李白、杜甫、王维、白居易、孟浩然，与读过的唐诗互相印证。",
+ "promise": "选录 5 则，一晚一则",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 114
+ "seq": 114,
+ "processedAt": "2027-01-01 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 115
 }

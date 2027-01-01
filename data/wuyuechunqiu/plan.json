@@ -1,0 +1,58 @@
+{
+ "book": "wuyuechunqiu",
+ "title": "吴越春秋",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "wuyuexiangzheng",
+   "chapterTitle": "吴越相争",
+   "chapterSubtitle": "二则：阖闾用将、夫差困越",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "yuezhifuchou",
+   "chapterTitle": "越之复仇",
+   "chapterSubtitle": "三则：卧薪尝胆、子胥忠谏、越终灭吴",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

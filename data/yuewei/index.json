@@ -1,0 +1,20 @@
+{
+ "id": "yuewei",
+ "title": "阅微草堂笔记",
+ "total": 4,
+ "chars": 76,
+ "chapters": [
+  {
+   "id": "shilibianzhen",
+   "title": "事理辨真",
+   "subtitle": "二则：老农辨物、戒妄求仙",
+   "count": 2
+  },
+  {
+   "id": "quanshi",
+   "title": "劝世持身",
+   "subtitle": "二则：慎言藏锋、厚待责己",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "wuyuechunqiu",
+ "title": "吴越春秋",
+ "total": 5,
+ "chars": 124,
+ "chapters": [
+  {
+   "id": "wuyuexiangzheng",
+   "title": "吴越相争",
+   "subtitle": "二则：阖闾用将、夫差困越",
+   "count": 2
+  },
+  {
+   "id": "yuezhifuchou",
+   "title": "越之复仇",
+   "subtitle": "三则：卧薪尝胆、子胥忠谏、越终灭吴",
+   "count": 3
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "book": "tangcaizichuan",
+ "title": "唐才子传",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "shengtang",
+   "chapterTitle": "盛唐名家",
+   "chapterSubtitle": "三则：李白谪仙、杜甫诗史、王维诗中有画",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "zhongwan",
+   "chapterTitle": "中晚唐人",
+   "chapterSubtitle": "二则：白居易浅切、孟浩然清淡",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

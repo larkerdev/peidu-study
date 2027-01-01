@@ -1,0 +1,20 @@
+{
+ "id": "suitangyanyi",
+ "title": "隋唐演义",
+ "total": 5,
+ "chars": 110,
+ "chapters": [
+  {
+   "id": "wagangyingxiong",
+   "title": "瓦岗英雄",
+   "subtitle": "二则：秦琼卖马、程咬金三板斧",
+   "count": 2
+  },
+  {
+   "id": "kaiguo",
+   "title": "开国风云",
+   "subtitle": "三则：瓦岗聚义、炀帝骄奢、太宗纳贤",
+   "count": 3
+  }
+ ]
+}

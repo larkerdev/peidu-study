@@ -5,7 +5,7 @@
   "tz": "Asia/Shanghai",
   "note": "每天 21:40 处理一批，每批 5 本，按清单顺序；预计时间为估算，实际以上线为准。"
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "seq": 1,
@@ -1254,56 +1254,56 @@
    "seq": 114,
    "id": "tangcaizichuan",
    "title": "唐才子传",
-   "status": "planned",
+   "status": "online",
    "group": "shishi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-01 21:40",
+   "planAt": ""
   },
   {
    "seq": 115,
    "id": "wuyuechunqiu",
    "title": "吴越春秋",
-   "status": "planned",
+   "status": "online",
    "group": "shishi",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-01 21:40",
+   "planAt": ""
   },
   {
    "seq": 116,
    "id": "suitangyanyi",
    "title": "隋唐演义",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-01 21:40",
+   "planAt": ""
   },
   {
    "seq": 117,
    "id": "yangjiajiang",
    "title": "杨家将演义",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-01 21:40",
+   "planAt": ""
   },
   {
    "seq": 118,
    "id": "yuewei",
    "title": "阅微草堂笔记",
-   "status": "planned",
+   "status": "online",
    "group": "mingzhu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-01 21:40"
+   "total": 4,
+   "chapters": 2,
+   "processedAt": "2027-01-01 21:40",
+   "planAt": ""
   },
   {
    "seq": 119,

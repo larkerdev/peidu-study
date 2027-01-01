@@ -1,17 +1,18 @@
 {
  "id": "wuyuechunqiu",
  "title": "吴越春秋",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "选录 5 则 · 已上线",
+ "status": "online",
  "group": "shishi",
  "era": "东汉 · 赵晔",
  "ageHint": "10–12 岁",
- "intro": "吴越争霸的传说性史传，人物与情节都较鲜明。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "intro": "吴越争霸史传：阖闾用将、夫差困越、卧薪尝胆、子胥忠谏、越终灭吴。",
+ "promise": "选录 5 则，一晚一则",
  "track": "听",
  "level": 2,
- "src": [],
- "seq": 115
+ "seq": 115,
+ "processedAt": "2027-01-01 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 124
 }
