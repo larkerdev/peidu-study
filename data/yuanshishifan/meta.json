@@ -1,17 +1,18 @@
 {
  "id": "yuanshishifan",
  "title": "袁氏世范",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "宋 · 袁采",
  "ageHint": "10–12 岁",
  "intro": "南宋袁采的平实家训，讲家庭相处与日常处世。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "promise": "讲睦亲教子、处己治家",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 122
+ "seq": 122,
+ "processedAt": "2027-01-02 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 41
 }

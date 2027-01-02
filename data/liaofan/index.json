@@ -1,0 +1,20 @@
+{
+ "id": "liaofan",
+ "title": "了凡四训",
+ "total": 5,
+ "chars": 72,
+ "chapters": [
+  {
+   "id": "liming",
+   "title": "立命与改过",
+   "subtitle": "三条：命由我作、日新其我、改过三心",
+   "count": 3
+  },
+  {
+   "id": "jishan",
+   "title": "积善与谦德",
+   "subtitle": "两条：善要积久、谦德受益",
+   "count": 2
+  }
+ ]
+}

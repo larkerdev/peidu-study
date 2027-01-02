@@ -5,7 +5,7 @@
   "tz": "Asia/Shanghai",
   "note": "每天 21:40 处理一批，每批 5 本，按清单顺序；预计时间为估算，实际以上线为准。"
  },
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "seq": 1,
@@ -1309,56 +1309,56 @@
    "seq": 119,
    "id": "liaofan",
    "title": "了凡四训",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-02 21:40",
+   "planAt": ""
   },
   {
    "seq": 120,
    "id": "wengongjiafan",
    "title": "温公家范",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-02 21:40",
+   "planAt": ""
   },
   {
    "seq": 121,
    "id": "shenyinyu",
    "title": "呻吟语",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-02 21:40",
+   "planAt": ""
   },
   {
    "seq": 122,
    "id": "yuanshishifan",
    "title": "袁氏世范",
-   "status": "planned",
+   "status": "online",
    "group": "jiaxun",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-02 21:40",
+   "planAt": ""
   },
   {
    "seq": 123,
    "id": "shuijingzhu",
    "title": "水经注",
-   "status": "planned",
+   "status": "online",
    "group": "mingwu",
-   "total": 0,
-   "chapters": 0,
-   "processedAt": "",
-   "planAt": "2027-01-02 21:40"
+   "total": 5,
+   "chapters": 2,
+   "processedAt": "2027-01-02 21:40",
+   "planAt": ""
   },
   {
    "seq": 124,

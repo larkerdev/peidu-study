@@ -1,0 +1,58 @@
+{
+ "book": "shenyinyu",
+ "title": "呻吟语",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "lizhi",
+   "chapterTitle": "立志与修心",
+   "chapterSubtitle": "两条：立志向上、澄心省察",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "chushi",
+   "chapterTitle": "处世与持身",
+   "chapterSubtitle": "三条：少事能忍、宽人严己、务实戒空",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "wengongjiafan",
+ "title": "温公家范",
+ "total": 5,
+ "chars": 50,
+ "chapters": [
+  {
+   "id": "jiaoxue",
+   "title": "齐家教子",
+   "subtitle": "三条：慈而有教、治家以礼、子弟务学",
+   "count": 3
+  },
+  {
+   "id": "chijia",
+   "title": "持家与睦亲",
+   "subtitle": "两条：居家尚俭、亲族相恤",
+   "count": 2
+  }
+ ]
+}

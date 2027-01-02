@@ -1,17 +1,18 @@
 {
  "id": "liaofan",
  "title": "了凡四训",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "明 · 袁了凡",
  "ageHint": "10–12 岁",
  "intro": "劝善立命的家训读本，选录时结合现代视角讲，不照搬宿命说法。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "promise": "讲立命改过、积善谦德",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 119
+ "seq": 119,
+ "processedAt": "2027-01-02 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 72
 }

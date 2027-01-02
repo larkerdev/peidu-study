@@ -1,0 +1,20 @@
+{
+ "id": "shenyinyu",
+ "title": "呻吟语",
+ "total": 5,
+ "chars": 42,
+ "chapters": [
+  {
+   "id": "lizhi",
+   "title": "立志与修心",
+   "subtitle": "两条：立志向上、澄心省察",
+   "count": 2
+  },
+  {
+   "id": "chushi",
+   "title": "处世与持身",
+   "subtitle": "三条：少事能忍、宽人严己、务实戒空",
+   "count": 3
+  }
+ ]
+}

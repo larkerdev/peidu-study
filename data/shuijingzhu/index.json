@@ -1,0 +1,20 @@
+{
+ "id": "shuijingzhu",
+ "title": "水经注",
+ "total": 5,
+ "chars": 57,
+ "chapters": [
+  {
+   "id": "sanxia",
+   "title": "江流峡景",
+   "subtitle": "三条：三峡连山、重岩蔽日、夏水襄陵",
+   "count": 3
+  },
+  {
+   "id": "shanshui",
+   "title": "山水探胜",
+   "subtitle": "两条：清丽山水、注地考源",
+   "count": 2
+  }
+ ]
+}

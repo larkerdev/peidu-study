@@ -1,17 +1,18 @@
 {
  "id": "shenyinyu",
  "title": "呻吟语",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "明 · 吕坤",
  "ageHint": "10–12 岁",
  "intro": "吕坤的清言格言，谈修身处世，一句一条，可与菜根谭同读。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "promise": "讲立志修心、处世持身",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 121
+ "seq": 121,
+ "processedAt": "2027-01-02 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 42
 }

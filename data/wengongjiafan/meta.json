@@ -1,17 +1,18 @@
 {
  "id": "wengongjiafan",
  "title": "温公家范",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "jiaxun",
  "era": "宋 · 司马光",
  "ageHint": "10–12 岁",
  "intro": "司马光居家教子的家训，讲待人、持家、读书的本分。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "promise": "讲齐家教子、持家睦亲",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 120
+ "seq": 120,
+ "processedAt": "2027-01-02 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 50
 }

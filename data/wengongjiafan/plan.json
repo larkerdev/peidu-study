@@ -1,0 +1,58 @@
+{
+ "book": "wengongjiafan",
+ "title": "温公家范",
+ "total": 5,
+ "weeks": 2,
+ "blocks": 5,
+ "perDay": "2–4 条，十来分钟",
+ "list": [
+  {
+   "week": 1,
+   "chapterId": "jiaoxue",
+   "chapterTitle": "齐家教子",
+   "chapterSubtitle": "三条：慈而有教、治家以礼、子弟务学",
+   "count": 3,
+   "days": [
+    {
+     "day": 1,
+     "from": 1,
+     "to": 1,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 2,
+     "to": 2,
+     "n": 1
+    },
+    {
+     "day": 3,
+     "from": 3,
+     "to": 3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "chapterId": "chijia",
+   "chapterTitle": "持家与睦亲",
+   "chapterSubtitle": "两条：居家尚俭、亲族相恤",
+   "count": 2,
+   "days": [
+    {
+     "day": 1,
+     "from": 4,
+     "to": 4,
+     "n": 1
+    },
+    {
+     "day": 2,
+     "from": 5,
+     "to": 5,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

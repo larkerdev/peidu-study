@@ -1,17 +1,18 @@
 {
  "id": "shuijingzhu",
  "title": "水经注",
- "subtitle": "排队待采集",
- "status": "planned",
+ "subtitle": "精选 5 条 · 已上线",
+ "status": "online",
  "group": "mingwu",
  "era": "北魏 · 郦道元",
  "ageHint": "10–12 岁",
  "intro": "郦道元的山水地理散文，写河流山川，文字优美。",
- "promise": "排队待采集，上线后再按每晚一组安排",
- "total": 0,
- "chapters": 0,
+ "promise": "讲峡江山水、注地考源",
  "track": "讲",
  "level": 2,
- "src": [],
- "seq": 123
+ "seq": 123,
+ "processedAt": "2027-01-02 21:40",
+ "total": 5,
+ "chapters": 2,
+ "chars": 57
 }
